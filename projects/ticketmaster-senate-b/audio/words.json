@@ -1,0 +1,2510 @@
+[
+{
+"w": "things",
+"s": 0.0,
+"e": 0.16,
+"speaker": "LAWRENCE"
+},
+{
+"w": "down",
+"s": 0.16,
+"e": 0.48,
+"speaker": "LAWRENCE"
+},
+{
+"w": "so",
+"s": 0.48,
+"e": 1.34,
+"speaker": "LAWRENCE"
+},
+{
+"w": "that",
+"s": 1.34,
+"e": 1.56,
+"speaker": "LAWRENCE"
+},
+{
+"w": "if",
+"s": 1.56,
+"e": 1.78,
+"speaker": "LAWRENCE"
+},
+{
+"w": "there",
+"s": 1.78,
+"e": 1.94,
+"speaker": "LAWRENCE"
+},
+{
+"w": "is",
+"s": 1.94,
+"e": 2.2,
+"speaker": "LAWRENCE"
+},
+{
+"w": "more",
+"s": 2.2,
+"e": 2.54,
+"speaker": "LAWRENCE"
+},
+{
+"w": "pressure,",
+"s": 2.54,
+"e": 3.26,
+"speaker": "LAWRENCE"
+},
+{
+"w": "they've",
+"s": 3.26,
+"e": 3.62,
+"speaker": "LAWRENCE"
+},
+{
+"w": "at",
+"s": 3.62,
+"e": 3.7,
+"speaker": "LAWRENCE"
+},
+{
+"w": "least",
+"s": 3.7,
+"e": 3.8,
+"speaker": "LAWRENCE"
+},
+{
+"w": "signed",
+"s": 3.8,
+"e": 4.08,
+"speaker": "LAWRENCE"
+},
+{
+"w": "a",
+"s": 4.08,
+"e": 4.24,
+"speaker": "LAWRENCE"
+},
+{
+"w": "lot",
+"s": 4.24,
+"e": 4.36,
+"speaker": "LAWRENCE"
+},
+{
+"w": "of",
+"s": 4.36,
+"e": 4.46,
+"speaker": "LAWRENCE"
+},
+{
+"w": "these",
+"s": 4.46,
+"e": 4.66,
+"speaker": "LAWRENCE"
+},
+{
+"w": "decade",
+"s": 4.66,
+"e": 5.12,
+"speaker": "LAWRENCE"
+},
+{
+"w": "-long",
+"s": 5.12,
+"e": 5.34,
+"speaker": "LAWRENCE"
+},
+{
+"w": "deals.",
+"s": 5.34,
+"e": 5.68,
+"speaker": "LAWRENCE"
+},
+{
+"w": "So",
+"s": 5.92,
+"e": 5.92,
+"speaker": "LAWRENCE"
+},
+{
+"w": "there's",
+"s": 5.92,
+"e": 6.68,
+"speaker": "LAWRENCE"
+},
+{
+"w": "not",
+"s": 6.68,
+"e": 6.78,
+"speaker": "LAWRENCE"
+},
+{
+"w": "a",
+"s": 6.78,
+"e": 6.88,
+"speaker": "LAWRENCE"
+},
+{
+"w": "lot",
+"s": 6.88,
+"e": 6.94,
+"speaker": "LAWRENCE"
+},
+{
+"w": "of",
+"s": 6.94,
+"e": 7.1,
+"speaker": "LAWRENCE"
+},
+{
+"w": "time.",
+"s": 7.1,
+"e": 7.26,
+"speaker": "LAWRENCE"
+},
+{
+"w": "If",
+"s": 7.38,
+"e": 7.48,
+"speaker": "LAWRENCE"
+},
+{
+"w": "we",
+"s": 7.48,
+"e": 7.64,
+"speaker": "LAWRENCE"
+},
+{
+"w": "want",
+"s": 7.64,
+"e": 7.9,
+"speaker": "LAWRENCE"
+},
+{
+"w": "competition",
+"s": 7.9,
+"e": 8.76,
+"speaker": "LAWRENCE"
+},
+{
+"w": "in",
+"s": 8.76,
+"e": 9.0,
+"speaker": "LAWRENCE"
+},
+{
+"w": "this",
+"s": 9.0,
+"e": 9.14,
+"speaker": "LAWRENCE"
+},
+{
+"w": "industry,",
+"s": 9.14,
+"e": 9.5,
+"speaker": "LAWRENCE"
+},
+{
+"w": "it",
+"s": 9.56,
+"e": 9.62,
+"speaker": "LAWRENCE"
+},
+{
+"w": "is",
+"s": 9.62,
+"e": 9.74,
+"speaker": "LAWRENCE"
+},
+{
+"w": "already",
+"s": 9.74,
+"e": 10.08,
+"speaker": "LAWRENCE"
+},
+{
+"w": "going",
+"s": 10.08,
+"e": 10.3,
+"speaker": "LAWRENCE"
+},
+{
+"w": "to",
+"s": 10.3,
+"e": 10.46,
+"speaker": "LAWRENCE"
+},
+{
+"w": "be",
+"s": 10.46,
+"e": 10.6,
+"speaker": "LAWRENCE"
+},
+{
+"w": "very",
+"s": 10.6,
+"e": 10.92,
+"speaker": "LAWRENCE"
+},
+{
+"w": "hard",
+"s": 10.92,
+"e": 11.12,
+"speaker": "LAWRENCE"
+},
+{
+"w": "to",
+"s": 11.12,
+"e": 11.3,
+"speaker": "LAWRENCE"
+},
+{
+"w": "change.",
+"s": 11.3,
+"e": 11.64,
+"speaker": "LAWRENCE"
+},
+{
+"w": "Longer",
+"s": 12.28,
+"e": 12.52,
+"speaker": "LAWRENCE"
+},
+{
+"w": "contracts",
+"s": 12.52,
+"e": 12.92,
+"speaker": "LAWRENCE"
+},
+{
+"w": "make",
+"s": 12.92,
+"e": 13.12,
+"speaker": "LAWRENCE"
+},
+{
+"w": "that",
+"s": 13.12,
+"e": 13.28,
+"speaker": "LAWRENCE"
+},
+{
+"w": "even",
+"s": 13.28,
+"e": 13.46,
+"speaker": "LAWRENCE"
+},
+{
+"w": "harder,",
+"s": 13.46,
+"e": 13.76,
+"speaker": "LAWRENCE"
+},
+{
+"w": "and",
+"s": 13.78,
+"e": 14.1,
+"speaker": "LAWRENCE"
+},
+{
+"w": "that",
+"s": 14.1,
+"e": 14.24,
+"speaker": "LAWRENCE"
+},
+{
+"w": "is",
+"s": 14.24,
+"e": 14.32,
+"speaker": "LAWRENCE"
+},
+{
+"w": "what",
+"s": 14.32,
+"e": 14.44,
+"speaker": "LAWRENCE"
+},
+{
+"w": "they've",
+"s": 14.44,
+"e": 14.62,
+"speaker": "LAWRENCE"
+},
+{
+"w": "been",
+"s": 14.62,
+"e": 14.7,
+"speaker": "LAWRENCE"
+},
+{
+"w": "pushing",
+"s": 14.7,
+"e": 14.88,
+"speaker": "LAWRENCE"
+},
+{
+"w": "for",
+"s": 14.88,
+"e": 15.1,
+"speaker": "LAWRENCE"
+},
+{
+"w": "recently.",
+"s": 15.1,
+"e": 15.44,
+"speaker": "LAWRENCE"
+},
+{
+"w": "Exactly.",
+"s": 15.8,
+"e": 16.14,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Last,",
+"s": 16.62,
+"e": 16.84,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Mr.",
+"s": 17.46,
+"e": 17.7,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Lawrence,",
+"s": 17.76,
+"e": 17.9,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "what",
+"s": 18.24,
+"e": 18.36,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "was",
+"s": 18.36,
+"e": 18.6,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "the",
+"s": 18.6,
+"e": 19.1,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "amount",
+"s": 19.1,
+"e": 19.58,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "you",
+"s": 19.58,
+"e": 19.78,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "said,",
+"s": 19.78,
+"e": 20.2,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "the",
+"s": 21.02,
+"e": 21.2,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "percentage",
+"s": 21.2,
+"e": 21.7,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "of",
+"s": 21.7,
+"e": 21.98,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "your",
+"s": 21.98,
+"e": 22.24,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "tickets,",
+"s": 22.24,
+"e": 22.66,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "some",
+"s": 22.9,
+"e": 23.04,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "of",
+"s": 23.04,
+"e": 23.14,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "the",
+"s": 23.14,
+"e": 23.28,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "highest",
+"s": 23.28,
+"e": 23.52,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "ones",
+"s": 23.52,
+"e": 23.8,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "you've",
+"s": 23.8,
+"e": 24.04,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "had",
+"s": 24.04,
+"e": 24.18,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "recently",
+"s": 24.18,
+"e": 24.74,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "that",
+"s": 25.22,
+"e": 25.44,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "were",
+"s": 25.44,
+"e": 25.68,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "fees?",
+"s": 25.68,
+"e": 26.1,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Typically,",
+"s": 27.24,
+"e": 27.68,
+"speaker": "LAWRENCE"
+},
+{
+"w": "with",
+"s": 28.18,
+"e": 28.22,
+"speaker": "LAWRENCE"
+},
+{
+"w": "Ticketmaster,",
+"s": 28.22,
+"e": 28.72,
+"speaker": "LAWRENCE"
+},
+{
+"w": "we'll",
+"s": 28.76,
+"e": 29.34,
+"speaker": "LAWRENCE"
+},
+{
+"w": "see",
+"s": 29.34,
+"e": 29.5,
+"speaker": "LAWRENCE"
+},
+{
+"w": "a",
+"s": 29.5,
+"e": 29.68,
+"speaker": "LAWRENCE"
+},
+{
+"w": "40",
+"s": 29.68,
+"e": 30.12,
+"speaker": "LAWRENCE"
+},
+{
+"w": "%",
+"s": 30.12,
+"e": 30.62,
+"speaker": "LAWRENCE"
+},
+{
+"w": "ish",
+"s": 30.62,
+"e": 31.06,
+"speaker": "LAWRENCE"
+},
+{
+"w": "or",
+"s": 31.06,
+"e": 31.34,
+"speaker": "LAWRENCE"
+},
+{
+"w": "closer",
+"s": 31.34,
+"e": 32.0,
+"speaker": "LAWRENCE"
+},
+{
+"w": "to",
+"s": 32.0,
+"e": 32.2,
+"speaker": "LAWRENCE"
+},
+{
+"w": "50",
+"s": 32.2,
+"e": 32.6,
+"speaker": "LAWRENCE"
+},
+{
+"w": "%",
+"s": 32.6,
+"e": 33.0,
+"speaker": "LAWRENCE"
+},
+{
+"w": "fee",
+"s": 33.0,
+"e": 33.38,
+"speaker": "LAWRENCE"
+},
+{
+"w": "added",
+"s": 33.38,
+"e": 33.66,
+"speaker": "LAWRENCE"
+},
+{
+"w": "on",
+"s": 33.66,
+"e": 33.94,
+"speaker": "LAWRENCE"
+},
+{
+"w": "top.",
+"s": 33.94,
+"e": 34.22,
+"speaker": "LAWRENCE"
+},
+{
+"w": "We",
+"s": 34.72,
+"e": 34.82,
+"speaker": "LAWRENCE"
+},
+{
+"w": "have",
+"s": 34.82,
+"e": 35.04,
+"speaker": "LAWRENCE"
+},
+{
+"w": "seen",
+"s": 35.04,
+"e": 35.34,
+"speaker": "LAWRENCE"
+},
+{
+"w": "really",
+"s": 35.34,
+"e": 35.68,
+"speaker": "LAWRENCE"
+},
+{
+"w": "outlandish",
+"s": 35.68,
+"e": 36.16,
+"speaker": "LAWRENCE"
+},
+{
+"w": "numbers,",
+"s": 36.16,
+"e": 36.62,
+"speaker": "LAWRENCE"
+},
+{
+"w": "like",
+"s": 36.62,
+"e": 36.86,
+"speaker": "LAWRENCE"
+},
+{
+"w": "we",
+"s": 36.86,
+"e": 37.02,
+"speaker": "LAWRENCE"
+},
+{
+"w": "had",
+"s": 37.02,
+"e": 37.14,
+"speaker": "LAWRENCE"
+},
+{
+"w": "a",
+"s": 37.14,
+"e": 37.24,
+"speaker": "LAWRENCE"
+},
+{
+"w": "show",
+"s": 37.24,
+"e": 37.46,
+"speaker": "LAWRENCE"
+},
+{
+"w": "last",
+"s": 37.46,
+"e": 37.72,
+"speaker": "LAWRENCE"
+},
+{
+"w": "spring",
+"s": 37.72,
+"e": 38.04,
+"speaker": "LAWRENCE"
+},
+{
+"w": "where",
+"s": 38.04,
+"e": 38.32,
+"speaker": "LAWRENCE"
+},
+{
+"w": "there",
+"s": 38.32,
+"e": 38.52,
+"speaker": "LAWRENCE"
+},
+{
+"w": "was",
+"s": 38.52,
+"e": 38.66,
+"speaker": "LAWRENCE"
+},
+{
+"w": "an",
+"s": 38.66,
+"e": 38.86,
+"speaker": "LAWRENCE"
+},
+{
+"w": "82",
+"s": 38.86,
+"e": 39.22,
+"speaker": "LAWRENCE"
+},
+{
+"w": "%",
+"s": 39.22,
+"e": 39.62,
+"speaker": "LAWRENCE"
+},
+{
+"w": "fee",
+"s": 39.62,
+"e": 39.92,
+"speaker": "LAWRENCE"
+},
+{
+"w": "on",
+"s": 39.92,
+"e": 40.12,
+"speaker": "LAWRENCE"
+},
+{
+"w": "top",
+"s": 40.12,
+"e": 40.36,
+"speaker": "LAWRENCE"
+},
+{
+"w": "of",
+"s": 40.36,
+"e": 40.6,
+"speaker": "LAWRENCE"
+},
+{
+"w": "the",
+"s": 40.6,
+"e": 40.78,
+"speaker": "LAWRENCE"
+},
+{
+"w": "base",
+"s": 40.78,
+"e": 40.96,
+"speaker": "LAWRENCE"
+},
+{
+"w": "price.",
+"s": 40.96,
+"e": 41.4,
+"speaker": "LAWRENCE"
+},
+{
+"w": "And",
+"s": 41.74,
+"e": 41.86,
+"speaker": "LAWRENCE"
+},
+{
+"w": "again,",
+"s": 41.86,
+"e": 42.08,
+"speaker": "LAWRENCE"
+},
+{
+"w": "we",
+"s": 42.2,
+"e": 42.24,
+"speaker": "LAWRENCE"
+},
+{
+"w": "have",
+"s": 42.24,
+"e": 42.34,
+"speaker": "LAWRENCE"
+},
+{
+"w": "no",
+"s": 42.34,
+"e": 42.52,
+"speaker": "LAWRENCE"
+},
+{
+"w": "say",
+"s": 42.52,
+"e": 42.78,
+"speaker": "LAWRENCE"
+},
+{
+"w": "in,",
+"s": 42.78,
+"e": 43.14,
+"speaker": "LAWRENCE"
+},
+{
+"w": "or",
+"s": 43.36,
+"e": 43.44,
+"speaker": "LAWRENCE"
+},
+{
+"w": "we",
+"s": 43.44,
+"e": 43.58,
+"speaker": "LAWRENCE"
+},
+{
+"w": "don't",
+"s": 43.58,
+"e": 43.68,
+"speaker": "LAWRENCE"
+},
+{
+"w": "even",
+"s": 43.68,
+"e": 43.82,
+"speaker": "LAWRENCE"
+},
+{
+"w": "know",
+"s": 43.82,
+"e": 43.98,
+"speaker": "LAWRENCE"
+},
+{
+"w": "what",
+"s": 43.98,
+"e": 44.06,
+"speaker": "LAWRENCE"
+},
+{
+"w": "it's",
+"s": 44.06,
+"e": 44.22,
+"speaker": "LAWRENCE"
+},
+{
+"w": "going",
+"s": 44.22,
+"e": 44.3,
+"speaker": "LAWRENCE"
+},
+{
+"w": "to",
+"s": 44.3,
+"e": 44.38,
+"speaker": "LAWRENCE"
+},
+{
+"w": "be",
+"s": 44.38,
+"e": 44.5,
+"speaker": "LAWRENCE"
+},
+{
+"w": "until",
+"s": 44.5,
+"e": 44.72,
+"speaker": "LAWRENCE"
+},
+{
+"w": "it",
+"s": 44.72,
+"e": 44.86,
+"speaker": "LAWRENCE"
+},
+{
+"w": "goes",
+"s": 44.86,
+"e": 45.0,
+"speaker": "LAWRENCE"
+},
+{
+"w": "on",
+"s": 45.0,
+"e": 45.22,
+"speaker": "LAWRENCE"
+},
+{
+"w": "sale.",
+"s": 45.22,
+"e": 45.46,
+"speaker": "LAWRENCE"
+},
+{
+"w": "Mr.",
+"s": 45.98,
+"e": 46.14,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Berchtold,",
+"s": 46.2,
+"e": 46.4,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "you",
+"s": 46.5,
+"e": 46.66,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "heard",
+"s": 46.66,
+"e": 47.02,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Mr.",
+"s": 47.02,
+"e": 47.66,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Lawrence.",
+"s": 47.8,
+"e": 48.02,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "With",
+"s": 49.9,
+"e": 50.34,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Ticketmaster's",
+"s": 50.34,
+"e": 50.78,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "market",
+"s": 50.78,
+"e": 51.0,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "power,",
+"s": 51.0,
+"e": 51.34,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "which",
+"s": 51.34,
+"e": 51.6,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "we",
+"s": 51.6,
+"e": 51.8,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "all",
+"s": 51.8,
+"e": 52.1,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "know",
+"s": 52.1,
+"e": 52.3,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "exists,",
+"s": 52.3,
+"e": 52.68,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "we'd",
+"s": 52.84,
+"e": 53.04,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "be",
+"s": 53.04,
+"e": 53.18,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "kidding",
+"s": 53.18,
+"e": 53.38,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "ourselves",
+"s": 53.38,
+"e": 53.84,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "if",
+"s": 53.84,
+"e": 54.1,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "we",
+"s": 54.1,
+"e": 54.22,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "said",
+"s": 54.22,
+"e": 54.44,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "it",
+"s": 54.44,
+"e": 54.58,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "didn't",
+"s": 54.58,
+"e": 54.82,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "exist,",
+"s": 54.82,
+"e": 55.12,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "why",
+"s": 55.12,
+"e": 55.78,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "haven't",
+"s": 55.78,
+"e": 56.08,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "you",
+"s": 56.08,
+"e": 56.26,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "done",
+"s": 56.26,
+"e": 56.42,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "more",
+"s": 56.42,
+"e": 56.64,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "to",
+"s": 56.64,
+"e": 56.8,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "reduce",
+"s": 56.8,
+"e": 57.12,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "fees?",
+"s": 57.12,
+"e": 57.54,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "As",
+"s": 58.36,
+"e": 58.48,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "I",
+"s": 58.48,
+"e": 58.72,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "noted",
+"s": 58.72,
+"e": 59.06,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "in",
+"s": 59.06,
+"e": 59.46,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "my",
+"s": 59.46,
+"e": 59.88,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "comments,",
+"s": 59.88,
+"e": 60.6,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "Senator,",
+"s": 60.9,
+"e": 61.12,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "the",
+"s": 61.34,
+"e": 61.44,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "fees",
+"s": 61.44,
+"e": 61.66,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "are",
+"s": 61.66,
+"e": 61.82,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "set",
+"s": 61.82,
+"e": 62.1,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "by",
+"s": 62.1,
+"e": 62.76,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "the",
+"s": 62.76,
+"e": 62.92,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "venues.",
+"s": 62.92,
+"e": 63.2,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "The",
+"s": 63.54,
+"e": 63.58,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "Live",
+"s": 63.58,
+"e": 63.74,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "Nation",
+"s": 63.74,
+"e": 63.92,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "venues",
+"s": 63.92,
+"e": 64.4,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "have",
+"s": 64.4,
+"e": 65.12,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "fees",
+"s": 65.12,
+"e": 65.42,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "that",
+"s": 65.42,
+"e": 65.62,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "are",
+"s": 65.62,
+"e": 65.76,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "consistent",
+"s": 65.76,
+"e": 66.26,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "with",
+"s": 66.26,
+"e": 66.56,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "the",
+"s": 66.56,
+"e": 66.76,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "other",
+"s": 66.76,
+"e": 66.98,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "venues",
+"s": 66.98,
+"e": 67.46,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "in",
+"s": 67.46,
+"e": 67.74,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "the",
+"s": 67.74,
+"e": 68.0,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "marketplace",
+"s": 68.0,
+"e": 68.34,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "and",
+"s": 68.82,
+"e": 69.1,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "cover",
+"s": 69.1,
+"e": 69.38,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "the",
+"s": 69.38,
+"e": 69.6,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "cost",
+"s": 69.6,
+"e": 69.92,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "of",
+"s": 69.92,
+"e": 70.24,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "the",
+"s": 70.24,
+"e": 70.48,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "operation",
+"s": 70.48,
+"e": 71.06,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "of",
+"s": 71.06,
+"e": 71.44,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "those",
+"s": 71.44,
+"e": 71.68,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "venues.",
+"s": 71.68,
+"e": 72.18,
+"speaker": "BERCHTOLD"
+},
+{
+"w": "Mr.",
+"s": 73.04,
+"e": 73.26,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Lawrence",
+"s": 73.36,
+"e": 73.5,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "wants",
+"s": 73.5,
+"e": 73.76,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "to",
+"s": 73.76,
+"e": 73.96,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "reply.",
+"s": 73.96,
+"e": 74.42,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "We",
+"s": 76.12,
+"e": 76.68,
+"speaker": "LAWRENCE"
+},
+{
+"w": "definitely",
+"s": 76.68,
+"e": 77.24,
+"speaker": "LAWRENCE"
+},
+{
+"w": "ask",
+"s": 77.24,
+"e": 77.92,
+"speaker": "LAWRENCE"
+},
+{
+"w": "venues",
+"s": 77.92,
+"e": 78.44,
+"speaker": "LAWRENCE"
+},
+{
+"w": "before",
+"s": 78.44,
+"e": 78.88,
+"speaker": "LAWRENCE"
+},
+{
+"w": "almost",
+"s": 78.88,
+"e": 79.18,
+"speaker": "LAWRENCE"
+},
+{
+"w": "every",
+"s": 79.18,
+"e": 79.56,
+"speaker": "LAWRENCE"
+},
+{
+"w": "show",
+"s": 79.56,
+"e": 79.82,
+"speaker": "LAWRENCE"
+},
+{
+"w": "what's",
+"s": 79.82,
+"e": 80.16,
+"speaker": "LAWRENCE"
+},
+{
+"w": "the",
+"s": 80.16,
+"e": 80.28,
+"speaker": "LAWRENCE"
+},
+{
+"w": "ticket",
+"s": 80.28,
+"e": 80.56,
+"speaker": "LAWRENCE"
+},
+{
+"w": "fee",
+"s": 80.56,
+"e": 80.78,
+"speaker": "LAWRENCE"
+},
+{
+"w": "going",
+"s": 80.78,
+"e": 81.0,
+"speaker": "LAWRENCE"
+},
+{
+"w": "to",
+"s": 81.0,
+"e": 81.16,
+"speaker": "LAWRENCE"
+},
+{
+"w": "be,",
+"s": 81.16,
+"e": 81.42,
+"speaker": "LAWRENCE"
+},
+{
+"w": "both",
+"s": 81.66,
+"e": 81.92,
+"speaker": "LAWRENCE"
+},
+{
+"w": "venues",
+"s": 81.92,
+"e": 82.46,
+"speaker": "LAWRENCE"
+},
+{
+"w": "that",
+"s": 82.46,
+"e": 82.7,
+"speaker": "LAWRENCE"
+},
+{
+"w": "Live",
+"s": 82.7,
+"e": 82.92,
+"speaker": "LAWRENCE"
+},
+{
+"w": "Nation",
+"s": 82.92,
+"e": 83.14,
+"speaker": "LAWRENCE"
+},
+{
+"w": "owns",
+"s": 83.14,
+"e": 83.52,
+"speaker": "LAWRENCE"
+},
+{
+"w": "and",
+"s": 83.52,
+"e": 83.96,
+"speaker": "LAWRENCE"
+},
+{
+"w": "ones",
+"s": 83.96,
+"e": 84.52,
+"speaker": "LAWRENCE"
+},
+{
+"w": "that",
+"s": 84.52,
+"e": 84.72,
+"speaker": "LAWRENCE"
+},
+{
+"w": "they",
+"s": 84.72,
+"e": 84.88,
+"speaker": "LAWRENCE"
+},
+{
+"w": "just",
+"s": 84.88,
+"e": 85.1,
+"speaker": "LAWRENCE"
+},
+{
+"w": "operate.",
+"s": 85.1,
+"e": 85.54,
+"speaker": "LAWRENCE"
+},
+{
+"w": "And",
+"s": 86.3,
+"e": 86.4,
+"speaker": "LAWRENCE"
+},
+{
+"w": "they",
+"s": 86.4,
+"e": 86.62,
+"speaker": "LAWRENCE"
+},
+{
+"w": "always",
+"s": 86.62,
+"e": 87.12,
+"speaker": "LAWRENCE"
+},
+{
+"w": "certainly",
+"s": 87.12,
+"e": 87.84,
+"speaker": "LAWRENCE"
+},
+{
+"w": "don't",
+"s": 87.84,
+"e": 88.82,
+"speaker": "LAWRENCE"
+},
+{
+"w": "take",
+"s": 88.82,
+"e": 89.14,
+"speaker": "LAWRENCE"
+},
+{
+"w": "responsibility",
+"s": 89.14,
+"e": 89.8,
+"speaker": "LAWRENCE"
+},
+{
+"w": "for",
+"s": 89.8,
+"e": 90.3,
+"speaker": "LAWRENCE"
+},
+{
+"w": "the",
+"s": 90.3,
+"e": 90.44,
+"speaker": "LAWRENCE"
+},
+{
+"w": "fees.",
+"s": 90.44,
+"e": 90.66,
+"speaker": "LAWRENCE"
+},
+{
+"w": "So",
+"s": 90.86,
+"e": 90.86,
+"speaker": "LAWRENCE"
+},
+{
+"w": "I'm",
+"s": 90.86,
+"e": 90.96,
+"speaker": "LAWRENCE"
+},
+{
+"w": "not,",
+"s": 90.96,
+"e": 91.18,
+"speaker": "LAWRENCE"
+},
+{
+"w": "I",
+"s": 91.5,
+"e": 91.58,
+"speaker": "LAWRENCE"
+},
+{
+"w": "don't",
+"s": 91.58,
+"e": 91.7,
+"speaker": "LAWRENCE"
+},
+{
+"w": "know",
+"s": 91.7,
+"e": 91.92,
+"speaker": "LAWRENCE"
+},
+{
+"w": "who",
+"s": 91.92,
+"e": 92.14,
+"speaker": "LAWRENCE"
+},
+{
+"w": "is",
+"s": 92.14,
+"e": 92.62,
+"speaker": "LAWRENCE"
+},
+{
+"w": "doing",
+"s": 92.62,
+"e": 92.94,
+"speaker": "LAWRENCE"
+},
+{
+"w": "the",
+"s": 92.94,
+"e": 93.12,
+"speaker": "LAWRENCE"
+},
+{
+"w": "fees,",
+"s": 93.12,
+"e": 93.34,
+"speaker": "LAWRENCE"
+},
+{
+"w": "but",
+"s": 93.34,
+"e": 93.58,
+"speaker": "LAWRENCE"
+},
+{
+"w": "we",
+"s": 93.58,
+"e": 93.9,
+"speaker": "LAWRENCE"
+},
+{
+"w": "ask",
+"s": 93.9,
+"e": 94.24,
+"speaker": "LAWRENCE"
+},
+{
+"w": "that",
+"s": 94.24,
+"e": 94.44,
+"speaker": "LAWRENCE"
+},
+{
+"w": "question",
+"s": 94.44,
+"e": 94.8,
+"speaker": "LAWRENCE"
+},
+{
+"w": "to",
+"s": 94.8,
+"e": 95.16,
+"speaker": "LAWRENCE"
+},
+{
+"w": "the",
+"s": 95.16,
+"e": 95.32,
+"speaker": "LAWRENCE"
+},
+{
+"w": "venues",
+"s": 95.32,
+"e": 95.62,
+"speaker": "LAWRENCE"
+},
+{
+"w": "and",
+"s": 95.62,
+"e": 95.84,
+"speaker": "LAWRENCE"
+},
+{
+"w": "they",
+"s": 95.84,
+"e": 96.04,
+"speaker": "LAWRENCE"
+},
+{
+"w": "say,",
+"s": 96.04,
+"e": 96.36,
+"speaker": "LAWRENCE"
+},
+{
+"w": "not",
+"s": 96.48,
+"e": 96.86,
+"speaker": "LAWRENCE"
+},
+{
+"w": "only",
+"s": 96.86,
+"e": 97.12,
+"speaker": "LAWRENCE"
+},
+{
+"w": "do",
+"s": 97.12,
+"e": 97.28,
+"speaker": "LAWRENCE"
+},
+{
+"w": "we",
+"s": 97.28,
+"e": 97.42,
+"speaker": "LAWRENCE"
+},
+{
+"w": "not",
+"s": 97.42,
+"e": 97.64,
+"speaker": "LAWRENCE"
+},
+{
+"w": "choose",
+"s": 97.64,
+"e": 97.94,
+"speaker": "LAWRENCE"
+},
+{
+"w": "what",
+"s": 97.94,
+"e": 98.12,
+"speaker": "LAWRENCE"
+},
+{
+"w": "it",
+"s": 98.12,
+"e": 98.24,
+"speaker": "LAWRENCE"
+},
+{
+"w": "is,",
+"s": 98.24,
+"e": 98.56,
+"speaker": "LAWRENCE"
+},
+{
+"w": "we",
+"s": 98.64,
+"e": 99.0,
+"speaker": "LAWRENCE"
+},
+{
+"w": "don't",
+"s": 99.0,
+"e": 99.14,
+"speaker": "LAWRENCE"
+},
+{
+"w": "even",
+"s": 99.14,
+"e": 99.32,
+"speaker": "LAWRENCE"
+},
+{
+"w": "know",
+"s": 99.32,
+"e": 99.52,
+"speaker": "LAWRENCE"
+},
+{
+"w": "what",
+"s": 99.52,
+"e": 99.7,
+"speaker": "LAWRENCE"
+},
+{
+"w": "it",
+"s": 99.7,
+"e": 99.82,
+"speaker": "LAWRENCE"
+},
+{
+"w": "is.",
+"s": 99.82,
+"e": 99.96,
+"speaker": "LAWRENCE"
+},
+{
+"w": "We",
+"s": 100.06,
+"e": 100.1,
+"speaker": "LAWRENCE"
+},
+{
+"w": "can't",
+"s": 100.1,
+"e": 100.28,
+"speaker": "LAWRENCE"
+},
+{
+"w": "even",
+"s": 100.28,
+"e": 100.44,
+"speaker": "LAWRENCE"
+},
+{
+"w": "tell",
+"s": 100.44,
+"e": 100.7,
+"speaker": "LAWRENCE"
+},
+{
+"w": "you",
+"s": 100.7,
+"e": 100.8,
+"speaker": "LAWRENCE"
+},
+{
+"w": "what",
+"s": 100.8,
+"e": 100.92,
+"speaker": "LAWRENCE"
+},
+{
+"w": "it's",
+"s": 100.92,
+"e": 101.08,
+"speaker": "LAWRENCE"
+},
+{
+"w": "going",
+"s": 101.08,
+"e": 101.2,
+"speaker": "LAWRENCE"
+},
+{
+"w": "to",
+"s": 101.2,
+"e": 101.28,
+"speaker": "LAWRENCE"
+},
+{
+"w": "be.",
+"s": 101.28,
+"e": 101.46,
+"speaker": "LAWRENCE"
+},
+{
+"w": "So",
+"s": 101.64,
+"e": 101.68,
+"speaker": "LAWRENCE"
+},
+{
+"w": "I",
+"s": 101.68,
+"e": 101.84,
+"speaker": "LAWRENCE"
+},
+{
+"w": "don't",
+"s": 101.84,
+"e": 101.98,
+"speaker": "LAWRENCE"
+},
+{
+"w": "know",
+"s": 101.98,
+"e": 102.14,
+"speaker": "LAWRENCE"
+},
+{
+"w": "where",
+"s": 102.14,
+"e": 102.3,
+"speaker": "LAWRENCE"
+},
+{
+"w": "the",
+"s": 102.3,
+"e": 102.48,
+"speaker": "LAWRENCE"
+},
+{
+"w": "answer",
+"s": 102.48,
+"e": 102.7,
+"speaker": "LAWRENCE"
+},
+{
+"w": "lies,",
+"s": 102.7,
+"e": 103.02,
+"speaker": "LAWRENCE"
+},
+{
+"w": "but",
+"s": 103.24,
+"e": 103.42,
+"speaker": "LAWRENCE"
+},
+{
+"w": "no",
+"s": 103.42,
+"e": 103.66,
+"speaker": "LAWRENCE"
+},
+{
+"w": "one's",
+"s": 103.66,
+"e": 104.1,
+"speaker": "LAWRENCE"
+},
+{
+"w": "taking",
+"s": 104.1,
+"e": 104.38,
+"speaker": "LAWRENCE"
+},
+{
+"w": "responsibility.",
+"s": 104.38,
+"e": 104.6,
+"speaker": "LAWRENCE"
+},
+{
+"w": "Last",
+"s": 104.88,
+"e": 104.88,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "word,",
+"s": 104.88,
+"e": 105.1,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Ms.",
+"s": 105.26,
+"e": 105.36,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Bradish.",
+"s": 105.46,
+"e": 105.74,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Transparency",
+"s": 106.46,
+"e": 106.82,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "would",
+"s": 106.82,
+"e": 107.18,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "be",
+"s": 107.18,
+"e": 107.3,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "helpful",
+"s": 107.3,
+"e": 107.56,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "to",
+"s": 107.56,
+"e": 107.82,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "know",
+"s": 107.82,
+"e": 108.0,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "what",
+"s": 108.0,
+"e": 108.28,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "the",
+"s": 108.28,
+"e": 108.42,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "fees",
+"s": 108.42,
+"e": 108.6,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "are,",
+"s": 108.6,
+"e": 108.82,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "is",
+"s": 108.82,
+"e": 109.04,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "that",
+"s": 109.04,
+"e": 109.18,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "right?",
+"s": 109.18,
+"e": 109.38,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Yes,",
+"s": 109.82,
+"e": 110.0,
+"speaker": "BRADISH"
+},
+{
+"w": "absolutely.",
+"s": 110.08,
+"e": 110.54,
+"speaker": "BRADISH"
+},
+{
+"w": "The",
+"s": 110.8,
+"e": 111.06,
+"speaker": "BRADISH"
+},
+{
+"w": "market",
+"s": 111.06,
+"e": 111.26,
+"speaker": "BRADISH"
+},
+{
+"w": "can't",
+"s": 111.26,
+"e": 111.56,
+"speaker": "BRADISH"
+},
+{
+"w": "work",
+"s": 111.56,
+"e": 111.68,
+"speaker": "BRADISH"
+},
+{
+"w": "well",
+"s": 111.68,
+"e": 111.9,
+"speaker": "BRADISH"
+},
+{
+"w": "without",
+"s": 111.9,
+"e": 112.2,
+"speaker": "BRADISH"
+},
+{
+"w": "transparency.",
+"s": 112.2,
+"e": 112.62,
+"speaker": "BRADISH"
+},
+{
+"w": "That's",
+"s": 112.62,
+"e": 112.98,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "clearly,",
+"s": 112.98,
+"e": 113.24,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "there",
+"s": 113.36,
+"e": 113.44,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "isn't",
+"s": 113.44,
+"e": 113.72,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "transparency",
+"s": 113.72,
+"e": 114.26,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "when",
+"s": 114.26,
+"e": 114.48,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "no",
+"s": 114.48,
+"e": 114.64,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "one",
+"s": 114.64,
+"e": 114.74,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "knows",
+"s": 114.74,
+"e": 114.96,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "who",
+"s": 114.96,
+"e": 115.1,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "sets",
+"s": 115.1,
+"e": 115.34,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "the",
+"s": 115.34,
+"e": 115.5,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "fees.",
+"s": 115.5,
+"e": 115.74,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Okay,",
+"s": 116.32,
+"e": 116.42,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "with",
+"s": 116.44,
+"e": 116.64,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "that,",
+"s": 116.64,
+"e": 117.08,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Senator",
+"s": 117.56,
+"e": 117.66,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Cornyn.",
+"s": 117.66,
+"e": 118.06,
+"speaker": "SEN. KLOBUCHAR"
+},
+{
+"w": "Thank",
+"s": 120.06,
+"e": 120.54,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "you",
+"s": 120.54,
+"e": 120.68,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "very",
+"s": 120.68,
+"e": 120.86,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "much.",
+"s": 120.86,
+"e": 121.28,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "Appreciate",
+"s": 121.66,
+"e": 121.96,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "all",
+"s": 121.96,
+"e": 122.12,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "the",
+"s": 122.12,
+"e": 122.28,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "witnesses",
+"s": 122.28,
+"e": 122.62,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "being",
+"s": 122.62,
+"e": 123.04,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "here.",
+"s": 123.04,
+"e": 123.44,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "And",
+"s": 123.98,
+"e": 123.98,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "this",
+"s": 123.98,
+"e": 124.9,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "obviously",
+"s": 125.56,
+"e": 126.12,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "is",
+"s": 126.12,
+"e": 126.5,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "concerning",
+"s": 128.35,
+"e": 128.84,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "status",
+"s": 128.84,
+"e": 130.22,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "quo.",
+"s": 130.22,
+"e": 130.6,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "I",
+"s": 130.98,
+"e": 131.02,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "just",
+"s": 131.02,
+"e": 131.42,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "want",
+"s": 131.42,
+"e": 131.62,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "to",
+"s": 131.62,
+"e": 131.92,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "reflect",
+"s": 131.92,
+"e": 132.42,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "a",
+"s": 132.42,
+"e": 133.04,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "couple",
+"s": 133.04,
+"e": 133.24,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "of",
+"s": 133.24,
+"e": 133.36,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "years",
+"s": 133.36,
+"e": 133.56,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "back",
+"s": 133.56,
+"e": 133.96,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "during",
+"s": 134.62,
+"e": 135.1,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "the",
+"s": 135.1,
+"e": 135.3,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "height",
+"s": 135.3,
+"e": 135.46,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "of",
+"s": 135.46,
+"e": 135.6,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "the",
+"s": 135.6,
+"e": 135.78,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "pandemic,",
+"s": 135.78,
+"e": 136.32,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "we",
+"s": 136.42,
+"e": 136.58,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "wondered",
+"s": 136.58,
+"e": 136.82,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "whether",
+"s": 136.82,
+"e": 137.18,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "any",
+"s": 137.18,
+"e": 137.4,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "of",
+"s": 137.4,
+"e": 137.52,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "these",
+"s": 137.52,
+"e": 137.7,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "venues",
+"s": 137.7,
+"e": 138.1,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "would,",
+"s": 138.1,
+"e": 138.46,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "many",
+"s": 138.72,
+"e": 138.94,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "of",
+"s": 138.94,
+"e": 139.08,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "these",
+"s": 139.08,
+"e": 139.22,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "venues",
+"s": 139.22,
+"e": 139.48,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "would",
+"s": 139.48,
+"e": 139.74,
+"speaker": "SEN. CORNYN"
+},
+{
+"w": "serve.",
+"s": 139.74,
+"e": 139.96,
+"speaker": "SEN. CORNYN"
+}
+]
