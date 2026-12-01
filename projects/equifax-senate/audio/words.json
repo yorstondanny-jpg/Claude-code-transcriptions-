@@ -1,0 +1,10178 @@
+[
+{
+"w": "experts",
+"s": 0.0,
+"e": 0.86,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "who",
+"s": 0.86,
+"e": 1.44,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "do",
+"s": 1.44,
+"e": 1.56,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "this",
+"s": 1.56,
+"e": 1.68,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "for",
+"s": 1.68,
+"e": 1.86,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 1.86,
+"e": 2.0,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "living,",
+"s": 2.0,
+"e": 2.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 2.84,
+"e": 2.9,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "complexity,",
+"s": 2.9,
+"e": 3.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 3.6,
+"e": 3.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "size,",
+"s": 3.7,
+"e": 4.14,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 4.38,
+"e": 4.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "movement",
+"s": 4.4,
+"e": 4.66,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "of",
+"s": 4.66,
+"e": 4.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "data.",
+"s": 4.92,
+"e": 5.08,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "You",
+"s": 5.1,
+"e": 5.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "don't",
+"s": 5.1,
+"e": 5.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "do",
+"s": 5.1,
+"e": 5.24,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "it",
+"s": 5.24,
+"e": 5.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "very",
+"s": 5.42,
+"e": 5.66,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "well",
+"s": 5.66,
+"e": 5.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "for",
+"s": 5.94,
+"e": 6.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 6.2,
+"e": 6.38,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "living,",
+"s": 6.38,
+"e": 6.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "except",
+"s": 6.64,
+"e": 7.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 7.04,
+"e": 7.24,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 7.24,
+"e": 7.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "extent",
+"s": 7.4,
+"e": 7.74,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 7.74,
+"e": 7.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 7.98,
+"e": 8.14,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "make",
+"s": 8.14,
+"e": 8.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "massive",
+"s": 8.42,
+"e": 9.24,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "profits",
+"s": 9.24,
+"e": 9.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "off",
+"s": 9.92,
+"e": 10.26,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "of",
+"s": 10.26,
+"e": 10.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "making",
+"s": 10.46,
+"e": 10.68,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "mistakes.",
+"s": 10.68,
+"e": 11.22,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "I",
+"s": 11.64,
+"e": 11.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "understand",
+"s": 11.72,
+"e": 12.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 12.12,
+"e": 12.34,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "do",
+"s": 12.34,
+"e": 12.48,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "this",
+"s": 12.48,
+"e": 12.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "for",
+"s": 12.64,
+"e": 12.82,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 12.82,
+"e": 12.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "living,",
+"s": 12.96,
+"e": 13.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "but",
+"s": 13.18,
+"e": 13.36,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 13.36,
+"e": 13.58,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 13.58,
+"e": 13.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "extent",
+"s": 13.72,
+"e": 13.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 13.98,
+"e": 14.22,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "none",
+"s": 14.22,
+"e": 14.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "of",
+"s": 14.4,
+"e": 14.58,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "us",
+"s": 14.58,
+"e": 14.74,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "have",
+"s": 14.74,
+"e": 15.48,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 15.48,
+"e": 16.3,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "volition",
+"s": 16.3,
+"e": 17.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 17.04,
+"e": 17.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "enter",
+"s": 17.64,
+"e": 17.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "into",
+"s": 17.94,
+"e": 18.3,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 18.3,
+"e": 18.54,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "contract",
+"s": 18.54,
+"e": 18.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "with",
+"s": 18.96,
+"e": 19.26,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you,",
+"s": 19.26,
+"e": 19.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 19.64,
+"e": 19.78,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "are",
+"s": 19.78,
+"e": 19.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "not",
+"s": 19.92,
+"e": 20.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "doing",
+"s": 20.12,
+"e": 20.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "it",
+"s": 20.42,
+"e": 20.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "well",
+"s": 20.94,
+"e": 21.3,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "for",
+"s": 21.3,
+"e": 21.56,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 21.56,
+"e": 21.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "living,",
+"s": 21.72,
+"e": 21.9,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "except",
+"s": 21.9,
+"e": 22.3,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 22.3,
+"e": 22.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 22.52,
+"e": 22.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "are",
+"s": 22.64,
+"e": 22.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "all",
+"s": 22.72,
+"e": 22.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "making",
+"s": 22.98,
+"e": 23.28,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 23.28,
+"e": 23.62,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "very",
+"s": 23.62,
+"e": 23.82,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "nice",
+"s": 23.82,
+"e": 24.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "living",
+"s": 24.1,
+"e": 24.44,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "at",
+"s": 24.44,
+"e": 24.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "it.",
+"s": 24.72,
+"e": 24.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Thank",
+"s": 25.42,
+"e": 25.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you,",
+"s": 25.6,
+"e": 25.68,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Mr.",
+"s": 25.84,
+"e": 25.86,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Chairman.",
+"s": 26.16,
+"e": 26.16,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Thank",
+"s": 26.16,
+"e": 27.24,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you,",
+"s": 27.24,
+"e": 28.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Senator",
+"s": 28.34,
+"e": 28.34,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Schatz.",
+"s": 28.34,
+"e": 28.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Before",
+"s": 28.74,
+"e": 28.9,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "calling",
+"s": 28.9,
+"e": 29.16,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Senator",
+"s": 29.16,
+"e": 29.48,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Kennedy,",
+"s": 29.48,
+"e": 29.74,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "I",
+"s": 29.9,
+"e": 30.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "want",
+"s": 30.04,
+"e": 30.24,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 30.24,
+"e": 30.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "do",
+"s": 30.46,
+"e": 30.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 30.92,
+"e": 31.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "clarification.",
+"s": 31.12,
+"e": 31.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Senator",
+"s": 31.8,
+"e": 32.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Sass",
+"s": 32.1,
+"e": 32.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "asked",
+"s": 32.5,
+"e": 33.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "about",
+"s": 33.6,
+"e": 34.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "if",
+"s": 34.06,
+"e": 34.3,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 34.3,
+"e": 34.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "had",
+"s": 34.4,
+"e": 34.56,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "state",
+"s": 34.56,
+"e": 34.9,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "-by",
+"s": 34.9,
+"e": 35.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "-state",
+"s": 35.1,
+"e": 35.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "information.",
+"s": 35.42,
+"e": 36.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "You",
+"s": 36.52,
+"e": 36.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "seemed",
+"s": 36.6,
+"e": 37.0,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "unsure.",
+"s": 37.0,
+"e": 37.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Your",
+"s": 38.32,
+"e": 38.32,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "team",
+"s": 38.32,
+"e": 39.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "informed",
+"s": 39.04,
+"e": 40.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 40.06,
+"e": 40.38,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "in",
+"s": 40.38,
+"e": 41.22,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "real",
+"s": 41.22,
+"e": 41.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "time",
+"s": 41.42,
+"e": 41.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that,",
+"s": 41.76,
+"e": 42.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "in",
+"s": 42.12,
+"e": 42.38,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "fact,",
+"s": 42.38,
+"e": 42.56,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 42.74,
+"e": 43.0,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "did",
+"s": 43.0,
+"e": 43.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "have",
+"s": 43.2,
+"e": 43.48,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that.",
+"s": 43.48,
+"e": 43.8,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Chairman",
+"s": 44.54,
+"e": 44.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Crapo",
+"s": 44.7,
+"e": 45.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 45.04,
+"e": 45.14,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "I",
+"s": 45.14,
+"e": 45.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "had",
+"s": 45.18,
+"e": 45.32,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "sent",
+"s": 45.32,
+"e": 45.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 45.42,
+"e": 45.54,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "letter",
+"s": 45.54,
+"e": 45.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "September",
+"s": 45.72,
+"e": 46.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "22nd",
+"s": 46.2,
+"e": 47.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "requesting",
+"s": 47.1,
+"e": 47.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 47.76,
+"e": 48.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "state",
+"s": 48.18,
+"e": 48.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "-level",
+"s": 48.6,
+"e": 48.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "data",
+"s": 48.94,
+"e": 49.66,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "on",
+"s": 49.66,
+"e": 50.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "victims.",
+"s": 50.06,
+"e": 50.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "So",
+"s": 51.9,
+"e": 52.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "it",
+"s": 52.04,
+"e": 52.16,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "appears",
+"s": 52.16,
+"e": 52.36,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 52.36,
+"e": 52.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "your",
+"s": 52.64,
+"e": 52.82,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "team",
+"s": 52.82,
+"e": 53.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "has",
+"s": 53.1,
+"e": 53.36,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "this",
+"s": 53.36,
+"e": 53.54,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "information.",
+"s": 53.54,
+"e": 53.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Why",
+"s": 54.18,
+"e": 54.3,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "was",
+"s": 54.3,
+"e": 54.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "it",
+"s": 54.5,
+"e": 54.68,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "not",
+"s": 54.68,
+"e": 54.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "provided",
+"s": 54.98,
+"e": 55.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 55.52,
+"e": 56.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "us",
+"s": 56.1,
+"e": 56.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "in",
+"s": 56.46,
+"e": 56.9,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "response",
+"s": 56.9,
+"e": 57.26,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 57.26,
+"e": 57.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "our",
+"s": 57.5,
+"e": 57.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "September",
+"s": 57.64,
+"e": 57.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "22nd",
+"s": 57.94,
+"e": 58.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "letter",
+"s": 58.64,
+"e": 58.82,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 58.82,
+"e": 59.22,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 59.22,
+"e": 59.38,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Chairman",
+"s": 59.38,
+"e": 59.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 59.6,
+"e": 59.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "me,",
+"s": 59.76,
+"e": 60.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 60.74,
+"e": 60.86,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "state",
+"s": 60.86,
+"e": 61.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "-by",
+"s": 61.1,
+"e": 61.26,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "-state",
+"s": 61.26,
+"e": 61.56,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "data?",
+"s": 61.56,
+"e": 61.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "I",
+"s": 66.34,
+"e": 66.78,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "was",
+"s": 66.78,
+"e": 67.22,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "just",
+"s": 67.22,
+"e": 67.36,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "informed",
+"s": 67.36,
+"e": 67.78,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "by",
+"s": 67.78,
+"e": 68.56,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Senator",
+"s": 68.56,
+"e": 69.58,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Chambliss",
+"s": 69.58,
+"e": 70.28,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 70.28,
+"e": 70.44,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "it",
+"s": 70.44,
+"e": 70.56,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "was",
+"s": 70.56,
+"e": 70.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "given",
+"s": 70.72,
+"e": 70.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 70.96,
+"e": 71.14,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "each",
+"s": 71.14,
+"e": 71.28,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "of",
+"s": 71.28,
+"e": 71.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 71.42,
+"e": 71.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "state",
+"s": 71.5,
+"e": 71.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "AGs",
+"s": 71.72,
+"e": 72.86,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "earlier.",
+"s": 72.86,
+"e": 73.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "There",
+"s": 75.02,
+"e": 75.02,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "was,",
+"s": 75.02,
+"e": 75.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "as",
+"s": 75.26,
+"e": 75.36,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 75.36,
+"e": 75.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "saw,",
+"s": 75.5,
+"e": 75.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 75.76,
+"e": 75.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "release",
+"s": 75.92,
+"e": 76.08,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "by",
+"s": 76.08,
+"e": 76.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 76.42,
+"e": 76.56,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "company,",
+"s": 76.56,
+"e": 76.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "I",
+"s": 77.7,
+"e": 77.8,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "believe",
+"s": 77.8,
+"e": 77.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "it",
+"s": 77.84,
+"e": 77.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "was",
+"s": 77.96,
+"e": 78.08,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Monday,",
+"s": 78.08,
+"e": 78.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "of",
+"s": 78.7,
+"e": 78.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "another",
+"s": 78.76,
+"e": 79.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "2",
+"s": 79.04,
+"e": 79.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": ".5",
+"s": 79.2,
+"e": 79.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "million",
+"s": 79.7,
+"e": 79.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "consumers",
+"s": 79.92,
+"e": 80.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "impacted.",
+"s": 80.4,
+"e": 80.8,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "That",
+"s": 81.0,
+"e": 81.08,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "has",
+"s": 81.08,
+"e": 81.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "not",
+"s": 81.2,
+"e": 81.38,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "yet",
+"s": 81.38,
+"e": 81.54,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "been",
+"s": 81.54,
+"e": 81.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "distributed",
+"s": 81.7,
+"e": 82.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 82.06,
+"e": 82.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 82.72,
+"e": 82.9,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "AGs.",
+"s": 82.9,
+"e": 83.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "I",
+"s": 83.24,
+"e": 83.28,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "am",
+"s": 83.28,
+"e": 83.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "told",
+"s": 83.4,
+"e": 83.58,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 83.58,
+"e": 83.74,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "state",
+"s": 83.74,
+"e": 84.26,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "AGs",
+"s": 84.26,
+"e": 84.58,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "have",
+"s": 84.58,
+"e": 84.74,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 84.74,
+"e": 84.9,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "record.",
+"s": 84.9,
+"e": 85.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Okay,",
+"s": 85.52,
+"e": 85.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "we",
+"s": 85.7,
+"e": 86.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "are",
+"s": 86.12,
+"e": 86.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "not",
+"s": 86.18,
+"e": 86.32,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 86.32,
+"e": 86.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "state",
+"s": 86.5,
+"e": 86.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "AGs,",
+"s": 86.7,
+"e": 87.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 87.28,
+"e": 87.34,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 87.34,
+"e": 87.78,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Chairman",
+"s": 87.78,
+"e": 88.0,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "of",
+"s": 88.0,
+"e": 88.16,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 88.16,
+"e": 88.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Banking",
+"s": 88.2,
+"e": 88.38,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Committee",
+"s": 88.38,
+"e": 88.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 88.64,
+"e": 88.78,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 88.78,
+"e": 88.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Ranking",
+"s": 88.84,
+"e": 89.02,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Member",
+"s": 89.02,
+"e": 89.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "co",
+"s": 89.4,
+"e": 89.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "-signed",
+"s": 89.76,
+"e": 90.0,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 90.0,
+"e": 90.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "letter.",
+"s": 90.2,
+"e": 90.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "We",
+"s": 90.54,
+"e": 90.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "do",
+"s": 90.64,
+"e": 90.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 90.76,
+"e": 90.88,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "lot",
+"s": 90.88,
+"e": 90.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "of",
+"s": 90.98,
+"e": 91.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "things",
+"s": 91.1,
+"e": 91.28,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "bipartisanly",
+"s": 91.28,
+"e": 91.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "in",
+"s": 91.96,
+"e": 92.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "this",
+"s": 92.04,
+"e": 92.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "committee,",
+"s": 92.2,
+"e": 92.48,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 92.48,
+"e": 93.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 93.1,
+"e": 93.48,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "letter",
+"s": 93.48,
+"e": 93.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "was",
+"s": 93.72,
+"e": 93.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "sent,",
+"s": 93.96,
+"e": 94.34,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "looks",
+"s": 94.5,
+"e": 95.16,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "like,",
+"s": 95.16,
+"e": 95.36,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "two",
+"s": 95.36,
+"e": 95.54,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "full",
+"s": 95.54,
+"e": 95.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "weeks",
+"s": 95.84,
+"e": 96.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "ago,",
+"s": 96.06,
+"e": 96.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 96.5,
+"e": 97.08,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "it",
+"s": 97.08,
+"e": 97.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "was",
+"s": 97.4,
+"e": 97.54,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "not",
+"s": 97.54,
+"e": 97.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "provided.",
+"s": 97.7,
+"e": 98.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "So",
+"s": 98.18,
+"e": 98.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "I",
+"s": 98.4,
+"e": 98.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "hope",
+"s": 98.52,
+"e": 98.66,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 98.66,
+"e": 98.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 98.84,
+"e": 98.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "will",
+"s": 98.96,
+"e": 99.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "get",
+"s": 99.06,
+"e": 99.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 99.2,
+"e": 99.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 99.4,
+"e": 99.54,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "us",
+"s": 99.54,
+"e": 99.68,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "quickly,",
+"s": 99.68,
+"e": 99.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 99.98,
+"e": 100.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 100.18,
+"e": 100.36,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "is",
+"s": 100.36,
+"e": 100.48,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "not",
+"s": 100.48,
+"e": 100.74,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 100.74,
+"e": 100.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "way",
+"s": 100.98,
+"e": 101.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 101.12,
+"e": 101.28,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 101.28,
+"e": 101.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "should",
+"s": 101.42,
+"e": 101.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "operate.",
+"s": 101.6,
+"e": 101.9,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Senator",
+"s": 102.18,
+"e": 102.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Kennedy.",
+"s": 102.2,
+"e": 102.56,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Thank",
+"s": 103.96,
+"e": 104.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you,",
+"s": 104.44,
+"e": 104.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Mr.",
+"s": 105.22,
+"e": 105.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Chairman.",
+"s": 105.52,
+"e": 105.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Thank",
+"s": 105.92,
+"e": 106.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 106.06,
+"e": 106.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "for",
+"s": 106.2,
+"e": 106.32,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "being",
+"s": 106.32,
+"e": 106.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "here.",
+"s": 106.54,
+"e": 106.72,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 106.8,
+"e": 106.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "am",
+"s": 106.8,
+"e": 106.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "over",
+"s": 106.82,
+"e": 106.98,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "here,",
+"s": 106.98,
+"e": 107.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Mr.",
+"s": 107.22,
+"e": 107.46,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Schmidt.",
+"s": 107.56,
+"e": 107.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 109.0,
+"e": 109.48,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "found",
+"s": 109.48,
+"e": 109.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "out",
+"s": 109.74,
+"e": 110.08,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "about",
+"s": 110.08,
+"e": 110.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Equifax's",
+"s": 110.84,
+"e": 111.88,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "contract",
+"s": 111.88,
+"e": 112.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "with",
+"s": 112.3,
+"e": 112.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 112.64,
+"e": 112.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Internal",
+"s": 112.82,
+"e": 113.18,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Revenue",
+"s": 113.18,
+"e": 113.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Service",
+"s": 113.58,
+"e": 114.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "in",
+"s": 114.24,
+"e": 115.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "an",
+"s": 115.66,
+"e": 115.86,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "interview",
+"s": 115.86,
+"e": 116.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "this",
+"s": 116.24,
+"e": 116.52,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "morning",
+"s": 116.52,
+"e": 116.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "with",
+"s": 116.9,
+"e": 117.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Stuart",
+"s": 117.2,
+"e": 117.62,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Varney.",
+"s": 117.62,
+"e": 118.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "How",
+"s": 119.72,
+"e": 120.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "big",
+"s": 120.2,
+"e": 120.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "is",
+"s": 120.42,
+"e": 120.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 120.58,
+"e": 120.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "contract?",
+"s": 120.78,
+"e": 121.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Senator,",
+"s": 123.32,
+"e": 123.54,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "I",
+"s": 123.6,
+"e": 123.8,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "saw",
+"s": 123.8,
+"e": 124.22,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "it",
+"s": 124.22,
+"e": 124.32,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "this",
+"s": 124.32,
+"e": 124.48,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "morning",
+"s": 124.48,
+"e": 124.72,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "as",
+"s": 124.72,
+"e": 124.96,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "well,",
+"s": 124.96,
+"e": 125.44,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "maybe",
+"s": 125.94,
+"e": 126.0,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "it",
+"s": 126.0,
+"e": 126.16,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "was",
+"s": 126.16,
+"e": 126.16,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "last",
+"s": 126.16,
+"e": 126.38,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "night,",
+"s": 126.38,
+"e": 126.88,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "and",
+"s": 127.7,
+"e": 128.38,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "it",
+"s": 128.38,
+"e": 128.58,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "referenced",
+"s": 128.58,
+"e": 129.18,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "a",
+"s": 129.18,
+"e": 129.44,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "$7",
+"s": 129.44,
+"e": 129.74,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": ".5",
+"s": 129.74,
+"e": 130.28,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "million",
+"s": 130.28,
+"e": 130.52,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "contract.",
+"s": 130.52,
+"e": 131.22,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "I",
+"s": 131.4,
+"e": 131.4,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "am",
+"s": 131.4,
+"e": 131.46,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "not",
+"s": 131.46,
+"e": 131.56,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "sure",
+"s": 131.56,
+"e": 131.7,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "if",
+"s": 131.7,
+"e": 131.8,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "that",
+"s": 131.8,
+"e": 131.92,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "is",
+"s": 131.92,
+"e": 132.02,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "multi",
+"s": 132.02,
+"e": 132.3,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "-year",
+"s": 132.3,
+"e": 132.66,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "or",
+"s": 132.66,
+"e": 133.28,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "multi",
+"s": 133.28,
+"e": 133.28,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "-year.",
+"s": 133.28,
+"e": 133.28,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "Do",
+"s": 133.28,
+"e": 133.36,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "you",
+"s": 133.36,
+"e": 133.78,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "have",
+"s": 133.78,
+"e": 133.96,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "other",
+"s": 133.96,
+"e": 134.2,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "contracts",
+"s": 134.2,
+"e": 134.8,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "with",
+"s": 134.8,
+"e": 135.08,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "the",
+"s": 135.08,
+"e": 135.2,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "Internal",
+"s": 135.2,
+"e": 135.56,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "Revenue",
+"s": 135.56,
+"e": 135.84,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "Service?",
+"s": 135.84,
+"e": 136.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "We",
+"s": 139.38,
+"e": 139.62,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "may,",
+"s": 139.62,
+"e": 139.8,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "sir.",
+"s": 140.1,
+"e": 140.1,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "I",
+"s": 140.22,
+"e": 140.44,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "am",
+"s": 140.44,
+"e": 140.44,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "not",
+"s": 140.44,
+"e": 140.56,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "aware",
+"s": 140.56,
+"e": 140.74,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "of",
+"s": 140.74,
+"e": 140.88,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "it.",
+"s": 140.88,
+"e": 141.22,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Could",
+"s": 141.48,
+"e": 141.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 141.7,
+"e": 141.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "get",
+"s": 141.82,
+"e": 142.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 142.04,
+"e": 142.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 142.24,
+"e": 142.5,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "list",
+"s": 142.5,
+"e": 142.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "of",
+"s": 142.92,
+"e": 144.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "all",
+"s": 144.02,
+"e": 144.22,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "of",
+"s": 144.22,
+"e": 144.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Equifax's",
+"s": 144.42,
+"e": 145.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "contracts",
+"s": 145.3,
+"e": 145.88,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "with",
+"s": 145.88,
+"e": 146.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "various",
+"s": 146.84,
+"e": 147.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "governments?",
+"s": 147.44,
+"e": 148.22,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Yes,",
+"s": 149.46,
+"e": 149.66,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "Senator,",
+"s": 149.7,
+"e": 149.86,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "we",
+"s": 149.9,
+"e": 150.0,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "can",
+"s": 150.0,
+"e": 150.08,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "do",
+"s": 150.08,
+"e": 150.18,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "that.",
+"s": 150.18,
+"e": 150.4,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "The",
+"s": 151.5,
+"e": 152.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "contract,",
+"s": 152.06,
+"e": 152.62,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 152.96,
+"e": 152.96,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "$7",
+"s": 152.96,
+"e": 153.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "million",
+"s": 153.82,
+"e": 154.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 154.2,
+"e": 154.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "change",
+"s": 154.44,
+"e": 154.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "contract,",
+"s": 154.82,
+"e": 155.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "does",
+"s": 155.52,
+"e": 155.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 155.64,
+"e": 155.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "involve",
+"s": 155.8,
+"e": 156.32,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "taxpayer",
+"s": 157.55,
+"e": 158.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information",
+"s": 158.42,
+"e": 159.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 159.1,
+"e": 159.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 159.38,
+"e": 159.52,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "would",
+"s": 159.52,
+"e": 159.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "have",
+"s": 159.66,
+"e": 159.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "access",
+"s": 159.82,
+"e": 160.22,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to?",
+"s": 160.22,
+"e": 160.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Senator,",
+"s": 161.6,
+"e": 162.08,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "it",
+"s": 162.12,
+"e": 162.26,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "is",
+"s": 162.26,
+"e": 162.26,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "my",
+"s": 162.26,
+"e": 162.42,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "understanding,",
+"s": 162.42,
+"e": 162.84,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "and",
+"s": 162.96,
+"e": 163.0,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "I",
+"s": 163.0,
+"e": 163.06,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "am",
+"s": 163.06,
+"e": 163.08,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "not",
+"s": 163.08,
+"e": 163.42,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "professed",
+"s": 163.42,
+"e": 164.22,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 164.22,
+"e": 164.28,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "be",
+"s": 164.28,
+"e": 164.42,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "deep",
+"s": 164.42,
+"e": 164.68,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "in",
+"s": 164.68,
+"e": 165.1,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "this",
+"s": 165.1,
+"e": 165.24,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "particular",
+"s": 165.24,
+"e": 165.64,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "contract,",
+"s": 165.64,
+"e": 166.28,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "is",
+"s": 167.4,
+"e": 167.96,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "it",
+"s": 167.96,
+"e": 168.52,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "is",
+"s": 168.52,
+"e": 168.7,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 168.7,
+"e": 168.84,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "prevent",
+"s": 168.84,
+"e": 169.24,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "fraudulent",
+"s": 169.24,
+"e": 170.58,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "access",
+"s": 170.58,
+"e": 171.04,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 171.04,
+"e": 171.76,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "the",
+"s": 171.76,
+"e": 171.9,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "IRS.",
+"s": 171.9,
+"e": 172.16,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "But",
+"s": 172.38,
+"e": 172.38,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "beyond",
+"s": 172.38,
+"e": 172.58,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "that,",
+"s": 172.58,
+"e": 172.86,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "if",
+"s": 173.46,
+"e": 173.96,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "you",
+"s": 173.96,
+"e": 174.08,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "want",
+"s": 174.08,
+"e": 174.22,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "more",
+"s": 174.22,
+"e": 174.38,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "information,",
+"s": 174.38,
+"e": 174.74,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "we",
+"s": 174.76,
+"e": 174.9,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "can",
+"s": 174.9,
+"e": 175.02,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "get",
+"s": 175.02,
+"e": 175.16,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "that",
+"s": 175.16,
+"e": 175.28,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "for",
+"s": 175.28,
+"e": 175.44,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "you.",
+"s": 175.44,
+"e": 176.06,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "Well,",
+"s": 178.76,
+"e": 179.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 179.5,
+"e": 179.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "realize",
+"s": 179.84,
+"e": 180.62,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 180.62,
+"e": 180.96,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "many",
+"s": 180.96,
+"e": 181.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Americans",
+"s": 181.2,
+"e": 181.72,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "right",
+"s": 181.72,
+"e": 182.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "now",
+"s": 182.04,
+"e": 182.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 182.34,
+"e": 182.52,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "looks",
+"s": 182.52,
+"e": 182.94,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "like",
+"s": 182.94,
+"e": 183.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "we",
+"s": 183.86,
+"e": 184.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "are",
+"s": 184.2,
+"e": 185.26,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "giving",
+"s": 185.26,
+"e": 185.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Lindsay",
+"s": 185.6,
+"e": 186.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Lohan",
+"s": 186.1,
+"e": 186.62,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 186.62,
+"e": 186.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "keys",
+"s": 186.92,
+"e": 187.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 187.12,
+"e": 187.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 187.38,
+"e": 187.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "minibar.",
+"s": 187.6,
+"e": 188.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 192.76,
+"e": 193.44,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "understand",
+"s": 193.44,
+"e": 193.7,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "your",
+"s": 193.7,
+"e": 193.86,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "point.",
+"s": 193.86,
+"e": 194.08,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "Let",
+"s": 197.68,
+"e": 198.36,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 198.36,
+"e": 198.48,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "ask",
+"s": 198.48,
+"e": 198.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 198.64,
+"e": 198.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "about",
+"s": 198.8,
+"e": 198.94,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 198.94,
+"e": 199.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "credit",
+"s": 199.12,
+"e": 199.32,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "freeze.",
+"s": 199.32,
+"e": 199.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 200.36,
+"e": 201.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "went",
+"s": 201.04,
+"e": 201.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "through",
+"s": 201.2,
+"e": 201.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that.",
+"s": 201.44,
+"e": 201.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 201.84,
+"e": 202.62,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "have",
+"s": 202.62,
+"e": 202.94,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "frozen",
+"s": 202.94,
+"e": 203.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "my",
+"s": 203.24,
+"e": 203.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "credit",
+"s": 203.54,
+"e": 203.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "at",
+"s": 203.82,
+"e": 204.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "all",
+"s": 204.04,
+"e": 204.18,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "four",
+"s": 204.18,
+"e": 204.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "of",
+"s": 204.54,
+"e": 204.76,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 204.76,
+"e": 205.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "bureaus.",
+"s": 205.54,
+"e": 206.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 208.12,
+"e": 208.72,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "would",
+"s": 208.72,
+"e": 209.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "like",
+"s": 209.02,
+"e": 209.18,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 209.18,
+"e": 209.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "commitment",
+"s": 209.38,
+"e": 209.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "from",
+"s": 209.8,
+"e": 210.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 210.2,
+"e": 210.48,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "today",
+"s": 210.48,
+"e": 211.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 211.5,
+"e": 211.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 212.58,
+"e": 212.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "are",
+"s": 212.8,
+"e": 212.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "going",
+"s": 212.92,
+"e": 213.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 213.2,
+"e": 213.48,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "ask",
+"s": 213.48,
+"e": 213.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "your",
+"s": 213.92,
+"e": 214.26,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "former",
+"s": 214.26,
+"e": 214.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "company,",
+"s": 214.9,
+"e": 215.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "though",
+"s": 215.54,
+"e": 215.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 215.54,
+"e": 215.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "think",
+"s": 215.8,
+"e": 215.98,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 215.98,
+"e": 216.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "still",
+"s": 216.12,
+"e": 216.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "own",
+"s": 216.38,
+"e": 216.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "quite",
+"s": 216.84,
+"e": 217.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 217.4,
+"e": 217.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "few",
+"s": 217.56,
+"e": 217.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "shares,",
+"s": 217.66,
+"e": 218.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 219.42,
+"e": 219.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "want",
+"s": 219.54,
+"e": 219.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 219.68,
+"e": 219.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 219.82,
+"e": 220.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "make",
+"s": 220.12,
+"e": 220.26,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 220.26,
+"e": 220.46,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "commitment",
+"s": 220.46,
+"e": 220.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 220.9,
+"e": 221.32,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "putting",
+"s": 221.32,
+"e": 221.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 221.84,
+"e": 222.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "free",
+"s": 222.12,
+"e": 222.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "app",
+"s": 222.4,
+"e": 222.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "available",
+"s": 224.8,
+"e": 225.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 225.24,
+"e": 225.62,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "anybody",
+"s": 225.62,
+"e": 226.18,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "so",
+"s": 226.18,
+"e": 226.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 226.92,
+"e": 227.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 227.12,
+"e": 227.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "can",
+"s": 227.24,
+"e": 227.5,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "just",
+"s": 227.5,
+"e": 227.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "go",
+"s": 227.7,
+"e": 227.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 227.9,
+"e": 228.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "your",
+"s": 228.02,
+"e": 228.18,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "app,",
+"s": 228.18,
+"e": 228.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "toggle",
+"s": 229.4,
+"e": 229.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "on",
+"s": 229.92,
+"e": 230.32,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 230.32,
+"e": 230.5,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "off",
+"s": 230.5,
+"e": 231.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "access",
+"s": 232.05,
+"e": 232.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 232.56,
+"e": 233.46,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "your",
+"s": 233.46,
+"e": 233.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "credit",
+"s": 233.6,
+"e": 233.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "files.",
+"s": 233.84,
+"e": 234.28,
+"speaker": "SPEAKER 1"
+},
+{
+"w": "Senator,",
+"s": 235.34,
+"e": 235.74,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "I",
+"s": 235.74,
+"e": 236.14,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "agree",
+"s": 236.14,
+"e": 236.34,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "with",
+"s": 236.34,
+"e": 236.46,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "you.",
+"s": 236.46,
+"e": 236.62,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "We",
+"s": 237.0,
+"e": 237.06,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "like",
+"s": 237.06,
+"e": 237.22,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "that",
+"s": 237.22,
+"e": 237.38,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "idea.",
+"s": 237.38,
+"e": 237.72,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "That",
+"s": 238.38,
+"e": 238.78,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "is",
+"s": 238.78,
+"e": 238.86,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "going",
+"s": 238.86,
+"e": 238.96,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 238.96,
+"e": 239.0,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "go",
+"s": 239.0,
+"e": 239.18,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "live",
+"s": 239.18,
+"e": 239.52,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "for",
+"s": 239.52,
+"e": 240.4,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "every",
+"s": 240.4,
+"e": 240.6,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "American",
+"s": 240.6,
+"e": 240.98,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "consumer.",
+"s": 240.98,
+"e": 241.52,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "The",
+"s": 242.34,
+"e": 242.66,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "end",
+"s": 242.66,
+"e": 242.78,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "of",
+"s": 242.78,
+"e": 242.94,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "January",
+"s": 242.94,
+"e": 243.26,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "2018,",
+"s": 243.26,
+"e": 244.14,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "they",
+"s": 244.38,
+"e": 244.38,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "will",
+"s": 244.38,
+"e": 244.42,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "be",
+"s": 244.42,
+"e": 244.58,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "free",
+"s": 244.58,
+"e": 244.72,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "for",
+"s": 244.72,
+"e": 244.9,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "life.",
+"s": 244.9,
+"e": 245.14,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "So",
+"s": 246.16,
+"e": 246.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 246.24,
+"e": 246.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "are",
+"s": 246.38,
+"e": 246.46,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "committing",
+"s": 246.46,
+"e": 246.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 246.74,
+"e": 246.98,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "do",
+"s": 246.98,
+"e": 247.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it?",
+"s": 247.1,
+"e": 247.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Yes,",
+"s": 247.64,
+"e": 247.9,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "Senator,",
+"s": 248.04,
+"e": 248.24,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "we",
+"s": 248.34,
+"e": 248.4,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "have",
+"s": 248.4,
+"e": 248.48,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "been",
+"s": 248.48,
+"e": 248.56,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "working",
+"s": 248.56,
+"e": 248.7,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "on",
+"s": 248.7,
+"e": 248.88,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "that",
+"s": 248.88,
+"e": 249.0,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "for",
+"s": 249.0,
+"e": 249.14,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "months.",
+"s": 249.14,
+"e": 249.42,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "This",
+"s": 253.6,
+"e": 254.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "whole",
+"s": 254.38,
+"e": 255.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "unfortunate",
+"s": 255.1,
+"e": 255.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "experience,",
+"s": 255.9,
+"e": 256.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Mr.",
+"s": 257.0,
+"e": 257.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Smith,",
+"s": 257.2,
+"e": 257.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "has",
+"s": 257.94,
+"e": 258.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "raised",
+"s": 258.2,
+"e": 259.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "larger",
+"s": 259.4,
+"e": 260.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "issues.",
+"s": 260.58,
+"e": 261.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "One",
+"s": 262.72,
+"e": 263.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "of",
+"s": 263.3,
+"e": 263.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 263.78,
+"e": 263.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "issues",
+"s": 263.92,
+"e": 264.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 264.2,
+"e": 264.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it",
+"s": 264.4,
+"e": 264.52,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "has",
+"s": 264.52,
+"e": 264.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "raised",
+"s": 264.68,
+"e": 265.22,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "is",
+"s": 265.22,
+"e": 266.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 266.2,
+"e": 266.86,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "whom",
+"s": 266.86,
+"e": 267.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "does",
+"s": 267.4,
+"e": 267.72,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "your",
+"s": 267.72,
+"e": 267.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "former",
+"s": 267.92,
+"e": 268.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "company,",
+"s": 268.34,
+"e": 268.86,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 269.1,
+"e": 269.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "call",
+"s": 269.3,
+"e": 269.52,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it",
+"s": 269.52,
+"e": 269.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "your",
+"s": 269.66,
+"e": 269.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "current",
+"s": 269.8,
+"e": 270.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "company",
+"s": 270.04,
+"e": 270.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "because",
+"s": 270.44,
+"e": 270.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 270.68,
+"e": 271.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "are",
+"s": 271.58,
+"e": 271.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "still",
+"s": 271.7,
+"e": 271.86,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "working",
+"s": 271.86,
+"e": 272.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "there,",
+"s": 272.24,
+"e": 272.63,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 273.84,
+"e": 274.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "whom",
+"s": 274.44,
+"e": 274.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "does",
+"s": 274.7,
+"e": 275.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "your",
+"s": 275.78,
+"e": 276.22,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "company",
+"s": 276.22,
+"e": 276.62,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "have",
+"s": 276.62,
+"e": 276.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "an",
+"s": 276.82,
+"e": 276.98,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "obligation?",
+"s": 276.98,
+"e": 277.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "My",
+"s": 277.42,
+"e": 277.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "understanding",
+"s": 277.82,
+"e": 278.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "of",
+"s": 278.24,
+"e": 278.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "your",
+"s": 278.54,
+"e": 278.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "business",
+"s": 278.68,
+"e": 279.08,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "model",
+"s": 279.08,
+"e": 279.48,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "is",
+"s": 279.48,
+"e": 279.86,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 279.86,
+"e": 280.16,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 280.16,
+"e": 281.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "collect",
+"s": 281.2,
+"e": 281.72,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "my",
+"s": 281.72,
+"e": 282.08,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information",
+"s": 282.08,
+"e": 282.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "without",
+"s": 282.95,
+"e": 284.86,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "my",
+"s": 284.86,
+"e": 285.16,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "permission.",
+"s": 285.16,
+"e": 285.52,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "You",
+"s": 286.0,
+"e": 286.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "get",
+"s": 286.04,
+"e": 286.22,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 286.22,
+"e": 286.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information.",
+"s": 286.4,
+"e": 286.94,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "You",
+"s": 287.88,
+"e": 288.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "take",
+"s": 288.06,
+"e": 288.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it",
+"s": 288.38,
+"e": 288.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "along",
+"s": 288.64,
+"e": 289.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "with",
+"s": 289.06,
+"e": 289.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "everyone",
+"s": 289.3,
+"e": 289.72,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "else's",
+"s": 289.72,
+"e": 290.26,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information",
+"s": 290.26,
+"e": 290.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 290.78,
+"e": 291.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 291.12,
+"e": 291.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "sell",
+"s": 291.3,
+"e": 291.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 291.78,
+"e": 292.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information",
+"s": 292.06,
+"e": 292.72,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 292.72,
+"e": 293.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "businesses.",
+"s": 293.44,
+"e": 294.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Is",
+"s": 294.84,
+"e": 294.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 294.9,
+"e": 295.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "basically",
+"s": 295.02,
+"e": 295.5,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "correct?",
+"s": 295.5,
+"e": 295.86,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "That",
+"s": 296.66,
+"e": 296.78,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "is",
+"s": 296.78,
+"e": 296.84,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "largely",
+"s": 296.84,
+"e": 297.12,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "correct.",
+"s": 297.12,
+"e": 297.46,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "And",
+"s": 298.28,
+"e": 298.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 298.38,
+"e": 298.5,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "also",
+"s": 298.5,
+"e": 298.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "have",
+"s": 298.82,
+"e": 299.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 299.12,
+"e": 299.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "premium",
+"s": 299.44,
+"e": 299.86,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "service",
+"s": 299.86,
+"e": 300.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 300.56,
+"e": 300.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "monitor",
+"s": 302.48,
+"e": 303.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 303.06,
+"e": 304.32,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information",
+"s": 304.32,
+"e": 304.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 304.84,
+"e": 305.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 305.06,
+"e": 305.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "collect",
+"s": 305.2,
+"e": 305.62,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "about",
+"s": 305.62,
+"e": 305.94,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me.",
+"s": 305.94,
+"e": 306.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "So",
+"s": 306.68,
+"e": 307.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "if",
+"s": 307.66,
+"e": 308.16,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "there",
+"s": 308.16,
+"e": 309.0,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "is",
+"s": 309.0,
+"e": 309.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "some",
+"s": 309.1,
+"e": 309.28,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "bad",
+"s": 309.28,
+"e": 309.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information",
+"s": 309.54,
+"e": 310.14,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 310.14,
+"e": 310.36,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 310.36,
+"e": 310.48,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "collect",
+"s": 310.48,
+"e": 310.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "about",
+"s": 310.84,
+"e": 311.22,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me,",
+"s": 311.22,
+"e": 311.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 312.2,
+"e": 312.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "sell",
+"s": 312.34,
+"e": 312.76,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 312.76,
+"e": 312.98,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 312.98,
+"e": 313.22,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "service",
+"s": 313.22,
+"e": 313.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 313.64,
+"e": 314.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "monitor",
+"s": 314.58,
+"e": 315.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it",
+"s": 315.06,
+"e": 315.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 315.34,
+"e": 315.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "correct",
+"s": 315.56,
+"e": 315.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it.",
+"s": 315.82,
+"e": 316.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Is",
+"s": 316.12,
+"e": 316.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 316.2,
+"e": 316.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "right?",
+"s": 316.38,
+"e": 316.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Senator,",
+"s": 317.94,
+"e": 318.24,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "just",
+"s": 318.4,
+"e": 318.48,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "a",
+"s": 318.48,
+"e": 318.66,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "clarification.",
+"s": 318.66,
+"e": 319.18,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "Roughly",
+"s": 319.84,
+"e": 320.12,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "90",
+"s": 320.12,
+"e": 320.38,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "%",
+"s": 320.38,
+"e": 320.64,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "of",
+"s": 320.64,
+"e": 320.84,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "everything",
+"s": 320.84,
+"e": 321.14,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "we",
+"s": 321.14,
+"e": 321.34,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "do",
+"s": 321.34,
+"e": 321.7,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "is",
+"s": 321.7,
+"e": 322.9,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "helping",
+"s": 322.9,
+"e": 323.6,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "banks",
+"s": 323.6,
+"e": 324.6,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "and",
+"s": 324.6,
+"e": 325.46,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "others",
+"s": 325.46,
+"e": 325.84,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "make",
+"s": 325.84,
+"e": 326.66,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "informed",
+"s": 326.66,
+"e": 327.06,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "decisions",
+"s": 327.06,
+"e": 327.56,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "about",
+"s": 327.56,
+"e": 327.88,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "lending",
+"s": 327.88,
+"e": 328.4,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "money",
+"s": 328.4,
+"e": 328.68,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 328.68,
+"e": 328.88,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "consumers.",
+"s": 328.88,
+"e": 329.36,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "The",
+"s": 329.62,
+"e": 329.62,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "monitoring",
+"s": 329.62,
+"e": 330.06,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "you",
+"s": 330.06,
+"e": 330.22,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "are",
+"s": 330.22,
+"e": 330.26,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "referring",
+"s": 330.26,
+"e": 330.54,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to,",
+"s": 330.54,
+"e": 331.4,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 331.4,
+"e": 331.86,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "consumers,",
+"s": 331.86,
+"e": 332.28,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "is",
+"s": 332.42,
+"e": 332.54,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "a",
+"s": 332.54,
+"e": 332.66,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "very",
+"s": 332.66,
+"e": 332.78,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "small",
+"s": 332.78,
+"e": 333.04,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "piece",
+"s": 333.04,
+"e": 333.26,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "of",
+"s": 333.26,
+"e": 333.36,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "what",
+"s": 333.36,
+"e": 333.46,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "we",
+"s": 333.46,
+"e": 333.56,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "do.",
+"s": 333.56,
+"e": 333.96,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "But",
+"s": 335.56,
+"e": 336.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it",
+"s": 336.1,
+"e": 336.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "just",
+"s": 336.64,
+"e": 336.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "seems",
+"s": 336.92,
+"e": 337.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "incongruent",
+"s": 337.54,
+"e": 338.94,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 338.94,
+"e": 339.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 339.12,
+"e": 339.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 339.38,
+"e": 339.76,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 339.76,
+"e": 339.96,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "have",
+"s": 341.32,
+"e": 341.52,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "my",
+"s": 341.52,
+"e": 341.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information.",
+"s": 341.78,
+"e": 342.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "You",
+"s": 343.5,
+"e": 344.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "don't",
+"s": 344.04,
+"e": 344.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "pay",
+"s": 344.2,
+"e": 344.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 344.42,
+"e": 344.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "for",
+"s": 344.6,
+"e": 344.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it.",
+"s": 344.84,
+"e": 345.08,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "You",
+"s": 345.34,
+"e": 345.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "don't",
+"s": 345.44,
+"e": 345.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "have",
+"s": 345.56,
+"e": 345.72,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "my",
+"s": 345.72,
+"e": 345.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "permission.",
+"s": 345.84,
+"e": 346.32,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "You",
+"s": 347.44,
+"e": 347.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "make",
+"s": 347.6,
+"e": 347.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "money",
+"s": 347.8,
+"e": 348.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "collecting",
+"s": 348.1,
+"e": 348.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 348.6,
+"e": 348.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information,",
+"s": 348.82,
+"e": 349.36,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "selling",
+"s": 349.56,
+"e": 350.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it",
+"s": 350.04,
+"e": 350.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 350.38,
+"e": 350.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "businesses,",
+"s": 350.9,
+"e": 351.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 351.92,
+"e": 352.46,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 352.46,
+"e": 352.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "think",
+"s": 352.8,
+"e": 352.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 352.92,
+"e": 353.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "do",
+"s": 353.06,
+"e": 353.18,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 353.18,
+"e": 353.36,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "service",
+"s": 353.36,
+"e": 353.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "there.",
+"s": 353.66,
+"e": 353.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Don't",
+"s": 354.04,
+"e": 354.14,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "misunderstand",
+"s": 354.14,
+"e": 354.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me.",
+"s": 354.68,
+"e": 355.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "And",
+"s": 355.32,
+"e": 355.52,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 355.52,
+"e": 355.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "also",
+"s": 355.64,
+"e": 356.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "come",
+"s": 356.04,
+"e": 356.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 356.38,
+"e": 356.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me.",
+"s": 356.6,
+"e": 357.32,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "You",
+"s": 359.28,
+"e": 359.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "can't",
+"s": 359.82,
+"e": 360.08,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "run",
+"s": 360.08,
+"e": 360.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "your",
+"s": 360.2,
+"e": 360.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "business",
+"s": 360.38,
+"e": 360.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "without",
+"s": 360.68,
+"e": 361.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me.",
+"s": 361.04,
+"e": 361.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "My",
+"s": 361.34,
+"e": 361.62,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "data",
+"s": 361.62,
+"e": 362.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "is",
+"s": 362.02,
+"e": 362.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 362.34,
+"e": 362.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "product",
+"s": 362.54,
+"e": 362.88,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 362.88,
+"e": 363.16,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 363.16,
+"e": 363.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "sell.",
+"s": 363.3,
+"e": 363.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "And",
+"s": 364.06,
+"e": 364.28,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 364.28,
+"e": 364.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "also",
+"s": 364.4,
+"e": 364.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "offer",
+"s": 364.74,
+"e": 365.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 365.1,
+"e": 365.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 365.34,
+"e": 365.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "premium",
+"s": 365.68,
+"e": 366.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "service",
+"s": 366.06,
+"e": 366.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 366.7,
+"e": 367.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "make",
+"s": 367.68,
+"e": 367.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "sure",
+"s": 367.9,
+"e": 368.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 368.12,
+"e": 368.32,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 368.32,
+"e": 368.48,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "data",
+"s": 368.48,
+"e": 368.76,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you're",
+"s": 368.76,
+"e": 369.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "collecting",
+"s": 369.04,
+"e": 369.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "about",
+"s": 369.44,
+"e": 369.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 369.78,
+"e": 370.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "is",
+"s": 370.06,
+"e": 370.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "accurate.",
+"s": 370.3,
+"e": 370.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 372.32,
+"e": 372.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "mean,",
+"s": 372.4,
+"e": 372.52,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 372.58,
+"e": 372.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "don't",
+"s": 372.7,
+"e": 372.86,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "pay",
+"s": 372.86,
+"e": 373.16,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "extra",
+"s": 373.16,
+"e": 373.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "in",
+"s": 373.54,
+"e": 373.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 373.74,
+"e": 373.94,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "restaurant",
+"s": 373.94,
+"e": 374.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 374.38,
+"e": 375.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "prevent",
+"s": 375.4,
+"e": 375.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 375.68,
+"e": 375.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "waiter",
+"s": 375.9,
+"e": 376.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "from",
+"s": 376.1,
+"e": 376.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "spitting",
+"s": 376.34,
+"e": 376.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "in",
+"s": 376.68,
+"e": 376.88,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "my",
+"s": 376.88,
+"e": 377.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "food.",
+"s": 377.02,
+"e": 377.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "You",
+"s": 380.3,
+"e": 380.86,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "understand",
+"s": 380.86,
+"e": 381.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "my",
+"s": 381.1,
+"e": 381.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "concern?",
+"s": 381.3,
+"e": 381.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 382.76,
+"e": 382.96,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "understand",
+"s": 382.96,
+"e": 383.44,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "your",
+"s": 383.44,
+"e": 383.72,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "point,",
+"s": 383.72,
+"e": 384.08,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "I",
+"s": 384.24,
+"e": 384.3,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "believe.",
+"s": 384.3,
+"e": 384.62,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "But",
+"s": 384.94,
+"e": 384.94,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "another",
+"s": 384.94,
+"e": 385.94,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "way",
+"s": 385.94,
+"e": 386.1,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 386.1,
+"e": 386.24,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "think",
+"s": 386.24,
+"e": 386.4,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "about",
+"s": 386.4,
+"e": 386.58,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "that",
+"s": 386.58,
+"e": 386.8,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "is",
+"s": 386.8,
+"e": 387.0,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "the",
+"s": 387.0,
+"e": 387.42,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "monitoring",
+"s": 387.42,
+"e": 388.3,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "product",
+"s": 388.3,
+"e": 388.66,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "that",
+"s": 388.66,
+"e": 388.82,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "you're",
+"s": 388.82,
+"e": 389.28,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "referring",
+"s": 389.28,
+"e": 389.72,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to,",
+"s": 389.72,
+"e": 389.94,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "Senator.",
+"s": 390.24,
+"e": 390.24,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "In",
+"s": 391.18,
+"e": 391.66,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "the",
+"s": 391.66,
+"e": 391.78,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "future,",
+"s": 391.78,
+"e": 392.14,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "it's",
+"s": 392.14,
+"e": 393.08,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "far",
+"s": 393.08,
+"e": 393.28,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "less",
+"s": 393.28,
+"e": 393.64,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "required",
+"s": 393.64,
+"e": 394.24,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "if",
+"s": 394.24,
+"e": 394.5,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "you,",
+"s": 394.5,
+"e": 394.68,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "as",
+"s": 394.82,
+"e": 394.96,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "a",
+"s": 394.96,
+"e": 395.2,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "consumer,",
+"s": 395.2,
+"e": 395.8,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "have",
+"s": 395.96,
+"e": 396.06,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "the",
+"s": 396.06,
+"e": 396.18,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "ability",
+"s": 396.18,
+"e": 396.42,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 396.42,
+"e": 396.68,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "freeze",
+"s": 396.68,
+"e": 396.92,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "or",
+"s": 396.92,
+"e": 397.16,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "lock,",
+"s": 397.16,
+"e": 397.38,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "as",
+"s": 397.46,
+"e": 397.54,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "we",
+"s": 397.54,
+"e": 397.7,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "call",
+"s": 397.7,
+"e": 397.88,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "it,",
+"s": 397.88,
+"e": 398.26,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "and",
+"s": 398.62,
+"e": 398.82,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "unlock",
+"s": 398.82,
+"e": 399.16,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "your",
+"s": 399.16,
+"e": 399.4,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "file.",
+"s": 399.4,
+"e": 399.7,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "And",
+"s": 399.8,
+"e": 399.86,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "that",
+"s": 399.86,
+"e": 399.96,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "is",
+"s": 399.96,
+"e": 400.16,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "free",
+"s": 400.16,
+"e": 400.36,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "for",
+"s": 400.36,
+"e": 400.52,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "life.",
+"s": 400.52,
+"e": 400.7,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "But",
+"s": 401.34,
+"e": 401.36,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it's",
+"s": 401.36,
+"e": 401.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "not",
+"s": 401.84,
+"e": 402.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "just",
+"s": 402.04,
+"e": 402.32,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 402.32,
+"e": 402.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "freeze",
+"s": 402.58,
+"e": 402.98,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "part.",
+"s": 402.98,
+"e": 403.46,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "What",
+"s": 403.78,
+"e": 404.26,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "if",
+"s": 404.26,
+"e": 404.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 404.42,
+"e": 404.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "had",
+"s": 404.54,
+"e": 404.76,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "bad",
+"s": 404.76,
+"e": 405.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information",
+"s": 405.06,
+"e": 405.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "about",
+"s": 405.6,
+"e": 406.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me?",
+"s": 406.02,
+"e": 406.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Have",
+"s": 406.4,
+"e": 406.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 406.44,
+"e": 406.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "ever,",
+"s": 406.58,
+"e": 406.94,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "has",
+"s": 407.62,
+"e": 407.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "an",
+"s": 407.78,
+"e": 408.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "agency",
+"s": 408.84,
+"e": 409.36,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "ever",
+"s": 409.36,
+"e": 409.62,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "had",
+"s": 409.62,
+"e": 409.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "bad",
+"s": 409.84,
+"e": 410.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information",
+"s": 410.12,
+"e": 410.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "about",
+"s": 410.64,
+"e": 411.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 411.02,
+"e": 411.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 411.3,
+"e": 411.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 411.44,
+"e": 411.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "had",
+"s": 411.6,
+"e": 411.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 411.74,
+"e": 411.88,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "go",
+"s": 411.88,
+"e": 412.14,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "through",
+"s": 412.14,
+"e": 412.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 412.74,
+"e": 413.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "process",
+"s": 413.44,
+"e": 413.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "of",
+"s": 413.84,
+"e": 414.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "correcting",
+"s": 414.12,
+"e": 414.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it?",
+"s": 414.54,
+"e": 414.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Yes,",
+"s": 416.04,
+"e": 416.3,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "Senator,",
+"s": 416.46,
+"e": 416.5,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "there's",
+"s": 416.6,
+"e": 416.9,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "a",
+"s": 416.9,
+"e": 417.04,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "process",
+"s": 417.04,
+"e": 417.48,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "that",
+"s": 417.48,
+"e": 417.74,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "if",
+"s": 417.74,
+"e": 417.92,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "-",
+"s": 417.92,
+"e": 418.0,
+"speaker": "SPEAKER 1"
+},
+{
+"w": "It's",
+"s": 418.0,
+"e": 418.0,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 418.0,
+"e": 418.0,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "pain",
+"s": 418.0,
+"e": 418.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "in",
+"s": 418.1,
+"e": 418.26,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 418.26,
+"e": 418.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "elbow,",
+"s": 418.38,
+"e": 418.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "isn't",
+"s": 418.92,
+"e": 418.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it?",
+"s": 418.92,
+"e": 419.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 421.4,
+"e": 421.88,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "mean,",
+"s": 421.88,
+"e": 422.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 422.22,
+"e": 422.22,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "burden",
+"s": 422.22,
+"e": 422.5,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "is",
+"s": 422.5,
+"e": 422.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "kind",
+"s": 422.68,
+"e": 422.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "of",
+"s": 422.92,
+"e": 423.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "on",
+"s": 423.02,
+"e": 423.28,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you.",
+"s": 423.28,
+"e": 423.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "You",
+"s": 424.1,
+"e": 424.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "have",
+"s": 424.34,
+"e": 424.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "my",
+"s": 424.6,
+"e": 424.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "data,",
+"s": 424.92,
+"e": 425.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "which",
+"s": 426.1,
+"e": 426.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 426.3,
+"e": 426.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "haven't",
+"s": 426.42,
+"e": 426.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "paid",
+"s": 426.58,
+"e": 426.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 426.82,
+"e": 427.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "for.",
+"s": 427.04,
+"e": 427.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "You're",
+"s": 427.44,
+"e": 427.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "earning",
+"s": 427.68,
+"e": 427.94,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 427.94,
+"e": 428.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "good",
+"s": 428.54,
+"e": 428.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "living,",
+"s": 428.7,
+"e": 428.94,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "which",
+"s": 429.06,
+"e": 429.18,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 429.18,
+"e": 429.36,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "don't",
+"s": 429.36,
+"e": 429.52,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "deny",
+"s": 429.52,
+"e": 429.88,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you.",
+"s": 429.88,
+"e": 430.16,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 430.3,
+"e": 430.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "believe",
+"s": 430.4,
+"e": 430.68,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "in",
+"s": 430.68,
+"e": 430.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "free",
+"s": 430.9,
+"e": 431.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "enterprise.",
+"s": 431.04,
+"e": 431.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 431.56,
+"e": 431.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "think",
+"s": 431.6,
+"e": 431.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "this",
+"s": 431.74,
+"e": 432.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "is",
+"s": 432.1,
+"e": 432.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 432.24,
+"e": 432.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "very",
+"s": 432.34,
+"e": 432.5,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "clever",
+"s": 432.5,
+"e": 432.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "business",
+"s": 432.82,
+"e": 433.22,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "model",
+"s": 433.22,
+"e": 433.5,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you've",
+"s": 433.5,
+"e": 433.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "come",
+"s": 433.78,
+"e": 433.88,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "up",
+"s": 433.88,
+"e": 434.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "with.",
+"s": 434.06,
+"e": 434.62,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "But",
+"s": 434.68,
+"e": 434.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you're",
+"s": 434.82,
+"e": 435.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "earning",
+"s": 435.06,
+"e": 435.36,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "your",
+"s": 435.36,
+"e": 436.18,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "money",
+"s": 436.18,
+"e": 436.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "by",
+"s": 436.44,
+"e": 436.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "selling",
+"s": 436.66,
+"e": 436.96,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "my",
+"s": 436.96,
+"e": 437.28,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "data,",
+"s": 437.28,
+"e": 437.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "which",
+"s": 437.74,
+"e": 437.86,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 437.86,
+"e": 438.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "get",
+"s": 438.02,
+"e": 438.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "from",
+"s": 438.2,
+"e": 438.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me,",
+"s": 438.38,
+"e": 438.76,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 439.28,
+"e": 439.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "don't",
+"s": 439.44,
+"e": 439.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "pay",
+"s": 439.64,
+"e": 439.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 439.82,
+"e": 439.96,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "for,",
+"s": 439.96,
+"e": 440.08,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 440.32,
+"e": 440.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "other",
+"s": 440.56,
+"e": 440.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "people.",
+"s": 440.8,
+"e": 441.26,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "But",
+"s": 441.26,
+"e": 441.94,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "if",
+"s": 441.94,
+"e": 442.16,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 442.16,
+"e": 443.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "data",
+"s": 443.3,
+"e": 443.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "is",
+"s": 443.7,
+"e": 444.08,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "wrong",
+"s": 444.08,
+"e": 444.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 444.56,
+"e": 444.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 444.8,
+"e": 444.96,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "have",
+"s": 444.96,
+"e": 445.26,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "about",
+"s": 445.26,
+"e": 445.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me,",
+"s": 445.64,
+"e": 446.08,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 447.1,
+"e": 447.52,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "would",
+"s": 447.52,
+"e": 447.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "think",
+"s": 447.7,
+"e": 447.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 447.92,
+"e": 448.06,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "would",
+"s": 448.06,
+"e": 448.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "want",
+"s": 448.24,
+"e": 448.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 448.42,
+"e": 448.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "make",
+"s": 448.54,
+"e": 448.76,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it",
+"s": 448.76,
+"e": 449.18,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "as",
+"s": 449.18,
+"e": 449.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "easy",
+"s": 449.58,
+"e": 449.96,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "as",
+"s": 449.96,
+"e": 450.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "possible",
+"s": 450.24,
+"e": 450.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 450.7,
+"e": 451.08,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "correct",
+"s": 451.08,
+"e": 451.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it,",
+"s": 451.38,
+"e": 451.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "not",
+"s": 451.7,
+"e": 451.88,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "as",
+"s": 451.88,
+"e": 452.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "hard",
+"s": 452.64,
+"e": 452.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "as",
+"s": 452.92,
+"e": 453.08,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "possible.",
+"s": 453.08,
+"e": 453.5,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 454.2,
+"e": 454.2,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "understand",
+"s": 454.2,
+"e": 454.64,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "your",
+"s": 454.64,
+"e": 454.82,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "point,",
+"s": 454.82,
+"e": 455.06,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "and",
+"s": 455.44,
+"e": 455.52,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "it's",
+"s": 455.52,
+"e": 457.08,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "an",
+"s": 457.08,
+"e": 457.38,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "important",
+"s": 457.38,
+"e": 457.68,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "point",
+"s": 457.68,
+"e": 457.92,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "for",
+"s": 457.92,
+"e": 458.06,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "the",
+"s": 458.06,
+"e": 458.16,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "entire",
+"s": 458.16,
+"e": 458.4,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "industry",
+"s": 458.4,
+"e": 458.8,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 458.8,
+"e": 458.92,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "make",
+"s": 458.92,
+"e": 459.04,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "the",
+"s": 459.04,
+"e": 459.22,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "process",
+"s": 459.22,
+"e": 459.64,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "as",
+"s": 459.64,
+"e": 460.22,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "consumer",
+"s": 460.22,
+"e": 460.98,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "-friendly",
+"s": 460.98,
+"e": 461.32,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "as",
+"s": 461.32,
+"e": 461.56,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "possible.",
+"s": 461.56,
+"e": 462.02,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "If",
+"s": 462.02,
+"e": 462.26,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "there's",
+"s": 462.26,
+"e": 462.42,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "an",
+"s": 462.42,
+"e": 462.64,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "error",
+"s": 462.64,
+"e": 462.9,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "on",
+"s": 462.9,
+"e": 463.82,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "your",
+"s": 463.82,
+"e": 463.98,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "utility",
+"s": 463.98,
+"e": 464.38,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "bill,",
+"s": 464.38,
+"e": 464.64,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "if",
+"s": 464.78,
+"e": 464.96,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "there's",
+"s": 464.96,
+"e": 465.1,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "an",
+"s": 465.1,
+"e": 465.24,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "error",
+"s": 465.24,
+"e": 465.48,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "on",
+"s": 465.48,
+"e": 465.66,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "your",
+"s": 465.66,
+"e": 465.9,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "bank",
+"s": 465.9,
+"e": 466.1,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "bill,",
+"s": 466.1,
+"e": 466.44,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "your",
+"s": 467.0,
+"e": 467.54,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "credit",
+"s": 467.54,
+"e": 467.72,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "card",
+"s": 467.72,
+"e": 467.92,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "statement",
+"s": 467.92,
+"e": 468.3,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 468.3,
+"e": 468.66,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "work",
+"s": 468.66,
+"e": 468.8,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "with",
+"s": 468.8,
+"e": 469.04,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "consumers",
+"s": 469.04,
+"e": 469.4,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "-",
+"s": 469.4,
+"e": 469.58,
+"speaker": "SPEAKER 1"
+},
+{
+"w": "Well,",
+"s": 469.58,
+"e": 469.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "can",
+"s": 469.94,
+"e": 470.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 470.04,
+"e": 470.52,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "commit",
+"s": 470.52,
+"e": 470.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 470.84,
+"e": 471.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 471.04,
+"e": 471.16,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "today",
+"s": 471.16,
+"e": 471.72,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 471.72,
+"e": 472.32,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Equifax",
+"s": 472.32,
+"e": 472.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "is",
+"s": 472.74,
+"e": 473.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "going",
+"s": 473.1,
+"e": 473.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 473.34,
+"e": 473.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "set",
+"s": 473.56,
+"e": 473.76,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "up",
+"s": 473.76,
+"e": 473.94,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 473.94,
+"e": 474.14,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "system",
+"s": 474.14,
+"e": 474.62,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "where",
+"s": 474.62,
+"e": 475.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 475.66,
+"e": 475.88,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "consumer",
+"s": 475.88,
+"e": 476.46,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "who",
+"s": 476.46,
+"e": 476.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "believes",
+"s": 478.22,
+"e": 478.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 478.78,
+"e": 479.36,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Equifax",
+"s": 479.36,
+"e": 480.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "has",
+"s": 480.2,
+"e": 480.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "bad",
+"s": 480.58,
+"e": 481.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information",
+"s": 481.02,
+"e": 481.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "about",
+"s": 481.7,
+"e": 482.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "him",
+"s": 482.24,
+"e": 482.64,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "can",
+"s": 482.64,
+"e": 483.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "pick",
+"s": 483.34,
+"e": 483.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "up",
+"s": 483.56,
+"e": 483.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "the",
+"s": 483.78,
+"e": 483.96,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "phone",
+"s": 483.96,
+"e": 484.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 484.34,
+"e": 484.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "call",
+"s": 484.66,
+"e": 484.96,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 484.96,
+"e": 485.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "live",
+"s": 485.2,
+"e": 485.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "human",
+"s": 485.44,
+"e": 485.72,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "being",
+"s": 485.72,
+"e": 486.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "with",
+"s": 486.12,
+"e": 486.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "a",
+"s": 486.38,
+"e": 486.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "beating",
+"s": 486.58,
+"e": 486.88,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "heart",
+"s": 486.88,
+"e": 487.34,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 487.34,
+"e": 488.54,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "say,",
+"s": 488.54,
+"e": 488.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "here's",
+"s": 489.06,
+"e": 489.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "this",
+"s": 489.2,
+"e": 489.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information",
+"s": 489.44,
+"e": 490.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 490.1,
+"e": 490.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "have",
+"s": 490.42,
+"e": 490.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "about",
+"s": 490.66,
+"e": 490.98,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 490.98,
+"e": 491.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 491.2,
+"e": 491.36,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you're",
+"s": 491.36,
+"e": 491.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "selling",
+"s": 491.58,
+"e": 491.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 491.78,
+"e": 491.96,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "other",
+"s": 491.96,
+"e": 492.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "people.",
+"s": 492.1,
+"e": 492.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "You're",
+"s": 492.58,
+"e": 492.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "ruining",
+"s": 492.7,
+"e": 492.88,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "my",
+"s": 492.88,
+"e": 493.14,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "credit,",
+"s": 493.14,
+"e": 493.46,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 493.46,
+"e": 494.0,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it's",
+"s": 494.0,
+"e": 494.26,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "not",
+"s": 494.26,
+"e": 494.48,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "true,",
+"s": 494.48,
+"e": 494.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 494.9,
+"e": 495.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 495.42,
+"e": 495.58,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "want",
+"s": 495.58,
+"e": 495.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 495.74,
+"e": 495.84,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "get",
+"s": 495.84,
+"e": 495.98,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it",
+"s": 495.98,
+"e": 496.16,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "corrected.",
+"s": 496.16,
+"e": 496.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "How",
+"s": 497.16,
+"e": 497.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "are",
+"s": 497.56,
+"e": 497.9,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 497.9,
+"e": 498.0,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "going",
+"s": 498.0,
+"e": 498.16,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 498.16,
+"e": 498.26,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "correct",
+"s": 498.26,
+"e": 498.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it?",
+"s": 498.56,
+"e": 498.92,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "What",
+"s": 499.3,
+"e": 499.42,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "information",
+"s": 499.42,
+"e": 500.18,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "do",
+"s": 500.18,
+"e": 500.38,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 500.38,
+"e": 500.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "need",
+"s": 500.44,
+"e": 500.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 500.66,
+"e": 500.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "make",
+"s": 500.8,
+"e": 500.96,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "for",
+"s": 500.96,
+"e": 501.2,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 501.2,
+"e": 501.5,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 501.5,
+"e": 501.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "prove",
+"s": 501.78,
+"e": 502.12,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "that",
+"s": 502.12,
+"e": 502.36,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it's",
+"s": 502.36,
+"e": 502.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "incorrect?",
+"s": 502.6,
+"e": 503.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "And",
+"s": 503.7,
+"e": 503.8,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "when",
+"s": 503.8,
+"e": 504.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "are",
+"s": 504.04,
+"e": 504.14,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you",
+"s": 504.14,
+"e": 504.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "going",
+"s": 504.24,
+"e": 504.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 504.4,
+"e": 504.5,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "get",
+"s": 504.5,
+"e": 504.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "back",
+"s": 504.6,
+"e": 504.88,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "to",
+"s": 504.88,
+"e": 505.1,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 505.1,
+"e": 505.26,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 505.26,
+"e": 505.44,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "give",
+"s": 505.44,
+"e": 505.6,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "me",
+"s": 505.6,
+"e": 505.74,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "your",
+"s": 505.74,
+"e": 505.94,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "name",
+"s": 505.94,
+"e": 506.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 506.24,
+"e": 506.5,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "phone",
+"s": 506.5,
+"e": 506.7,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "number",
+"s": 506.7,
+"e": 507.02,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "so",
+"s": 507.02,
+"e": 507.24,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I",
+"s": 507.24,
+"e": 507.36,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "can",
+"s": 507.36,
+"e": 507.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "call",
+"s": 507.56,
+"e": 507.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you?",
+"s": 507.82,
+"e": 508.16,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Senator,",
+"s": 509.22,
+"e": 509.26,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "I",
+"s": 509.34,
+"e": 509.44,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "understand",
+"s": 509.44,
+"e": 509.72,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "your",
+"s": 509.72,
+"e": 509.9,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "point.",
+"s": 509.9,
+"e": 510.14,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "There",
+"s": 510.26,
+"e": 510.34,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "is",
+"s": 510.34,
+"e": 510.46,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "a",
+"s": 510.46,
+"e": 510.64,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "process",
+"s": 510.64,
+"e": 510.94,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "that",
+"s": 510.94,
+"e": 511.14,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "exists",
+"s": 511.14,
+"e": 511.36,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "today.",
+"s": 511.36,
+"e": 511.74,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "Yeah,",
+"s": 512.02,
+"e": 512.22,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "and",
+"s": 512.28,
+"e": 512.32,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "it's",
+"s": 512.32,
+"e": 512.78,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "difficult,",
+"s": 512.78,
+"e": 513.14,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Mr.",
+"s": 513.52,
+"e": 513.56,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Smith.",
+"s": 513.76,
+"e": 513.82,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "I'd",
+"s": 513.9,
+"e": 513.92,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "be",
+"s": 513.92,
+"e": 513.98,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "more",
+"s": 513.98,
+"e": 514.14,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "than",
+"s": 514.14,
+"e": 514.28,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "happy",
+"s": 514.28,
+"e": 514.46,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 514.46,
+"e": 514.58,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "get",
+"s": 514.58,
+"e": 514.7,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "the",
+"s": 514.7,
+"e": 514.9,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "company",
+"s": 514.9,
+"e": 515.34,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 515.34,
+"e": 516.02,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "reach",
+"s": 516.02,
+"e": 516.16,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "out",
+"s": 516.16,
+"e": 516.3,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 516.3,
+"e": 516.4,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "your",
+"s": 516.4,
+"e": 516.56,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "staff,",
+"s": 516.56,
+"e": 516.74,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "explain",
+"s": 516.84,
+"e": 517.1,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "what",
+"s": 517.1,
+"e": 517.34,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "we're",
+"s": 517.34,
+"e": 517.7,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "doing",
+"s": 517.7,
+"e": 517.7,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "to",
+"s": 517.7,
+"e": 518.22,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "improve",
+"s": 518.22,
+"e": 518.4,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "that",
+"s": 518.4,
+"e": 518.56,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "process.",
+"s": 518.56,
+"e": 518.92,
+"speaker": "EQUIFAX (SMITH)"
+},
+{
+"w": "I",
+"s": 519.3,
+"e": 519.3,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "hear",
+"s": 519.3,
+"e": 519.4,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "you.",
+"s": 519.4,
+"e": 519.66,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Great.",
+"s": 520.04,
+"e": 520.04,
+"speaker": "SEN. KENNEDY"
+},
+{
+"w": "Thank",
+"s": 521.14,
+"e": 521.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you,",
+"s": 521.46,
+"e": 521.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Senator",
+"s": 521.76,
+"e": 521.8,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Kennedy.",
+"s": 521.8,
+"e": 522.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "I'm",
+"s": 522.44,
+"e": 522.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "sorry.",
+"s": 522.84,
+"e": 523.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "I",
+"s": 523.28,
+"e": 523.28,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "went",
+"s": 523.28,
+"e": 523.38,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "way",
+"s": 523.38,
+"e": 523.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "over.",
+"s": 523.7,
+"e": 523.88,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "I",
+"s": 524.1,
+"e": 524.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "apologize.",
+"s": 524.1,
+"e": 524.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "That's",
+"s": 524.52,
+"e": 524.66,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "all",
+"s": 524.66,
+"e": 524.74,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "right,",
+"s": 524.74,
+"e": 524.86,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Senator",
+"s": 524.94,
+"e": 525.14,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Donnelly.",
+"s": 525.14,
+"e": 525.48,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Thank",
+"s": 526.9,
+"e": 527.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you,",
+"s": 527.18,
+"e": 527.3,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Mr.",
+"s": 527.46,
+"e": 527.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Chairman.",
+"s": 527.64,
+"e": 527.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Mr.",
+"s": 528.08,
+"e": 528.32,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Smith.",
+"s": 528.46,
+"e": 528.68,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "On",
+"s": 529.68,
+"e": 529.86,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "September",
+"s": 529.86,
+"e": 530.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "19th,",
+"s": 530.5,
+"e": 531.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "myself,",
+"s": 531.74,
+"e": 532.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Senator",
+"s": 532.62,
+"e": 532.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Heller,",
+"s": 532.92,
+"e": 533.28,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Senator",
+"s": 534.44,
+"e": 535.02,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Tester,",
+"s": 535.02,
+"e": 535.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Senator",
+"s": 536.14,
+"e": 536.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Menendez",
+"s": 536.42,
+"e": 536.88,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "sent",
+"s": 536.88,
+"e": 537.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 537.12,
+"e": 537.3,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 537.3,
+"e": 537.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "letter.",
+"s": 537.46,
+"e": 537.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "And",
+"s": 538.76,
+"e": 539.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 539.04,
+"e": 539.24,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "letter",
+"s": 539.24,
+"e": 539.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "we",
+"s": 539.42,
+"e": 539.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "sent",
+"s": 539.64,
+"e": 540.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "expressed",
+"s": 540.06,
+"e": 541.44,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "concerns",
+"s": 541.44,
+"e": 541.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "about",
+"s": 541.94,
+"e": 542.22,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 542.22,
+"e": 542.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "impact",
+"s": 542.46,
+"e": 542.82,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "on",
+"s": 542.82,
+"e": 543.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 543.04,
+"e": 543.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "roughly",
+"s": 543.2,
+"e": 543.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "1",
+"s": 543.46,
+"e": 543.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": ".3",
+"s": 543.72,
+"e": 544.22,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "million",
+"s": 544.22,
+"e": 544.62,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "active",
+"s": 544.62,
+"e": 545.16,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "duty",
+"s": 545.16,
+"e": 545.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "U",
+"s": 545.5,
+"e": 545.74,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": ".S.",
+"s": 545.74,
+"e": 545.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "military",
+"s": 546.04,
+"e": 546.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "personnel,",
+"s": 546.4,
+"e": 547.0,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "especially",
+"s": 547.65,
+"e": 548.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 548.06,
+"e": 548.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "nearly",
+"s": 548.46,
+"e": 548.74,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "200",
+"s": 548.74,
+"e": 549.24,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": ",000",
+"s": 549.24,
+"e": 549.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "currently",
+"s": 549.72,
+"e": 550.16,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "stationed",
+"s": 550.16,
+"e": 550.62,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "overseas",
+"s": 550.62,
+"e": 551.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "who",
+"s": 551.12,
+"e": 552.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "may",
+"s": 552.06,
+"e": 552.26,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "lack",
+"s": 552.26,
+"e": 552.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 552.52,
+"e": 552.8,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "access",
+"s": 552.8,
+"e": 553.16,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 553.16,
+"e": 553.44,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "resources",
+"s": 553.44,
+"e": 553.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "required",
+"s": 553.96,
+"e": 554.58,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 554.58,
+"e": 555.32,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "place",
+"s": 555.32,
+"e": 555.54,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 555.54,
+"e": 555.8,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "credit",
+"s": 555.8,
+"e": 555.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "freeze",
+"s": 555.98,
+"e": 556.3,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "on",
+"s": 556.3,
+"e": 556.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "their",
+"s": 556.5,
+"e": 556.66,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "files",
+"s": 556.66,
+"e": 557.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "or",
+"s": 557.1,
+"e": 557.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "take",
+"s": 557.76,
+"e": 557.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "other",
+"s": 557.98,
+"e": 558.32,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "necessary",
+"s": 558.32,
+"e": 558.9,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "measures",
+"s": 558.9,
+"e": 559.38,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 559.38,
+"e": 559.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "adequately",
+"s": 559.76,
+"e": 560.26,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "protect",
+"s": 560.26,
+"e": 560.68,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "their",
+"s": 560.68,
+"e": 560.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "personal",
+"s": 560.94,
+"e": 561.32,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "information.",
+"s": 561.32,
+"e": 562.0,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "We",
+"s": 563.0,
+"e": 563.0,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "requested",
+"s": 563.0,
+"e": 563.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 563.52,
+"e": 563.74,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "immediately",
+"s": 563.74,
+"e": 564.3,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "detail",
+"s": 564.3,
+"e": 564.78,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 564.78,
+"e": 565.02,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "specific",
+"s": 565.02,
+"e": 565.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "actions",
+"s": 565.5,
+"e": 566.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Equifax",
+"s": 566.04,
+"e": 566.66,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "will",
+"s": 566.66,
+"e": 566.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "take",
+"s": 566.98,
+"e": 567.34,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 567.34,
+"e": 567.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "ensure",
+"s": 567.98,
+"e": 568.3,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "our",
+"s": 568.3,
+"e": 568.62,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "service",
+"s": 568.62,
+"e": 568.8,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "members",
+"s": 568.8,
+"e": 569.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "are",
+"s": 569.12,
+"e": 569.36,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "not",
+"s": 569.36,
+"e": 569.56,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "victimized",
+"s": 569.56,
+"e": 570.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "any",
+"s": 570.04,
+"e": 570.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "further",
+"s": 570.46,
+"e": 570.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "by",
+"s": 570.92,
+"e": 571.56,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "thieves",
+"s": 571.56,
+"e": 571.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "with",
+"s": 571.94,
+"e": 572.26,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "access",
+"s": 572.26,
+"e": 572.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 572.6,
+"e": 572.9,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "personal",
+"s": 572.9,
+"e": 573.26,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "information",
+"s": 573.26,
+"e": 573.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "such",
+"s": 573.84,
+"e": 574.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "as",
+"s": 574.46,
+"e": 574.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Social",
+"s": 574.7,
+"e": 574.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Security",
+"s": 574.98,
+"e": 575.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "numbers,",
+"s": 575.46,
+"e": 575.8,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "dates",
+"s": 576.06,
+"e": 576.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "of",
+"s": 576.2,
+"e": 576.44,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "birth,",
+"s": 576.44,
+"e": 576.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 577.18,
+"e": 577.32,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "home",
+"s": 577.32,
+"e": 577.54,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "addresses.",
+"s": 577.54,
+"e": 577.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "In",
+"s": 578.48,
+"e": 579.0,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "response,",
+"s": 579.0,
+"e": 579.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "I",
+"s": 580.3,
+"e": 580.54,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "received",
+"s": 580.54,
+"e": 580.9,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 580.9,
+"e": 581.08,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "generic",
+"s": 581.08,
+"e": 581.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "letter",
+"s": 581.4,
+"e": 581.66,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "from",
+"s": 581.66,
+"e": 582.0,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Equifax",
+"s": 582.0,
+"e": 582.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 582.46,
+"e": 583.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "never",
+"s": 583.2,
+"e": 583.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "even",
+"s": 583.5,
+"e": 583.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "mentioned",
+"s": 583.76,
+"e": 584.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "service",
+"s": 584.1,
+"e": 584.44,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "members,",
+"s": 584.44,
+"e": 584.88,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 585.04,
+"e": 585.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "basically",
+"s": 585.7,
+"e": 586.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "said",
+"s": 586.1,
+"e": 586.38,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "thank",
+"s": 586.38,
+"e": 586.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 586.6,
+"e": 586.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "for",
+"s": 586.76,
+"e": 586.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "your",
+"s": 586.94,
+"e": 587.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "interest.",
+"s": 587.1,
+"e": 587.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "In",
+"s": 588.4,
+"e": 588.62,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "your",
+"s": 588.62,
+"e": 588.78,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "written",
+"s": 588.78,
+"e": 588.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "testimony",
+"s": 588.98,
+"e": 589.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "today,",
+"s": 589.52,
+"e": 589.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 590.4,
+"e": 590.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "also",
+"s": 590.6,
+"e": 590.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "make",
+"s": 590.94,
+"e": 591.24,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "no",
+"s": 591.24,
+"e": 591.68,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "mention",
+"s": 591.68,
+"e": 592.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "of",
+"s": 592.04,
+"e": 593.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "our",
+"s": 593.06,
+"e": 593.24,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "service",
+"s": 593.24,
+"e": 593.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "members",
+"s": 593.5,
+"e": 593.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "or",
+"s": 593.84,
+"e": 594.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 594.2,
+"e": 594.36,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "military.",
+"s": 594.36,
+"e": 594.74,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "So",
+"s": 595.28,
+"e": 595.8,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "I'll",
+"s": 595.8,
+"e": 596.0,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "again",
+"s": 596.0,
+"e": 596.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "ask",
+"s": 596.2,
+"e": 596.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 596.4,
+"e": 596.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "question",
+"s": 596.6,
+"e": 596.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 596.92,
+"e": 597.34,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "should",
+"s": 597.34,
+"e": 597.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "have",
+"s": 597.52,
+"e": 597.68,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "been",
+"s": 597.68,
+"e": 597.8,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "answered.",
+"s": 597.8,
+"e": 598.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "What",
+"s": 598.12,
+"e": 598.82,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "specific",
+"s": 598.82,
+"e": 599.38,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "actions",
+"s": 599.38,
+"e": 599.86,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "will",
+"s": 599.86,
+"e": 600.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Equifax",
+"s": 600.18,
+"e": 600.58,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "take",
+"s": 600.58,
+"e": 601.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 601.06,
+"e": 601.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "ensure",
+"s": 601.72,
+"e": 602.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "our",
+"s": 602.06,
+"e": 602.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "service",
+"s": 602.4,
+"e": 602.62,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "members",
+"s": 602.62,
+"e": 602.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "are",
+"s": 602.98,
+"e": 603.3,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "not",
+"s": 603.3,
+"e": 603.48,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "victimized",
+"s": 603.48,
+"e": 603.88,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "any",
+"s": 603.88,
+"e": 604.3,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "further?",
+"s": 604.3,
+"e": 604.62,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Senator,",
+"s": 605.4,
+"e": 605.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "let",
+"s": 605.62,
+"e": 606.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "me",
+"s": 606.18,
+"e": 606.34,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "apologize",
+"s": 606.34,
+"e": 606.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "if",
+"s": 606.7,
+"e": 607.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "we",
+"s": 607.06,
+"e": 607.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "did",
+"s": 607.18,
+"e": 607.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "not",
+"s": 607.52,
+"e": 607.68,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "get",
+"s": 607.68,
+"e": 607.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "back",
+"s": 607.84,
+"e": 608.02,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 608.02,
+"e": 608.18,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you.",
+"s": 608.18,
+"e": 608.38,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "That",
+"s": 608.64,
+"e": 608.66,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "was",
+"s": 608.66,
+"e": 608.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "someone",
+"s": 608.92,
+"e": 609.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "dropped",
+"s": 609.84,
+"e": 610.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 610.1,
+"e": 610.28,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "ball,",
+"s": 610.28,
+"e": 610.44,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 610.54,
+"e": 610.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "I'll",
+"s": 610.64,
+"e": 610.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "look",
+"s": 610.76,
+"e": 610.88,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "into",
+"s": 610.88,
+"e": 611.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 611.04,
+"e": 611.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "quickly",
+"s": 611.2,
+"e": 611.44,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "for",
+"s": 611.44,
+"e": 611.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you.",
+"s": 611.7,
+"e": 611.86,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "The",
+"s": 612.54,
+"e": 612.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "service",
+"s": 612.84,
+"e": 613.38,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "members",
+"s": 613.38,
+"e": 613.8,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "around",
+"s": 613.8,
+"e": 614.68,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 614.68,
+"e": 614.9,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "world",
+"s": 614.9,
+"e": 615.16,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "have",
+"s": 615.16,
+"e": 616.22,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 616.22,
+"e": 616.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "same",
+"s": 616.4,
+"e": 616.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "ability",
+"s": 616.6,
+"e": 617.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "if",
+"s": 617.06,
+"e": 617.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "they",
+"s": 617.42,
+"e": 617.54,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "have",
+"s": 617.54,
+"e": 617.68,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "access",
+"s": 617.68,
+"e": 617.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 617.98,
+"e": 618.44,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 618.44,
+"e": 619.26,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Internet",
+"s": 619.26,
+"e": 619.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 619.5,
+"e": 620.54,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "freeze,",
+"s": 620.54,
+"e": 620.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "lock,",
+"s": 621.4,
+"e": 621.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "get",
+"s": 622.02,
+"e": 622.14,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "access",
+"s": 622.14,
+"e": 622.44,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 622.44,
+"e": 622.6,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 622.6,
+"e": 622.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "products,",
+"s": 622.72,
+"e": 622.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "if",
+"s": 622.98,
+"e": 623.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "not,",
+"s": 623.72,
+"e": 623.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "they",
+"s": 624.08,
+"e": 624.14,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "have",
+"s": 624.14,
+"e": 624.24,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 624.24,
+"e": 624.34,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "ability",
+"s": 624.34,
+"e": 624.58,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 624.58,
+"e": 624.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "have",
+"s": 624.72,
+"e": 624.78,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 624.78,
+"e": 624.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "power",
+"s": 624.94,
+"e": 625.08,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "of",
+"s": 625.08,
+"e": 625.22,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "attorney",
+"s": 625.22,
+"e": 625.56,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "in",
+"s": 625.56,
+"e": 626.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 626.52,
+"e": 626.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "U",
+"s": 626.7,
+"e": 626.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": ".S.",
+"s": 626.84,
+"e": 627.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 627.36,
+"e": 627.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "act",
+"s": 627.7,
+"e": 627.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "on",
+"s": 627.96,
+"e": 628.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "their",
+"s": 628.1,
+"e": 628.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "behalf.",
+"s": 628.2,
+"e": 628.48,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Well,",
+"s": 628.82,
+"e": 628.82,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "let",
+"s": 628.86,
+"e": 628.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "me",
+"s": 628.94,
+"e": 629.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "ask",
+"s": 629.1,
+"e": 629.28,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 629.28,
+"e": 629.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "about",
+"s": 629.4,
+"e": 629.68,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "some",
+"s": 629.68,
+"e": 630.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "of",
+"s": 630.06,
+"e": 630.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "our",
+"s": 630.2,
+"e": 630.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "young",
+"s": 630.72,
+"e": 631.32,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "men",
+"s": 631.32,
+"e": 631.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 631.5,
+"e": 631.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "women",
+"s": 631.64,
+"e": 631.82,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "who",
+"s": 631.82,
+"e": 631.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "are",
+"s": 631.96,
+"e": 632.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "at",
+"s": 632.04,
+"e": 632.28,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "forward",
+"s": 632.28,
+"e": 632.46,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "operating",
+"s": 632.46,
+"e": 632.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "bases",
+"s": 632.92,
+"e": 633.34,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "in",
+"s": 633.34,
+"e": 634.0,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Iraq",
+"s": 634.0,
+"e": 634.34,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "or",
+"s": 634.34,
+"e": 634.8,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "in",
+"s": 634.8,
+"e": 634.94,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Afghanistan,",
+"s": 634.94,
+"e": 635.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "who",
+"s": 635.54,
+"e": 636.28,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "may",
+"s": 636.28,
+"e": 636.5,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "be",
+"s": 636.5,
+"e": 636.82,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "somewhat",
+"s": 636.82,
+"e": 637.14,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "other",
+"s": 637.14,
+"e": 637.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "occupied",
+"s": 637.52,
+"e": 638.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "than",
+"s": 638.12,
+"e": 638.98,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "having",
+"s": 638.98,
+"e": 639.36,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 639.36,
+"e": 639.58,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "chance",
+"s": 639.58,
+"e": 639.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 639.76,
+"e": 639.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "get",
+"s": 639.96,
+"e": 640.06,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "on",
+"s": 640.06,
+"e": 640.22,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 640.22,
+"e": 640.36,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "computer",
+"s": 640.36,
+"e": 640.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 640.76,
+"e": 641.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "get",
+"s": 641.42,
+"e": 641.62,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "their",
+"s": 641.62,
+"e": 641.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "lock",
+"s": 641.84,
+"e": 642.22,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "going",
+"s": 642.22,
+"e": 642.66,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "on.",
+"s": 642.66,
+"e": 643.14,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "So",
+"s": 643.72,
+"e": 644.24,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "let",
+"s": 644.24,
+"e": 644.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "me",
+"s": 644.52,
+"e": 644.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "ask",
+"s": 644.72,
+"e": 644.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "again",
+"s": 644.96,
+"e": 645.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 645.4,
+"e": 645.8,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "say",
+"s": 645.8,
+"e": 646.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "for",
+"s": 646.12,
+"e": 646.88,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "those",
+"s": 646.88,
+"e": 647.26,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "members",
+"s": 647.26,
+"e": 647.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "who",
+"s": 647.7,
+"e": 648.16,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "are",
+"s": 648.16,
+"e": 648.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "serving",
+"s": 648.4,
+"e": 648.74,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "in",
+"s": 648.74,
+"e": 648.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "remote",
+"s": 648.96,
+"e": 649.34,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "or",
+"s": 649.34,
+"e": 649.7,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "high",
+"s": 649.7,
+"e": 649.96,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "conflict",
+"s": 649.96,
+"e": 650.34,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "areas,",
+"s": 650.34,
+"e": 650.84,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "what",
+"s": 650.84,
+"e": 651.54,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "is",
+"s": 651.54,
+"e": 651.72,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "it",
+"s": 651.72,
+"e": 651.86,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 651.86,
+"e": 652.02,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "you",
+"s": 652.02,
+"e": 652.2,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "can",
+"s": 652.2,
+"e": 652.4,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "do",
+"s": 652.4,
+"e": 652.66,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 652.66,
+"e": 653.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "make",
+"s": 653.04,
+"e": 653.22,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "sure",
+"s": 653.22,
+"e": 653.44,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "that",
+"s": 653.44,
+"e": 653.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "their",
+"s": 653.64,
+"e": 653.76,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "identities",
+"s": 653.76,
+"e": 654.22,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "and",
+"s": 654.22,
+"e": 654.52,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "financial",
+"s": 654.52,
+"e": 654.88,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "information",
+"s": 654.88,
+"e": 655.42,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "are",
+"s": 655.42,
+"e": 655.66,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "safe?",
+"s": 655.66,
+"e": 656.04,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "Again,",
+"s": 656.8,
+"e": 656.92,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "they",
+"s": 657.08,
+"e": 657.1,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "have",
+"s": 657.1,
+"e": 657.14,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "the",
+"s": 657.14,
+"e": 657.26,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "ability",
+"s": 657.26,
+"e": 657.44,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "to",
+"s": 657.44,
+"e": 657.56,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "have",
+"s": 657.56,
+"e": 657.64,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "a",
+"s": 657.64,
+"e": 657.82,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "power",
+"s": 657.82,
+"e": 658.0,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "of",
+"s": 658.0,
+"e": 658.12,
+"speaker": "OTHER SENATORS"
+},
+{
+"w": "attorney.",
+"s": 658.12,
+"e": 658.48,
+"speaker": "OTHER SENATORS"
+}
+]
