@@ -1,0 +1,433 @@
+{
+ "pdf_url_arg": null,
+ "mp3_url_arg": null,
+ "terms": [],
+ "mentions": null,
+ "laugh_rows": [
+  {
+   "t": 71.26,
+   "next": 71.26,
+   "speaker": "MR. BROCKMAN",
+   "before": "that income merely because it was earned within that State's borders. Right, you're relying on the principle that life is not fair, right? Life is not fair. Maryland taxes are.",
+   "pause": 0.0,
+   "loud_s": 0.0,
+   "mean_over": null,
+   "peak_over": null,
+   "size": "under speech"
+  },
+  {
+   "t": 272.2,
+   "next": 273.24,
+   "speaker": "JUSTICE SCALIA",
+   "before": "be approximately 900. Okay? Now, is that constitutional or not? It is, Your Honor. Okay. That's what I thought. Then your answer -- Move -- move to Hawaii is what you're saying.",
+   "pause": 1.04,
+   "loud_s": 0.9,
+   "mean_over": 22.7,
+   "peak_over": 28.7,
+   "size": "medium"
+  },
+  {
+   "t": 1402.3,
+   "next": 1402.8,
+   "speaker": "JUSTICE BREYER",
+   "before": "I don't know who's at fault. Switzerland has a tax on milk from cows that are pastured at less than 5,000 feet. It's Belgium's fault. They don't have any mountains.",
+   "pause": 0.5,
+   "loud_s": 0.15,
+   "mean_over": 15.7,
+   "peak_over": 20.8,
+   "size": "small"
+  },
+  {
+   "t": 1687.2,
+   "next": 1688.62,
+   "speaker": "JUSTICE SCALIA",
+   "before": "some treaties about this, I believe, but I don't think there's any overarching principle of international law -- In and of itself, it wouldn't violate the negative foreign commerce clause, right?",
+   "pause": 1.42,
+   "loud_s": 1.25,
+   "mean_over": 25.8,
+   "peak_over": 31.0,
+   "size": "big"
+  },
+  {
+   "t": 2695.32,
+   "next": 2697.94,
+   "speaker": "JUSTICE SCALIA",
+   "before": "gap. That would impose the difference only on, you know, higher income citizens and it would not double tax anyone. The thing that Maryland -- Why should that give me comfort?",
+   "pause": 2.62,
+   "loud_s": 2.05,
+   "mean_over": 25.7,
+   "peak_over": 30.6,
+   "size": "big"
+  }
+ ],
+ "long_qs": null,
+ "long_n": 0,
+ "quote_rows": null,
+ "quotes": [],
+ "silence_db": -40.7,
+ "opening_start": 12.34,
+ "opening": [
+  [
+   12.34,
+   "MR. BROCKMAN",
+   "Mr. Chief Justice, and may it please the Court: A State's broad power to impose a personal net income tax on its own residents is grounded in the special benefits that a State affords to its own residents particularly because they are residents. That is, things like public schools, social services programs, medical assistance services, and of course the right to vote in the process that determines both the level of those benefits and the level of taxes that are paid in return for them. There is no reason that a State should have to subordinate this power, this taxing power, just because another State, exercising an equally legitimate taxing power, but on a very distinct ground, is taxing a portion of that income merely because it was earned within that State's borders."
+  ],
+  [
+   61.44,
+   "JUSTICE SCALIA",
+   "Right, you're relying on the principle that life is not fair, right?"
+  ],
+  [
+   67.06,
+   "MR. BROCKMAN",
+   "Life is not fair. Maryland taxes are. (Laughter.)"
+  ],
+  [
+   71.26,
+   "MR. BROCKMAN",
+   "Because all residents are treated the same. They are taxed on their entire income regardless of where it is earned."
+  ],
+  [
+   83.4,
+   "CHIEF JUSTICE ROBERTS",
+   "Well, but as -- as your friends on the other side point out in their example at pages 22 to 23 of their brief, if you do the internal consistency test, it ends up not being equal. What it ends up is imposing a special tax -- they even call it special, right, the special nonresident's tax -- on those who live in one State and work in the other, that people who live in the State and work in the State do not have to pay. That doesn't sound -- that sounds unequal, whether fair or not."
+  ],
+  [
+   112.92,
+   "MR. BROCKMAN",
+   "Your Honor, let me try and explain why I -- why I disagree that it's unfair. The special nonresident tax and the county tax both apply, one to residents, one to nonresidents. One has been upheld, the special nonresident tax, as a complimentary tax to the other. But we can abstract from all of that because our position as a constitutional matter is that Maryland is not required to provide a credit at all. So, it would be just as accurate to do the math this way. The special nonresident tax accounts for 6/10ths of 1 percent of total personal income tax collections, both resident and nonresident, combined State and local. If we've said instead there's only one tax, it's a State income tax, and you may take a credit up to the lesser of what you paid the other State or 99.4 percent of what you would have paid to Maryland, whichever is lesser, we would have the same result."
+  ],
+  [
+   171.46,
+   "CHIEF JUSTICE ROBERTS",
+   "But that's the case now. If we uphold the situation where you charge a special nonresident tax in a way that is a special tax on people who live in one State and work in the other, then you're free to raise that to whatever amount you want. The fact that it's a smaller amount now doesn't -- if we say it's okay, then you're free to raise it."
+  ],
+  [
+   190.18,
+   "MR. BROCKMAN",
+   "Well, I don't think we are, Your Honor. It's been upheld"
+  ]
+ ],
+ "opinion": {
+  "case_url": "https://api.oyez.org/cases/2014/13-485",
+  "page_url": "https://www.oyez.org/cases/2014/13-485",
+  "found": true,
+  "count": 1,
+  "title": "Opinion Announcement - May 18, 2015",
+  "media_url": "https://api.oyez.org/case_media/opinion_announcement_audio/23956",
+  "mp3_url": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/2014/13-485/13-485_20150518-opinion.delivery.mp3",
+  "duration": 225.489,
+  "mp3_bytes": 931652,
+  "asr_elapsed_s": 48.0,
+  "trimmed": 1,
+  "rewindowed": 0,
+  "gaps_filled": [],
+  "speaker_turns": 2,
+  "speakers_inferred": 0,
+  "oyez_agree": [
+   548,
+   567,
+   563
+  ],
+  "diffs": [
+   [
+    5.26,
+    "Alito,",
+    ""
+   ],
+   [
+    5.9,
+    "a controller",
+    "Comptroller"
+   ],
+   [
+    9.58,
+    "Wynn.",
+    "Wynne."
+   ],
+   [
+    16.62,
+    "",
+    "of"
+   ],
+   [
+    33.68,
+    "Wynn",
+    "Wynne"
+   ],
+   [
+    43.12,
+    "Wynn's",
+    "Wynnes"
+   ],
+   [
+    47.0,
+    "paid",
+    "pay"
+   ],
+   [
+    52.5,
+    "Wynn's",
+    "Wynnes"
+   ],
+   [
+    54.74,
+    "paid",
+    "pay"
+   ],
+   [
+    61.2,
+    "Wynn's",
+    "Wynnes"
+   ],
+   [
+    63.82,
+    "the",
+    ""
+   ],
+   [
+    76.72,
+    "interstate",
+    "intrastate"
+   ],
+   [
+    88.84,
+    "invalidate it",
+    "invalidated"
+   ],
+   [
+    97.1,
+    "govern",
+    "governed"
+   ],
+   [
+    112.9,
+    "involve",
+    "involved"
+   ],
+   [
+    165.94,
+    "a",
+    "the"
+   ]
+  ],
+  "dropped": [],
+  "redone": [],
+  "words": 567,
+  "opening": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "Justice Alito has the opinion of the Court this morning in two cases."
+   ],
+   [
+    5.26,
+    "JUSTICE ALITO",
+    "Alito, the first is a controller of the Treasury of Maryland v. Wynn. Like most states, Maryland taxes the income that its residents earn both within the State and outside the State, as well as income that non-residents earn from sources within Maryland. But unlike most other states, Maryland does not offer its residents a full credit against the income taxes that they pay to other States. Respondents Brian and Karen Wynn challenged this unusual feature of Maryland's personal income tax scheme on the ground that it violates the dormant commerce clause. The Wynn's earned income in several States other than Maryland, and they paid tax on that income to the States in which it was earned. Maryland declined to give the Wynn's a full credit for the taxes that they paid to these other States. As a result, a portion of their income was taxed twice. The Wynn's challenged this feature of Maryland law in the Maryland courts, and the Court of Appeals of Maryland, the State's highest court, agreed with them that Maryland's income tax scheme violates the commerce clause because it taxes interstate commerce at a higher rate than interstate commerce. We agree with the Court of Appeals of Maryland, and we therefore affirm its judgment. The decision in this case is dictated in large part by three earlier decisions in which we invalidate it State tax schemes very similar to Maryland's scheme in this case. Those three decisions govern even though they involved a tax on gross receipts rather than net income. Our previous decisions have already rejected the formal distinction between these two types of taxes. And these three decisions govern even though they involve the tax on corporations rather than individuals. There's no reason why the commerce clause should treat individuals less favorably than corporations, nor does the right of individuals to vote in political elections justify disparate treatment of corporate and personal income. Maryland argues that its tax scheme is constitutional because the State has the jurisdictional power to impose the tax. We do not dispute that Maryland has the power under the Due Process Clause to impose the tax, but the fact that a tax survives scrutiny under the Due Process Clause says nothing about whether it violates the commerce clause. Maryland's tax scheme fails the internal consistency test, which is a central part of our dormant commerce clause jurisprudence about State taxes. This tax looks to the structure of a tax and asks whether its identical application by every State would place interstate commerce at a disadvantage as compared with intrastate commerce. Maryland's tax scheme has that effect. If every"
+   ]
+  ],
+  "full_text": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "Justice Alito has the opinion of the Court this morning in two cases."
+   ],
+   [
+    5.26,
+    "JUSTICE ALITO",
+    "Alito, the first is a controller of the Treasury of Maryland v. Wynn. Like most states, Maryland taxes the income that its residents earn both within the State and outside the State, as well as income that non-residents earn from sources within Maryland. But unlike most other states, Maryland does not offer its residents a full credit against the income taxes that they pay to other States. Respondents Brian and Karen Wynn challenged this unusual feature of Maryland's personal income tax scheme on the ground that it violates the dormant commerce clause. The Wynn's earned income in several States other than Maryland, and they paid tax on that income to the States in which it was earned. Maryland declined to give the Wynn's a full credit for the taxes that they paid to these other States. As a result, a portion of their income was taxed twice. The Wynn's challenged this feature of Maryland law in the Maryland courts, and the Court of Appeals of Maryland, the State's highest court, agreed with them that Maryland's income tax scheme violates the commerce clause because it taxes interstate commerce at a higher rate than interstate commerce. We agree with the Court of Appeals of Maryland, and we therefore affirm its judgment. The decision in this case is dictated in large part by three earlier decisions in which we invalidate it State tax schemes very similar to Maryland's scheme in this case. Those three decisions govern even though they involved a tax on gross receipts rather than net income. Our previous decisions have already rejected the formal distinction between these two types of taxes. And these three decisions govern even though they involve the tax on corporations rather than individuals. There's no reason why the commerce clause should treat individuals less favorably than corporations, nor does the right of individuals to vote in political elections justify disparate treatment of corporate and personal income. Maryland argues that its tax scheme is constitutional because the State has the jurisdictional power to impose the tax. We do not dispute that Maryland has the power under the Due Process Clause to impose the tax, but the fact that a tax survives scrutiny under the Due Process Clause says nothing about whether it violates the commerce clause. Maryland's tax scheme fails the internal consistency test, which is a central part of our dormant commerce clause jurisprudence about State taxes. This tax looks to the structure of a tax and asks whether its identical application by every State would place interstate commerce at a disadvantage as compared with intrastate commerce. Maryland's tax scheme has that effect. If every State adopted a similar plan, then taxpayers who earned money only in their home States would pay only one tax, but taxpayers who earned money out of State would pay twice. The Maryland law has the same economic effect as a State tariff on goods from other States. For these reasons and others set out in more detail in our opinion, we affirm the judgment of the Court of Appeals of Maryland. Justice Scalia has filed a dissenting opinion in which Justice Thomas joins in part. Justice Thomas has filed a dissenting opinion in which Justice Scalia joins in part. Justice Ginsburg has filed a dissenting opinion in which justices Scalia and Kagan join."
+   ]
+  ],
+  "sentences": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "Justice Alito has the opinion of the Court this morning in two cases."
+   ],
+   [
+    5.26,
+    "JUSTICE ALITO",
+    "Alito, the first is a controller of the Treasury of Maryland v. Wynn."
+   ],
+   [
+    10.52,
+    "JUSTICE ALITO",
+    "Like most states, Maryland taxes the income that its residents earn both within the State and outside the State, as well as income that non-residents earn from sources within Maryland."
+   ],
+   [
+    22.8,
+    "JUSTICE ALITO",
+    "But unlike most other states, Maryland does not offer its residents a full credit against the income taxes that they pay to other States."
+   ],
+   [
+    31.88,
+    "JUSTICE ALITO",
+    "Respondents Brian and Karen Wynn challenged this unusual feature of Maryland's personal income tax scheme on the ground that it violates the dormant commerce clause."
+   ],
+   [
+    42.9,
+    "JUSTICE ALITO",
+    "The Wynn's earned income in several States other than Maryland, and they paid tax on that income to the States in which it was earned."
+   ],
+   [
+    51.0,
+    "JUSTICE ALITO",
+    "Maryland declined to give the Wynn's a full credit for the taxes that they paid to these other States."
+   ],
+   [
+    56.84,
+    "JUSTICE ALITO",
+    "As a result, a portion of their income was taxed twice."
+   ],
+   [
+    61.02,
+    "JUSTICE ALITO",
+    "The Wynn's challenged this feature of Maryland law in the Maryland courts, and the Court of Appeals of Maryland, the State's highest court, agreed with them that Maryland's income tax scheme violates the commerce clause because it taxes interstate commerce at a higher rate than interstate commerce."
+   ],
+   [
+    78.58,
+    "JUSTICE ALITO",
+    "We agree with the Court of Appeals of Maryland, and we therefore affirm its judgment."
+   ],
+   [
+    82.82,
+    "JUSTICE ALITO",
+    "The decision in this case is dictated in large part by three earlier decisions in which we invalidate it State tax schemes very similar to Maryland's scheme in this case."
+   ],
+   [
+    95.94,
+    "JUSTICE ALITO",
+    "Those three decisions govern even though they involved a tax on gross receipts rather than net income."
+   ],
+   [
+    103.14,
+    "JUSTICE ALITO",
+    "Our previous decisions have already rejected the formal distinction between these two types of taxes."
+   ],
+   [
+    110.1,
+    "JUSTICE ALITO",
+    "And these three decisions govern even though they involve the tax on corporations rather than individuals."
+   ],
+   [
+    116.8,
+    "JUSTICE ALITO",
+    "There's no reason why the commerce clause should treat individuals less favorably than corporations, nor does the right of individuals to vote in political elections justify disparate treatment of corporate and personal income."
+   ],
+   [
+    132.06,
+    "JUSTICE ALITO",
+    "Maryland argues that its tax scheme is constitutional because the State has the jurisdictional power to impose the tax."
+   ],
+   [
+    140.16,
+    "JUSTICE ALITO",
+    "We do not dispute that Maryland has the power under the Due Process Clause to impose the tax, but the fact that a tax survives scrutiny under the Due Process Clause says nothing about whether it violates the commerce clause."
+   ],
+   [
+    154.0,
+    "JUSTICE ALITO",
+    "Maryland's tax scheme fails the internal consistency test, which is a central part of our dormant commerce clause jurisprudence about State taxes."
+   ],
+   [
+    163.66,
+    "JUSTICE ALITO",
+    "This tax looks to the structure of a tax and asks whether its identical application by every State would place interstate commerce at a disadvantage as compared with intrastate commerce."
+   ],
+   [
+    176.78,
+    "JUSTICE ALITO",
+    "Maryland's tax scheme has that effect."
+   ],
+   [
+    179.62,
+    "JUSTICE ALITO",
+    "If every State adopted a similar plan, then taxpayers who earned money only in their home States would pay only one tax, but taxpayers who earned money out of State would pay twice."
+   ],
+   [
+    192.82,
+    "JUSTICE ALITO",
+    "The Maryland law has the same economic effect as a State tariff on goods from other States."
+   ],
+   [
+    199.82,
+    "JUSTICE ALITO",
+    "For these reasons and others set out in more detail in our opinion, we affirm the judgment of the Court of Appeals of Maryland."
+   ],
+   [
+    207.04,
+    "JUSTICE ALITO",
+    "Justice Scalia has filed a dissenting opinion in which Justice Thomas joins in part."
+   ],
+   [
+    212.5,
+    "JUSTICE ALITO",
+    "Justice Thomas has filed a dissenting opinion in which Justice Scalia joins in part."
+   ],
+   [
+    218.45,
+    "JUSTICE ALITO",
+    "Justice Ginsburg has filed a dissenting opinion in which justices Scalia and Kagan join."
+   ]
+  ],
+  "lines": [
+   [
+    "CHIEF JUSTICE ROBERTS",
+    0.0,
+    3.38,
+    13
+   ],
+   [
+    "JUSTICE ALITO",
+    5.26,
+    224.6,
+    553
+   ]
+  ],
+  "checks": {
+   "order_bad": 0,
+   "long_bad": []
+  },
+  "show_full": false,
+  "mention_terms": [],
+  "mentions": null
+ },
+ "case": "13-485",
+ "year": "2014",
+ "page_url": "https://www.supremecourt.gov/oral_arguments/audio/2014/13-485",
+ "mp3_url": "https://www.supremecourt.gov/media/audio/mp3files/13-485.mp3",
+ "pdf_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2014/13-485_o758.pdf",
+ "model": "small.en",
+ "duration": 3322.906122,
+ "asr_elapsed_s": 880.0,
+ "asr_words": 9654,
+ "official_words": 9726,
+ "matched": 9216,
+ "shared": 4,
+ "clamped": 0,
+ "trimmed": 19,
+ "rewindowed": 3,
+ "match_rate": 94.75632325724861,
+ "turns": 179,
+ "laugh_markers": 5,
+ "mp3_bytes": 26583501,
+ "pauses": 452,
+ "checks": {
+  "time_order": {
+   "ok": true,
+   "detail": "0 words start before the previous word; 0 words end before they start"
+  },
+  "max_duration": {
+   "ok": true,
+   "detail": "0 words longer than 3 s outside laugh positions",
+   "examples": [],
+   "numbers": []
+  },
+  "short_words": 169,
+  "match_rate": {
+   "ok": true,
+   "detail": "94.76% (threshold 85%)"
+  }
+ },
+ "generated": "2026-12-03"
+}

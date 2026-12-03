@@ -1,0 +1,3404 @@
+[
+ {
+  "w": "Justice",
+  "s": 0.0,
+  "e": 0.54,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Alito",
+  "s": 0.54,
+  "e": 0.9,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "has",
+  "s": 0.9,
+  "e": 1.14,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "the",
+  "s": 1.14,
+  "e": 1.36,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "opinion",
+  "s": 1.36,
+  "e": 1.58,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "of",
+  "s": 1.58,
+  "e": 1.82,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "the",
+  "s": 1.82,
+  "e": 2.04,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Court",
+  "s": 2.04,
+  "e": 2.18,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "this",
+  "s": 2.18,
+  "e": 2.4,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "morning",
+  "s": 2.4,
+  "e": 2.66,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "in",
+  "s": 2.66,
+  "e": 2.86,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "two",
+  "s": 2.86,
+  "e": 3.04,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "cases.",
+  "s": 3.04,
+  "e": 3.38,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Alito,",
+  "s": 5.26,
+  "e": 5.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 5.26,
+  "e": 5.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "first",
+  "s": 5.26,
+  "e": 5.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "is",
+  "s": 5.44,
+  "e": 5.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 5.9,
+  "e": 6.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "controller",
+  "s": 6.34,
+  "e": 6.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 6.62,
+  "e": 6.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 6.92,
+  "e": 7.06,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Treasury",
+  "s": 7.06,
+  "e": 7.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 7.44,
+  "e": 8.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland",
+  "s": 8.34,
+  "e": 8.78,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "v.",
+  "s": 8.78,
+  "e": 9.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Wynn.",
+  "s": 9.58,
+  "e": 9.98,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Like",
+  "s": 10.52,
+  "e": 10.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "most",
+  "s": 10.72,
+  "e": 10.94,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "states,",
+  "s": 10.94,
+  "e": 11.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland",
+  "s": 12.12,
+  "e": 12.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "taxes",
+  "s": 12.26,
+  "e": 12.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 12.84,
+  "e": 13.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "income",
+  "s": 13.16,
+  "e": 13.52,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 13.52,
+  "e": 13.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "its",
+  "s": 13.68,
+  "e": 13.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "residents",
+  "s": 13.84,
+  "e": 14.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "earn",
+  "s": 14.24,
+  "e": 14.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "both",
+  "s": 14.64,
+  "e": 14.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "within",
+  "s": 14.96,
+  "e": 15.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 15.46,
+  "e": 15.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "State",
+  "s": 15.66,
+  "e": 15.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "and",
+  "s": 15.9,
+  "e": 16.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "outside",
+  "s": 16.14,
+  "e": 16.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 16.62,
+  "e": 16.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "State,",
+  "s": 16.84,
+  "e": 17.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "as",
+  "s": 17.28,
+  "e": 17.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "well",
+  "s": 17.42,
+  "e": 17.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "as",
+  "s": 17.72,
+  "e": 18.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "income",
+  "s": 18.5,
+  "e": 18.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 18.92,
+  "e": 19.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "non",
+  "s": 19.14,
+  "e": 19.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "-residents",
+  "s": 19.38,
+  "e": 19.78,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "earn",
+  "s": 19.78,
+  "e": 20.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "from",
+  "s": 20.2,
+  "e": 20.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "sources",
+  "s": 20.66,
+  "e": 21.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "within",
+  "s": 21.16,
+  "e": 21.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland.",
+  "s": 21.76,
+  "e": 22.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "But",
+  "s": 22.8,
+  "e": 23.08,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "unlike",
+  "s": 23.08,
+  "e": 23.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "most",
+  "s": 23.46,
+  "e": 23.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "other",
+  "s": 23.82,
+  "e": 24.06,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "states,",
+  "s": 24.06,
+  "e": 24.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland",
+  "s": 24.64,
+  "e": 24.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "does",
+  "s": 24.8,
+  "e": 25.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "not",
+  "s": 25.1,
+  "e": 25.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "offer",
+  "s": 25.36,
+  "e": 25.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "its",
+  "s": 25.68,
+  "e": 25.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "residents",
+  "s": 25.9,
+  "e": 26.32,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 26.32,
+  "e": 26.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "full",
+  "s": 26.56,
+  "e": 26.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "credit",
+  "s": 26.72,
+  "e": 27.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "against",
+  "s": 27.16,
+  "e": 27.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 27.5,
+  "e": 27.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "income",
+  "s": 27.74,
+  "e": 28.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "taxes",
+  "s": 28.04,
+  "e": 28.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 28.54,
+  "e": 29.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "they",
+  "s": 29.28,
+  "e": 29.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "pay",
+  "s": 29.48,
+  "e": 29.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 29.68,
+  "e": 29.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "other",
+  "s": 29.9,
+  "e": 30.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "States.",
+  "s": 30.12,
+  "e": 30.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Respondents",
+  "s": 31.88,
+  "e": 32.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Brian",
+  "s": 32.46,
+  "e": 32.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "and",
+  "s": 32.88,
+  "e": 33.32,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Karen",
+  "s": 33.32,
+  "e": 33.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Wynn",
+  "s": 33.68,
+  "e": 34.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "challenged",
+  "s": 34.42,
+  "e": 34.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "this",
+  "s": 34.82,
+  "e": 35.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "unusual",
+  "s": 35.24,
+  "e": 35.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "feature",
+  "s": 35.66,
+  "e": 36.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 36.26,
+  "e": 36.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland's",
+  "s": 36.96,
+  "e": 37.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "personal",
+  "s": 37.54,
+  "e": 37.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "income",
+  "s": 37.88,
+  "e": 38.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax",
+  "s": 38.34,
+  "e": 38.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "scheme",
+  "s": 38.76,
+  "e": 39.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "on",
+  "s": 39.12,
+  "e": 39.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 39.46,
+  "e": 39.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "ground",
+  "s": 39.62,
+  "e": 39.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 39.92,
+  "e": 40.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "it",
+  "s": 40.2,
+  "e": 40.32,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "violates",
+  "s": 40.32,
+  "e": 40.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 40.76,
+  "e": 41.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "dormant",
+  "s": 41.04,
+  "e": 41.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "commerce",
+  "s": 41.28,
+  "e": 41.78,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "clause.",
+  "s": 41.78,
+  "e": 42.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "The",
+  "s": 42.9,
+  "e": 43.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Wynn's",
+  "s": 43.12,
+  "e": 43.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "earned",
+  "s": 43.56,
+  "e": 43.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "income",
+  "s": 43.9,
+  "e": 44.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 44.28,
+  "e": 44.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "several",
+  "s": 44.5,
+  "e": 44.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "States",
+  "s": 44.84,
+  "e": 45.3,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "other",
+  "s": 45.3,
+  "e": 45.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "than",
+  "s": 45.68,
+  "e": 45.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland,",
+  "s": 45.92,
+  "e": 46.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "and",
+  "s": 46.62,
+  "e": 46.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "they",
+  "s": 46.84,
+  "e": 47.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "paid",
+  "s": 47.0,
+  "e": 47.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax",
+  "s": 47.22,
+  "e": 47.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "on",
+  "s": 47.58,
+  "e": 47.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 47.82,
+  "e": 48.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "income",
+  "s": 48.02,
+  "e": 48.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 48.42,
+  "e": 48.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 48.74,
+  "e": 48.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "States",
+  "s": 48.92,
+  "e": 49.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 49.22,
+  "e": 49.52,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "which",
+  "s": 49.52,
+  "e": 49.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "it",
+  "s": 49.68,
+  "e": 49.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "was",
+  "s": 49.8,
+  "e": 49.94,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "earned.",
+  "s": 49.94,
+  "e": 50.32,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland",
+  "s": 51.0,
+  "e": 51.4,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "declined",
+  "s": 51.4,
+  "e": 51.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 51.86,
+  "e": 52.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "give",
+  "s": 52.1,
+  "e": 52.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 52.28,
+  "e": 52.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Wynn's",
+  "s": 52.5,
+  "e": 52.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 52.8,
+  "e": 52.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "full",
+  "s": 52.92,
+  "e": 53.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "credit",
+  "s": 53.1,
+  "e": 53.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "for",
+  "s": 53.5,
+  "e": 53.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 53.74,
+  "e": 53.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "taxes",
+  "s": 53.9,
+  "e": 54.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 54.28,
+  "e": 54.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "they",
+  "s": 54.54,
+  "e": 54.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "paid",
+  "s": 54.74,
+  "e": 55.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 55.02,
+  "e": 55.3,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "these",
+  "s": 55.3,
+  "e": 55.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "other",
+  "s": 55.5,
+  "e": 55.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "States.",
+  "s": 55.74,
+  "e": 56.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "As",
+  "s": 56.84,
+  "e": 57.06,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 57.06,
+  "e": 57.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "result,",
+  "s": 57.2,
+  "e": 57.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 57.74,
+  "e": 57.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "portion",
+  "s": 57.92,
+  "e": 58.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 58.26,
+  "e": 58.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "their",
+  "s": 58.66,
+  "e": 58.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "income",
+  "s": 58.86,
+  "e": 59.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "was",
+  "s": 59.22,
+  "e": 59.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "taxed",
+  "s": 59.44,
+  "e": 59.78,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "twice.",
+  "s": 59.78,
+  "e": 60.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "The",
+  "s": 61.02,
+  "e": 61.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Wynn's",
+  "s": 61.2,
+  "e": 61.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "challenged",
+  "s": 61.54,
+  "e": 61.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "this",
+  "s": 61.82,
+  "e": 62.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "feature",
+  "s": 62.14,
+  "e": 62.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 62.46,
+  "e": 62.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland",
+  "s": 62.68,
+  "e": 62.94,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "law",
+  "s": 62.94,
+  "e": 63.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 63.38,
+  "e": 63.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 63.82,
+  "e": 63.94,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland",
+  "s": 63.94,
+  "e": 64.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "courts,",
+  "s": 64.28,
+  "e": 64.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "and",
+  "s": 64.94,
+  "e": 65.18,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 65.18,
+  "e": 65.32,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Court",
+  "s": 65.32,
+  "e": 65.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 65.44,
+  "e": 65.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Appeals",
+  "s": 65.58,
+  "e": 65.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 65.88,
+  "e": 66.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland,",
+  "s": 66.12,
+  "e": 66.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 66.68,
+  "e": 66.78,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "State's",
+  "s": 66.78,
+  "e": 67.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "highest",
+  "s": 67.24,
+  "e": 67.4,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "court,",
+  "s": 67.4,
+  "e": 67.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "agreed",
+  "s": 67.98,
+  "e": 68.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "with",
+  "s": 68.62,
+  "e": 68.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "them",
+  "s": 68.86,
+  "e": 69.18,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 69.18,
+  "e": 69.6,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland's",
+  "s": 69.6,
+  "e": 70.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "income",
+  "s": 70.2,
+  "e": 70.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax",
+  "s": 70.58,
+  "e": 71.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "scheme",
+  "s": 71.0,
+  "e": 71.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "violates",
+  "s": 71.38,
+  "e": 71.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 71.9,
+  "e": 72.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "commerce",
+  "s": 72.14,
+  "e": 72.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "clause",
+  "s": 72.44,
+  "e": 72.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "because",
+  "s": 72.82,
+  "e": 73.6,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "it",
+  "s": 73.6,
+  "e": 73.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "taxes",
+  "s": 73.8,
+  "e": 74.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "interstate",
+  "s": 74.2,
+  "e": 74.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "commerce",
+  "s": 74.86,
+  "e": 75.4,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "at",
+  "s": 75.4,
+  "e": 75.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 75.66,
+  "e": 75.78,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "higher",
+  "s": 75.78,
+  "e": 76.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "rate",
+  "s": 76.0,
+  "e": 76.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "than",
+  "s": 76.38,
+  "e": 76.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "interstate",
+  "s": 76.72,
+  "e": 77.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "commerce.",
+  "s": 77.22,
+  "e": 77.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "We",
+  "s": 78.58,
+  "e": 78.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "agree",
+  "s": 78.84,
+  "e": 79.06,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "with",
+  "s": 79.06,
+  "e": 79.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 79.22,
+  "e": 79.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Court",
+  "s": 79.34,
+  "e": 79.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 79.5,
+  "e": 79.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Appeals",
+  "s": 79.62,
+  "e": 79.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 79.88,
+  "e": 80.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland,",
+  "s": 80.12,
+  "e": 80.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "and",
+  "s": 80.5,
+  "e": 80.7,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "we",
+  "s": 80.7,
+  "e": 80.98,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "therefore",
+  "s": 80.98,
+  "e": 81.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "affirm",
+  "s": 81.44,
+  "e": 82.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "its",
+  "s": 82.02,
+  "e": 82.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "judgment.",
+  "s": 82.38,
+  "e": 82.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "The",
+  "s": 82.82,
+  "e": 83.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "decision",
+  "s": 83.5,
+  "e": 83.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 83.86,
+  "e": 84.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "this",
+  "s": 84.1,
+  "e": 84.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "case",
+  "s": 84.28,
+  "e": 84.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "is",
+  "s": 84.56,
+  "e": 84.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "dictated",
+  "s": 84.92,
+  "e": 85.3,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 85.3,
+  "e": 85.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "large",
+  "s": 85.62,
+  "e": 85.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "part",
+  "s": 85.88,
+  "e": 86.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "by",
+  "s": 86.26,
+  "e": 86.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "three",
+  "s": 86.66,
+  "e": 87.06,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "earlier",
+  "s": 87.06,
+  "e": 87.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "decisions",
+  "s": 87.54,
+  "e": 88.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 88.04,
+  "e": 88.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "which",
+  "s": 88.42,
+  "e": 88.6,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "we",
+  "s": 88.6,
+  "e": 88.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "invalidate",
+  "s": 88.84,
+  "e": 89.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "it",
+  "s": 89.56,
+  "e": 89.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "State",
+  "s": 89.72,
+  "e": 90.08,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax",
+  "s": 90.08,
+  "e": 90.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "schemes",
+  "s": 90.42,
+  "e": 90.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "very",
+  "s": 90.96,
+  "e": 91.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "similar",
+  "s": 91.58,
+  "e": 92.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 92.5,
+  "e": 93.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland's",
+  "s": 93.04,
+  "e": 93.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "scheme",
+  "s": 93.66,
+  "e": 93.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 93.9,
+  "e": 94.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "this",
+  "s": 94.14,
+  "e": 94.32,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "case.",
+  "s": 94.32,
+  "e": 94.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Those",
+  "s": 95.94,
+  "e": 96.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "three",
+  "s": 96.28,
+  "e": 96.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "decisions",
+  "s": 96.56,
+  "e": 97.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "govern",
+  "s": 97.1,
+  "e": 97.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "even",
+  "s": 97.48,
+  "e": 97.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "though",
+  "s": 97.92,
+  "e": 98.18,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "they",
+  "s": 98.18,
+  "e": 98.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "involved",
+  "s": 98.46,
+  "e": 98.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 98.9,
+  "e": 99.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax",
+  "s": 99.12,
+  "e": 99.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "on",
+  "s": 99.46,
+  "e": 99.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "gross",
+  "s": 99.92,
+  "e": 100.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "receipts",
+  "s": 100.54,
+  "e": 101.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "rather",
+  "s": 101.14,
+  "e": 101.52,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "than",
+  "s": 101.52,
+  "e": 102.06,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "net",
+  "s": 102.06,
+  "e": 102.32,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "income.",
+  "s": 102.32,
+  "e": 102.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Our",
+  "s": 103.14,
+  "e": 103.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "previous",
+  "s": 103.26,
+  "e": 103.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "decisions",
+  "s": 103.64,
+  "e": 104.18,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "have",
+  "s": 104.18,
+  "e": 104.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "already",
+  "s": 104.86,
+  "e": 105.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "rejected",
+  "s": 105.24,
+  "e": 105.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 105.74,
+  "e": 106.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "formal",
+  "s": 106.0,
+  "e": 106.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "distinction",
+  "s": 106.34,
+  "e": 106.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "between",
+  "s": 106.92,
+  "e": 107.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "these",
+  "s": 107.88,
+  "e": 108.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "two",
+  "s": 108.38,
+  "e": 108.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "types",
+  "s": 108.64,
+  "e": 108.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 108.9,
+  "e": 109.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "taxes.",
+  "s": 109.14,
+  "e": 109.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "And",
+  "s": 110.1,
+  "e": 110.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "these",
+  "s": 110.46,
+  "e": 110.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "three",
+  "s": 110.68,
+  "e": 110.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "decisions",
+  "s": 110.96,
+  "e": 111.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "govern",
+  "s": 111.48,
+  "e": 111.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "even",
+  "s": 111.88,
+  "e": 112.32,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "though",
+  "s": 112.32,
+  "e": 112.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "they",
+  "s": 112.58,
+  "e": 112.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "involve",
+  "s": 112.9,
+  "e": 113.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 113.24,
+  "e": 113.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax",
+  "s": 113.46,
+  "e": 113.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "on",
+  "s": 113.76,
+  "e": 114.06,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "corporations",
+  "s": 114.06,
+  "e": 114.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "rather",
+  "s": 114.68,
+  "e": 115.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "than",
+  "s": 115.24,
+  "e": 115.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "individuals.",
+  "s": 115.56,
+  "e": 116.08,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "There's",
+  "s": 116.8,
+  "e": 117.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "no",
+  "s": 117.04,
+  "e": 117.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "reason",
+  "s": 117.16,
+  "e": 117.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "why",
+  "s": 117.48,
+  "e": 117.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 117.84,
+  "e": 118.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "commerce",
+  "s": 118.0,
+  "e": 118.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "clause",
+  "s": 118.38,
+  "e": 118.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "should",
+  "s": 118.74,
+  "e": 119.52,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "treat",
+  "s": 119.52,
+  "e": 119.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "individuals",
+  "s": 119.8,
+  "e": 120.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "less",
+  "s": 120.48,
+  "e": 120.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "favorably",
+  "s": 120.92,
+  "e": 121.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "than",
+  "s": 121.36,
+  "e": 122.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "corporations,",
+  "s": 122.1,
+  "e": 122.78,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "nor",
+  "s": 123.46,
+  "e": 123.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "does",
+  "s": 123.72,
+  "e": 124.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 124.0,
+  "e": 124.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "right",
+  "s": 124.2,
+  "e": 124.4,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 124.4,
+  "e": 124.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "individuals",
+  "s": 124.62,
+  "e": 125.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 125.16,
+  "e": 125.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "vote",
+  "s": 125.54,
+  "e": 125.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 125.74,
+  "e": 126.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "political",
+  "s": 126.02,
+  "e": 126.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "elections",
+  "s": 126.38,
+  "e": 127.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "justify",
+  "s": 127.02,
+  "e": 127.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "disparate",
+  "s": 127.76,
+  "e": 128.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "treatment",
+  "s": 128.66,
+  "e": 129.18,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 129.18,
+  "e": 129.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "corporate",
+  "s": 129.48,
+  "e": 129.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "and",
+  "s": 129.9,
+  "e": 130.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "personal",
+  "s": 130.34,
+  "e": 130.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "income.",
+  "s": 130.8,
+  "e": 131.3,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland",
+  "s": 132.06,
+  "e": 132.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "argues",
+  "s": 132.46,
+  "e": 132.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 132.92,
+  "e": 133.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "its",
+  "s": 133.54,
+  "e": 133.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax",
+  "s": 133.84,
+  "e": 134.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "scheme",
+  "s": 134.12,
+  "e": 134.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "is",
+  "s": 134.42,
+  "e": 134.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "constitutional",
+  "s": 134.64,
+  "e": 135.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "because",
+  "s": 135.28,
+  "e": 135.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 135.96,
+  "e": 136.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "State",
+  "s": 136.2,
+  "e": 136.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "has",
+  "s": 136.44,
+  "e": 136.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 136.8,
+  "e": 137.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "jurisdictional",
+  "s": 137.0,
+  "e": 137.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "power",
+  "s": 137.64,
+  "e": 138.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 138.14,
+  "e": 138.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "impose",
+  "s": 138.46,
+  "e": 138.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 138.84,
+  "e": 139.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax.",
+  "s": 139.1,
+  "e": 139.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "We",
+  "s": 140.16,
+  "e": 140.4,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "do",
+  "s": 140.4,
+  "e": 140.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "not",
+  "s": 140.56,
+  "e": 140.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "dispute",
+  "s": 140.82,
+  "e": 141.3,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 141.3,
+  "e": 141.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland",
+  "s": 141.56,
+  "e": 141.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "has",
+  "s": 141.84,
+  "e": 142.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 142.22,
+  "e": 142.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "power",
+  "s": 142.42,
+  "e": 142.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "under",
+  "s": 142.74,
+  "e": 143.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 143.16,
+  "e": 143.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Due",
+  "s": 143.36,
+  "e": 143.52,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Process",
+  "s": 143.52,
+  "e": 143.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Clause",
+  "s": 143.88,
+  "e": 144.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 144.26,
+  "e": 144.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "impose",
+  "s": 144.58,
+  "e": 144.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 144.96,
+  "e": 145.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax,",
+  "s": 145.16,
+  "e": 145.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "but",
+  "s": 145.82,
+  "e": 146.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 146.28,
+  "e": 146.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "fact",
+  "s": 146.44,
+  "e": 146.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 146.72,
+  "e": 147.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 147.02,
+  "e": 147.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax",
+  "s": 147.14,
+  "e": 147.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "survives",
+  "s": 147.38,
+  "e": 147.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "scrutiny",
+  "s": 147.8,
+  "e": 148.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "under",
+  "s": 148.24,
+  "e": 148.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 148.56,
+  "e": 148.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Due",
+  "s": 148.72,
+  "e": 148.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Process",
+  "s": 148.9,
+  "e": 149.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Clause",
+  "s": 149.28,
+  "e": 149.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "says",
+  "s": 149.64,
+  "e": 149.94,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "nothing",
+  "s": 149.94,
+  "e": 150.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "about",
+  "s": 150.36,
+  "e": 151.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "whether",
+  "s": 151.1,
+  "e": 151.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "it",
+  "s": 151.44,
+  "e": 151.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "violates",
+  "s": 151.64,
+  "e": 152.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 152.1,
+  "e": 152.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "commerce",
+  "s": 152.38,
+  "e": 152.7,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "clause.",
+  "s": 152.7,
+  "e": 153.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland's",
+  "s": 154.0,
+  "e": 154.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax",
+  "s": 154.64,
+  "e": 154.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "scheme",
+  "s": 154.86,
+  "e": 155.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "fails",
+  "s": 155.28,
+  "e": 155.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 155.84,
+  "e": 156.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "internal",
+  "s": 156.24,
+  "e": 156.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "consistency",
+  "s": 156.66,
+  "e": 157.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "test,",
+  "s": 157.24,
+  "e": 157.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "which",
+  "s": 157.96,
+  "e": 158.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "is",
+  "s": 158.2,
+  "e": 158.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 158.5,
+  "e": 158.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "central",
+  "s": 158.66,
+  "e": 158.94,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "part",
+  "s": 158.94,
+  "e": 159.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 159.38,
+  "e": 159.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "our",
+  "s": 159.62,
+  "e": 159.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "dormant",
+  "s": 159.76,
+  "e": 160.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "commerce",
+  "s": 160.04,
+  "e": 160.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "clause",
+  "s": 160.48,
+  "e": 160.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "jurisprudence",
+  "s": 160.74,
+  "e": 161.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "about",
+  "s": 161.54,
+  "e": 161.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "State",
+  "s": 161.96,
+  "e": 162.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "taxes.",
+  "s": 162.36,
+  "e": 162.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "This",
+  "s": 163.66,
+  "e": 164.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax",
+  "s": 164.04,
+  "e": 164.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "looks",
+  "s": 164.42,
+  "e": 164.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 164.72,
+  "e": 165.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 165.1,
+  "e": 165.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "structure",
+  "s": 165.26,
+  "e": 165.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 165.58,
+  "e": 165.94,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 165.94,
+  "e": 166.08,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax",
+  "s": 166.08,
+  "e": 166.4,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "and",
+  "s": 166.4,
+  "e": 166.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "asks",
+  "s": 166.64,
+  "e": 167.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "whether",
+  "s": 167.02,
+  "e": 167.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "its",
+  "s": 167.46,
+  "e": 167.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "identical",
+  "s": 167.84,
+  "e": 168.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "application",
+  "s": 168.34,
+  "e": 169.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "by",
+  "s": 169.26,
+  "e": 169.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "every",
+  "s": 169.62,
+  "e": 169.94,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "State",
+  "s": 169.94,
+  "e": 170.32,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "would",
+  "s": 170.32,
+  "e": 171.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "place",
+  "s": 171.0,
+  "e": 171.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "interstate",
+  "s": 171.36,
+  "e": 171.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "commerce",
+  "s": 171.84,
+  "e": 172.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "at",
+  "s": 172.34,
+  "e": 172.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 172.62,
+  "e": 172.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "disadvantage",
+  "s": 172.76,
+  "e": 173.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "as",
+  "s": 173.26,
+  "e": 173.7,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "compared",
+  "s": 173.7,
+  "e": 174.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "with",
+  "s": 174.14,
+  "e": 174.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "intrastate",
+  "s": 174.9,
+  "e": 175.6,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "commerce.",
+  "s": 175.6,
+  "e": 176.08,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland's",
+  "s": 176.78,
+  "e": 177.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax",
+  "s": 177.34,
+  "e": 177.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "scheme",
+  "s": 177.58,
+  "e": 177.94,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "has",
+  "s": 177.94,
+  "e": 178.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 178.36,
+  "e": 178.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "effect.",
+  "s": 178.58,
+  "e": 178.98,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "If",
+  "s": 179.62,
+  "e": 179.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "every",
+  "s": 179.84,
+  "e": 180.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "State",
+  "s": 180.14,
+  "e": 180.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "adopted",
+  "s": 180.5,
+  "e": 181.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 181.1,
+  "e": 181.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "similar",
+  "s": 181.44,
+  "e": 181.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "plan,",
+  "s": 181.84,
+  "e": 182.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "then",
+  "s": 182.56,
+  "e": 182.7,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "taxpayers",
+  "s": 182.7,
+  "e": 183.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "who",
+  "s": 183.12,
+  "e": 183.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "earned",
+  "s": 183.58,
+  "e": 183.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "money",
+  "s": 183.74,
+  "e": 184.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "only",
+  "s": 184.1,
+  "e": 184.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 184.46,
+  "e": 184.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "their",
+  "s": 184.74,
+  "e": 184.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "home",
+  "s": 184.86,
+  "e": 185.08,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "States",
+  "s": 185.08,
+  "e": 185.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "would",
+  "s": 185.44,
+  "e": 186.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "pay",
+  "s": 186.1,
+  "e": 186.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "only",
+  "s": 186.34,
+  "e": 186.7,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "one",
+  "s": 186.7,
+  "e": 186.98,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tax,",
+  "s": 186.98,
+  "e": 187.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "but",
+  "s": 187.74,
+  "e": 188.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "taxpayers",
+  "s": 188.02,
+  "e": 188.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "who",
+  "s": 188.48,
+  "e": 188.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "earned",
+  "s": 188.84,
+  "e": 189.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "money",
+  "s": 189.04,
+  "e": 189.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "out",
+  "s": 189.36,
+  "e": 189.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 189.66,
+  "e": 189.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "State",
+  "s": 189.82,
+  "e": 190.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "would",
+  "s": 190.88,
+  "e": 191.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "pay",
+  "s": 191.28,
+  "e": 191.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "twice.",
+  "s": 191.58,
+  "e": 191.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "The",
+  "s": 192.82,
+  "e": 193.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland",
+  "s": 193.14,
+  "e": 193.4,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "law",
+  "s": 193.4,
+  "e": 193.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "has",
+  "s": 193.76,
+  "e": 194.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 194.38,
+  "e": 194.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "same",
+  "s": 194.72,
+  "e": 195.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "economic",
+  "s": 195.0,
+  "e": 195.6,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "effect",
+  "s": 195.6,
+  "e": 196.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "as",
+  "s": 196.04,
+  "e": 196.52,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 196.52,
+  "e": 196.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "State",
+  "s": 196.8,
+  "e": 197.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "tariff",
+  "s": 197.1,
+  "e": 197.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "on",
+  "s": 197.58,
+  "e": 197.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "goods",
+  "s": 197.9,
+  "e": 198.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "from",
+  "s": 198.14,
+  "e": 198.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "other",
+  "s": 198.44,
+  "e": 198.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "States.",
+  "s": 198.68,
+  "e": 199.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "For",
+  "s": 199.82,
+  "e": 199.98,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "these",
+  "s": 199.98,
+  "e": 200.18,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "reasons",
+  "s": 200.18,
+  "e": 200.6,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "and",
+  "s": 200.6,
+  "e": 201.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "others",
+  "s": 201.0,
+  "e": 201.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "set",
+  "s": 201.24,
+  "e": 201.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "out",
+  "s": 201.54,
+  "e": 201.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 201.92,
+  "e": 202.06,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "more",
+  "s": 202.06,
+  "e": 202.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "detail",
+  "s": 202.2,
+  "e": 202.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 202.62,
+  "e": 202.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "our",
+  "s": 202.8,
+  "e": 202.94,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "opinion,",
+  "s": 202.94,
+  "e": 203.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "we",
+  "s": 203.5,
+  "e": 203.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "affirm",
+  "s": 203.54,
+  "e": 203.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 203.86,
+  "e": 204.08,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "judgment",
+  "s": 204.08,
+  "e": 204.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 204.38,
+  "e": 204.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 204.88,
+  "e": 205.08,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Court",
+  "s": 205.08,
+  "e": 205.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 205.24,
+  "e": 205.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Appeals",
+  "s": 205.38,
+  "e": 205.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 205.66,
+  "e": 205.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Maryland.",
+  "s": 205.88,
+  "e": 206.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Justice",
+  "s": 207.04,
+  "e": 207.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Scalia",
+  "s": 207.36,
+  "e": 207.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "has",
+  "s": 207.66,
+  "e": 207.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "filed",
+  "s": 207.92,
+  "e": 208.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 208.24,
+  "e": 208.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "dissenting",
+  "s": 208.56,
+  "e": 208.94,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "opinion",
+  "s": 208.94,
+  "e": 209.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 209.38,
+  "e": 209.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "which",
+  "s": 209.64,
+  "e": 209.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Justice",
+  "s": 209.9,
+  "e": 210.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Thomas",
+  "s": 210.26,
+  "e": 210.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "joins",
+  "s": 210.62,
+  "e": 211.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 211.04,
+  "e": 211.4,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "part.",
+  "s": 211.4,
+  "e": 211.7,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Justice",
+  "s": 212.5,
+  "e": 212.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Thomas",
+  "s": 212.8,
+  "e": 213.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "has",
+  "s": 213.26,
+  "e": 213.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "filed",
+  "s": 213.54,
+  "e": 213.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 213.84,
+  "e": 214.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "dissenting",
+  "s": 214.02,
+  "e": 214.4,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "opinion",
+  "s": 214.4,
+  "e": 214.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 214.8,
+  "e": 215.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "which",
+  "s": 215.28,
+  "e": 215.6,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Justice",
+  "s": 215.6,
+  "e": 215.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Scalia",
+  "s": 215.96,
+  "e": 216.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "joins",
+  "s": 216.36,
+  "e": 216.7,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 216.7,
+  "e": 216.98,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "part.",
+  "s": 216.98,
+  "e": 217.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Justice",
+  "s": 218.45,
+  "e": 218.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Ginsburg",
+  "s": 218.76,
+  "e": 219.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "has",
+  "s": 219.28,
+  "e": 219.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "filed",
+  "s": 219.48,
+  "e": 219.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 219.86,
+  "e": 220.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "dissenting",
+  "s": 220.24,
+  "e": 220.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "opinion",
+  "s": 220.64,
+  "e": 221.18,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 221.18,
+  "e": 221.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "which",
+  "s": 221.54,
+  "e": 221.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "justices",
+  "s": 221.96,
+  "e": 222.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Scalia",
+  "s": 222.66,
+  "e": 223.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "and",
+  "s": 223.26,
+  "e": 223.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Kagan",
+  "s": 223.82,
+  "e": 224.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "join.",
+  "s": 224.24,
+  "e": 224.6,
+  "speaker": "JUSTICE ALITO"
+ }
+]
