@@ -1,0 +1,346 @@
+{
+ "pdf_url_arg": null,
+ "mp3_url_arg": null,
+ "terms": [],
+ "mentions": null,
+ "laugh_rows": [
+  {
+   "t": 2087.024,
+   "next": 2087.024,
+   "speaker": "CHIEF JUSTICE ROBERTS",
+   "before": "to award money damages against the government.\" Now we've -- we've said those in many cases. Those are just two recent ones -- Correct, Your Honor. -- where I wrote the opinions. So --",
+   "pause": 0.0,
+   "loud_s": 0.0,
+   "mean_over": null,
+   "peak_over": null,
+   "size": "under speech"
+  },
+  {
+   "t": 2538.004,
+   "next": 2538.124,
+   "speaker": "JUSTICE KAGAN",
+   "before": "between the time of the Constitution and, you know, someplace in the late 19th Century. But suppose that I'm not such an originalist and I don't really care about that.",
+   "pause": 0.12,
+   "loud_s": 0.0,
+   "mean_over": null,
+   "peak_over": null,
+   "size": "under speech"
+  },
+  {
+   "t": 3126.504,
+   "next": 3126.504,
+   "speaker": "JUSTICE ALITO",
+   "before": "couple of affirmative points. Well, no, you can do that later. Oh, I apologize, Your Honor. Yeah. Justice Thomas? Justice Alito? Well, why don't you quickly make an affirmative point.",
+   "pause": 0.0,
+   "loud_s": 0.0,
+   "mean_over": null,
+   "peak_over": null,
+   "size": "under speech"
+  }
+ ],
+ "long_qs": null,
+ "long_n": 0,
+ "quote_rows": null,
+ "quotes": [],
+ "silence_db": -43.1,
+ "opening_start": 1883.064,
+ "opening": [
+  [
+   1883.064,
+   "CHIEF JUSTICE ROBERTS",
+   "Thank you, counsel."
+  ],
+  [
+   1883.784,
+   "MR. MCNAMARA",
+   "Thank you, Your Honor."
+  ],
+  [
+   1886.664,
+   "CHIEF JUSTICE ROBERTS",
+   "Mr. Nielson."
+  ],
+  [
+   1888.304,
+   "MR. NIELSON",
+   "Mr. Chief Justice, and may it please the Court: The Court will be hard-pressed to find any government more committed to property than Texas. The Texas Constitution is more protective than the federal Constitution, and Texas courts under a Texas cause of action adjudicate takings claims under both constitutions. This appeal thus isn't about substantive rights. All Petitioners had to do was use Texas's cause of action. Instead, Petitioners insist they can bring a cause of action directly under the federal Takings Clause itself. This argument is wrong for many reasons. For one, it ignores what the Constitution says. Governments must provide just compensation, but the Takings Clause says nothing about how they must do it, whether through commissions, private bills, or litigation. For another, this Court held in Williams that Congress may constitutionally -- and I'm going to quote here -- \"retain for itself, the power to hear and determine controversies respecting claims against the United States.\" It follows that, again, a quote, \"there is no constitutional right to a judicial remedy.\" As Petitioners concede, Congress did just that for nearly a century. We don't see how this Court could hold for Petitioners without overruling Williams. And as this Court explained in Knick, states didn't start recognizing state causes of action until after the Fourteenth Amendment's ratification. Petitioners argue none of this matters because of First English, but the Court went out of its way in First English to emphasize that its decision was about substance, not procedure. And if first Williams somehow did include a procedural holding, Texas satisfies it. We have a cause of action for federal takings claims. Petitioners simply refuse to use it. We welcome the Court's questions."
+  ],
+  [
+   1997.684,
+   "JUSTICE THOMAS",
+   "How would that cause of action look -- what would it look like?"
+  ],
+  [
+   2001.084,
+   "MR. NIELSON",
+   "So I would point the Court to the Texas Supreme Court's decision in City of Baytown --"
+  ],
+  [
+   2004.624,
+   "JUSTICE THOMAS",
+   "Yeah."
+  ],
+  [
+   2004.744,
+   "MR. NIELSON",
+   "-- and they say, we hear claims under both the Texas Constitution and under the federal Constitution, and then they resolve the claim under Penn Central, which, of course, is a decision of this Court."
+  ],
+  [
+   2017.804,
+   "JUSTICE THOMAS",
+   "Let's say we affirm here. Can Petitioners' constitutional right be vindicated now in -- in Texas courts?"
+  ],
+  [
+   2026.884,
+   "MR. NIELSON",
+   "Well, in federal court. The problem is they haven't pleaded the claim. So, at this point, you'd have to have leave from the district court to amend their complaint if they wanted to bring a claim under the Texas cause of action. There's still live claims here. There's still a claim under the Texas Constitution itself and they have federal due process claims. This is an interlocutory appeal. So they would have to get leave from the district court to amend their complaint to bring a claim under Texas common law. They've just never done it because they say they don't have to."
+  ],
+  [
+   2055.064,
+   "JUSTICE SOTOMAYOR",
+   "I'm --"
+  ],
+  [
+   2057.244,
+   "CHIEF JUSTICE ROBERTS",
+   "Counsel, in -- just a couple of quotes from cases. In Cedar Point, we"
+  ]
+ ],
+ "opinion": {
+  "case_url": "https://api.oyez.org/cases/2023/22-913",
+  "page_url": "https://www.oyez.org/cases/2023/22-913",
+  "found": true,
+  "count": 1,
+  "title": "Opinion Announcement - April 16, 2024",
+  "media_url": "https://api.oyez.org/case_media/opinion_announcement_audio/25709",
+  "mp3_url": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/2023/22-913/22-913_20240416-opinion.delivery.mp3",
+  "duration": 169.896,
+  "mp3_bytes": 3427616,
+  "asr_elapsed_s": 87.3,
+  "trimmed": 1,
+  "rewindowed": 0,
+  "gaps_filled": [],
+  "speaker_turns": 2,
+  "speakers_inferred": 0,
+  "oyez_agree": [
+   351,
+   365,
+   360
+  ],
+  "diffs": [
+   [
+    3.1,
+    "22 -9 -13, Duvelier",
+    "22-913, DeVillier"
+   ],
+   [
+    15.58,
+    "Duvelier",
+    "DeVillier,"
+   ],
+   [
+    36.86,
+    "three -foot",
+    "3-foot"
+   ],
+   [
+    60.02,
+    "a",
+    "the"
+   ],
+   [
+    102.82,
+    "asks",
+    "asked"
+   ],
+   [
+    124.58,
+    "an",
+    "at"
+   ]
+  ],
+  "dropped": [],
+  "redone": [],
+  "words": 365,
+  "opening": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "Justice Thomas has the opinion of the court this morning in case 22-9-13, Duvelier versus Texas."
+   ],
+   [
+    7.5,
+    "JUSTICE THOMAS",
+    "This case comes to us on a writ of certiorari to the United States Court of Appeals for the Fifth Circuit. Richard Duvelier and more than 120 other petitioners own property north of interstate 10 between Houston and Beaumont, Texas. The state of Texas decided to use portions of the highway as a flood evacuation route. To that end, it installed a three-foot barrier along the highway median to act as a dam during those storms. The dam worked, but it flooded petitioner's property. Petitioners brought claims based on the takings clause. The Fifth Circuit held that the takings clause does not provide a right of action for takings claims against a state. Petitioners ask us to determine whether a person whose property is taken without compensation may seek redress under the takings clause, even if the legislature has not affirmatively provided a cause of action. In an opinion filed with the clerk today, we vacate and remand. Constitutional rights do not generally come with a built-in cause of action that allows for private enforcement in courts. They are typically asserted offensively using an independent cause of action designed for that purpose. This case asks what would happen if a property owner had no cause of action to vindicate his rights under the takings clause. But it would be imprudent to decide that question without first satisfying ourselves of the premise that these petitioners have no such cause of action. Texas confirmed an oral argument that its state law in inverse condemnation cause of action allows petitioner to bring their claims under the takings clause. This case therefore does not present the circumstance in which a property owner has no cause of action to seek just compensation. On remand, the petitioner should be permitted to pursue all of their claims under the takings clause through the cause of action available under Texas law. For these reasons and others set forth in our opinion, we vacate and remand to the Fifth Circuit for further proceedings consistent with this opinion. The opinion of the court is unanimous."
+   ]
+  ],
+  "full_text": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "Justice Thomas has the opinion of the court this morning in case 22-9-13, Duvelier versus Texas."
+   ],
+   [
+    7.5,
+    "JUSTICE THOMAS",
+    "This case comes to us on a writ of certiorari to the United States Court of Appeals for the Fifth Circuit. Richard Duvelier and more than 120 other petitioners own property north of interstate 10 between Houston and Beaumont, Texas. The state of Texas decided to use portions of the highway as a flood evacuation route. To that end, it installed a three-foot barrier along the highway median to act as a dam during those storms. The dam worked, but it flooded petitioner's property. Petitioners brought claims based on the takings clause. The Fifth Circuit held that the takings clause does not provide a right of action for takings claims against a state. Petitioners ask us to determine whether a person whose property is taken without compensation may seek redress under the takings clause, even if the legislature has not affirmatively provided a cause of action. In an opinion filed with the clerk today, we vacate and remand. Constitutional rights do not generally come with a built-in cause of action that allows for private enforcement in courts. They are typically asserted offensively using an independent cause of action designed for that purpose. This case asks what would happen if a property owner had no cause of action to vindicate his rights under the takings clause. But it would be imprudent to decide that question without first satisfying ourselves of the premise that these petitioners have no such cause of action. Texas confirmed an oral argument that its state law in inverse condemnation cause of action allows petitioner to bring their claims under the takings clause. This case therefore does not present the circumstance in which a property owner has no cause of action to seek just compensation. On remand, the petitioner should be permitted to pursue all of their claims under the takings clause through the cause of action available under Texas law. For these reasons and others set forth in our opinion, we vacate and remand to the Fifth Circuit for further proceedings consistent with this opinion. The opinion of the court is unanimous."
+   ]
+  ],
+  "sentences": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "Justice Thomas has the opinion of the court this morning in case 22-9-13, Duvelier versus Texas."
+   ],
+   [
+    7.5,
+    "JUSTICE THOMAS",
+    "This case comes to us on a writ of certiorari to the United States Court of Appeals for the Fifth Circuit."
+   ],
+   [
+    15.36,
+    "JUSTICE THOMAS",
+    "Richard Duvelier and more than 120 other petitioners own property north of interstate 10 between Houston and Beaumont, Texas."
+   ],
+   [
+    26.64,
+    "JUSTICE THOMAS",
+    "The state of Texas decided to use portions of the highway as a flood evacuation route."
+   ],
+   [
+    33.76,
+    "JUSTICE THOMAS",
+    "To that end, it installed a three-foot barrier along the highway median to act as a dam during those storms."
+   ],
+   [
+    43.4,
+    "JUSTICE THOMAS",
+    "The dam worked, but it flooded petitioner's property."
+   ],
+   [
+    48.34,
+    "JUSTICE THOMAS",
+    "Petitioners brought claims based on the takings clause."
+   ],
+   [
+    51.74,
+    "JUSTICE THOMAS",
+    "The Fifth Circuit held that the takings clause does not provide a right of action for takings claims against a state."
+   ],
+   [
+    61.76,
+    "JUSTICE THOMAS",
+    "Petitioners ask us to determine whether a person whose property is taken without compensation may seek redress under the takings clause, even if the legislature has not affirmatively provided a cause of action."
+   ],
+   [
+    78.44,
+    "JUSTICE THOMAS",
+    "In an opinion filed with the clerk today, we vacate and remand."
+   ],
+   [
+    83.32,
+    "JUSTICE THOMAS",
+    "Constitutional rights do not generally come with a built-in cause of action that allows for private enforcement in courts."
+   ],
+   [
+    94.56,
+    "JUSTICE THOMAS",
+    "They are typically asserted offensively using an independent cause of action designed for that purpose."
+   ],
+   [
+    102.01,
+    "JUSTICE THOMAS",
+    "This case asks what would happen if a property owner had no cause of action to vindicate his rights under the takings clause."
+   ],
+   [
+    111.58,
+    "JUSTICE THOMAS",
+    "But it would be imprudent to decide that question without first satisfying ourselves of the premise that these petitioners have no such cause of action."
+   ],
+   [
+    123.5,
+    "JUSTICE THOMAS",
+    "Texas confirmed an oral argument that its state law in inverse condemnation cause of action allows petitioner to bring their claims under the takings clause."
+   ],
+   [
+    137.2,
+    "JUSTICE THOMAS",
+    "This case therefore does not present the circumstance in which a property owner has no cause of action to seek just compensation."
+   ],
+   [
+    146.16,
+    "JUSTICE THOMAS",
+    "On remand, the petitioner should be permitted to pursue all of their claims under the takings clause through the cause of action available under Texas law."
+   ],
+   [
+    157.96,
+    "JUSTICE THOMAS",
+    "For these reasons and others set forth in our opinion, we vacate and remand to the Fifth Circuit for further proceedings consistent with this opinion."
+   ],
+   [
+    167.42,
+    "JUSTICE THOMAS",
+    "The opinion of the court is unanimous."
+   ]
+  ],
+  "lines": [
+   [
+    "CHIEF JUSTICE ROBERTS",
+    0.0,
+    6.5,
+    16
+   ],
+   [
+    "JUSTICE THOMAS",
+    7.5,
+    169.34,
+    345
+   ]
+  ],
+  "checks": {
+   "order_bad": 0,
+   "long_bad": []
+  },
+  "show_full": false,
+  "mention_terms": [],
+  "mentions": null
+ },
+ "case": "22-913",
+ "year": "2023",
+ "page_url": "https://www.supremecourt.gov/oral_arguments/audio/2023/22-913",
+ "mp3_url": "https://www.supremecourt.gov/media/audio/mp3files/22-913.mp3",
+ "pdf_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2023/22-913_9pg7.pdf",
+ "model": "medium.en",
+ "duration": 4315.032,
+ "asr_elapsed_s": 1045.9,
+ "asr_words": 4047,
+ "official_words": 4260,
+ "matched": 3884,
+ "shared": 0,
+ "clamped": 0,
+ "trimmed": 5,
+ "rewindowed": 0,
+ "match_rate": 91.17370892018779,
+ "turns": 222,
+ "laugh_markers": 3,
+ "mp3_bytes": 34520493,
+ "pauses": 156,
+ "checks": {
+  "time_order": {
+   "ok": true,
+   "detail": "0 words start before the previous word; 0 words end before they start"
+  },
+  "max_duration": {
+   "ok": true,
+   "detail": "0 words longer than 3 s outside laugh positions",
+   "examples": [],
+   "numbers": []
+  },
+  "short_words": 221,
+  "match_rate": {
+   "ok": true,
+   "detail": "91.17% (threshold 85%)"
+  }
+ },
+ "generated": "2026-12-08"
+}

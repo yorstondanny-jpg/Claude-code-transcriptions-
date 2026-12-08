@@ -1,0 +1,2192 @@
+[
+ {
+  "w": "Justice",
+  "s": 0.0,
+  "e": 0.56,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Thomas",
+  "s": 0.56,
+  "e": 0.92,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "has",
+  "s": 0.92,
+  "e": 1.2,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "the",
+  "s": 1.2,
+  "e": 1.38,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "opinion",
+  "s": 1.38,
+  "e": 1.62,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "of",
+  "s": 1.62,
+  "e": 1.78,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "the",
+  "s": 1.78,
+  "e": 1.92,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "court",
+  "s": 1.92,
+  "e": 2.08,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "this",
+  "s": 2.08,
+  "e": 2.32,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "morning",
+  "s": 2.32,
+  "e": 2.62,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "in",
+  "s": 2.62,
+  "e": 2.94,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "case",
+  "s": 2.94,
+  "e": 3.1,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "22",
+  "s": 3.1,
+  "e": 3.68,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "-9",
+  "s": 3.68,
+  "e": 4.04,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "-13,",
+  "s": 4.04,
+  "e": 4.6,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Duvelier",
+  "s": 5.24,
+  "e": 5.6,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "versus",
+  "s": 5.6,
+  "e": 5.98,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Texas.",
+  "s": 5.98,
+  "e": 6.5,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "This",
+  "s": 7.5,
+  "e": 7.9,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "case",
+  "s": 7.9,
+  "e": 8.18,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "comes",
+  "s": 8.18,
+  "e": 8.54,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "to",
+  "s": 8.54,
+  "e": 8.78,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "us",
+  "s": 8.78,
+  "e": 9.06,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "on",
+  "s": 9.06,
+  "e": 9.22,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "a",
+  "s": 9.22,
+  "e": 9.4,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "writ",
+  "s": 9.4,
+  "e": 9.44,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 9.44,
+  "e": 9.66,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "certiorari",
+  "s": 9.66,
+  "e": 10.36,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "to",
+  "s": 10.36,
+  "e": 10.64,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 10.64,
+  "e": 11.4,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "United",
+  "s": 11.4,
+  "e": 11.96,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "States",
+  "s": 11.96,
+  "e": 12.44,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Court",
+  "s": 12.44,
+  "e": 12.7,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 12.7,
+  "e": 12.86,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Appeals",
+  "s": 12.86,
+  "e": 13.26,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "for",
+  "s": 13.26,
+  "e": 13.6,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 13.6,
+  "e": 13.74,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Fifth",
+  "s": 13.74,
+  "e": 13.92,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Circuit.",
+  "s": 13.92,
+  "e": 14.36,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Richard",
+  "s": 15.36,
+  "e": 15.58,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Duvelier",
+  "s": 15.58,
+  "e": 16.22,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "and",
+  "s": 16.22,
+  "e": 16.82,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "more",
+  "s": 16.82,
+  "e": 17.06,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "than",
+  "s": 17.06,
+  "e": 17.28,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "120",
+  "s": 17.28,
+  "e": 18.1,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "other",
+  "s": 18.1,
+  "e": 18.66,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "petitioners",
+  "s": 18.66,
+  "e": 19.34,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "own",
+  "s": 19.34,
+  "e": 19.7,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "property",
+  "s": 19.7,
+  "e": 20.36,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "north",
+  "s": 20.36,
+  "e": 21.24,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 21.24,
+  "e": 21.54,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "interstate",
+  "s": 21.54,
+  "e": 22.02,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "10",
+  "s": 22.02,
+  "e": 23.22,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "between",
+  "s": 23.22,
+  "e": 23.82,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Houston",
+  "s": 23.82,
+  "e": 24.38,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "and",
+  "s": 24.38,
+  "e": 24.92,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Beaumont,",
+  "s": 24.92,
+  "e": 25.36,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Texas.",
+  "s": 25.48,
+  "e": 25.8,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "The",
+  "s": 26.64,
+  "e": 27.4,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "state",
+  "s": 27.4,
+  "e": 27.62,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 27.62,
+  "e": 27.82,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Texas",
+  "s": 27.82,
+  "e": 28.16,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "decided",
+  "s": 28.16,
+  "e": 28.76,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "to",
+  "s": 28.76,
+  "e": 29.02,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "use",
+  "s": 29.02,
+  "e": 29.24,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "portions",
+  "s": 29.24,
+  "e": 29.74,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 29.74,
+  "e": 30.02,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 30.02,
+  "e": 30.18,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "highway",
+  "s": 30.18,
+  "e": 30.54,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "as",
+  "s": 30.54,
+  "e": 30.9,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "a",
+  "s": 30.9,
+  "e": 31.14,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "flood",
+  "s": 31.14,
+  "e": 31.48,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "evacuation",
+  "s": 31.48,
+  "e": 32.84,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "route.",
+  "s": 32.84,
+  "e": 33.26,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "To",
+  "s": 33.76,
+  "e": 34.08,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "that",
+  "s": 34.08,
+  "e": 34.32,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "end,",
+  "s": 34.32,
+  "e": 34.7,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "it",
+  "s": 35.18,
+  "e": 35.44,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "installed",
+  "s": 35.44,
+  "e": 36.14,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "a",
+  "s": 36.14,
+  "e": 36.86,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "three",
+  "s": 36.86,
+  "e": 37.06,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "-foot",
+  "s": 37.06,
+  "e": 37.26,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "barrier",
+  "s": 37.26,
+  "e": 37.82,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "along",
+  "s": 37.82,
+  "e": 38.36,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 38.36,
+  "e": 38.86,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "highway",
+  "s": 38.86,
+  "e": 39.66,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "median",
+  "s": 39.66,
+  "e": 40.16,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "to",
+  "s": 40.16,
+  "e": 40.5,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "act",
+  "s": 40.5,
+  "e": 40.78,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "as",
+  "s": 40.78,
+  "e": 41.02,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "a",
+  "s": 41.02,
+  "e": 41.2,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "dam",
+  "s": 41.2,
+  "e": 41.44,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "during",
+  "s": 41.44,
+  "e": 41.86,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "those",
+  "s": 41.86,
+  "e": 42.2,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "storms.",
+  "s": 42.2,
+  "e": 42.74,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "The",
+  "s": 43.4,
+  "e": 43.82,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "dam",
+  "s": 43.82,
+  "e": 44.06,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "worked,",
+  "s": 44.06,
+  "e": 44.58,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "but",
+  "s": 45.16,
+  "e": 45.38,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "it",
+  "s": 45.38,
+  "e": 45.62,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "flooded",
+  "s": 45.62,
+  "e": 45.9,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "petitioner's",
+  "s": 45.9,
+  "e": 46.7,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "property.",
+  "s": 46.7,
+  "e": 47.14,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Petitioners",
+  "s": 48.34,
+  "e": 48.94,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "brought",
+  "s": 48.94,
+  "e": 49.32,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "claims",
+  "s": 49.32,
+  "e": 49.9,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "based",
+  "s": 49.9,
+  "e": 50.38,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "on",
+  "s": 50.38,
+  "e": 50.66,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 50.66,
+  "e": 50.86,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "takings",
+  "s": 50.86,
+  "e": 51.2,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "clause.",
+  "s": 51.2,
+  "e": 51.74,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "The",
+  "s": 51.74,
+  "e": 52.62,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Fifth",
+  "s": 52.62,
+  "e": 52.86,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Circuit",
+  "s": 52.86,
+  "e": 53.26,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "held",
+  "s": 53.26,
+  "e": 53.56,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "that",
+  "s": 53.56,
+  "e": 54.04,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 54.04,
+  "e": 54.72,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "takings",
+  "s": 54.72,
+  "e": 55.1,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "clause",
+  "s": 55.1,
+  "e": 55.52,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "does",
+  "s": 55.52,
+  "e": 55.94,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "not",
+  "s": 55.94,
+  "e": 56.34,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "provide",
+  "s": 56.34,
+  "e": 56.82,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "a",
+  "s": 56.82,
+  "e": 57.16,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "right",
+  "s": 57.16,
+  "e": 57.3,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 57.3,
+  "e": 57.56,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "action",
+  "s": 57.56,
+  "e": 57.9,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "for",
+  "s": 57.9,
+  "e": 58.16,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "takings",
+  "s": 58.16,
+  "e": 58.6,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "claims",
+  "s": 58.6,
+  "e": 59.12,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "against",
+  "s": 59.12,
+  "e": 60.02,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "a",
+  "s": 60.02,
+  "e": 60.34,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "state.",
+  "s": 60.34,
+  "e": 60.74,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Petitioners",
+  "s": 61.76,
+  "e": 62.26,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "ask",
+  "s": 62.26,
+  "e": 62.58,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "us",
+  "s": 62.58,
+  "e": 62.98,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "to",
+  "s": 62.98,
+  "e": 63.36,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "determine",
+  "s": 63.36,
+  "e": 63.84,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "whether",
+  "s": 63.84,
+  "e": 64.38,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "a",
+  "s": 64.38,
+  "e": 64.68,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "person",
+  "s": 64.68,
+  "e": 65.18,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "whose",
+  "s": 65.18,
+  "e": 65.9,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "property",
+  "s": 65.9,
+  "e": 66.38,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "is",
+  "s": 66.38,
+  "e": 66.7,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "taken",
+  "s": 66.7,
+  "e": 67.06,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "without",
+  "s": 67.06,
+  "e": 67.66,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "compensation",
+  "s": 67.66,
+  "e": 68.62,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "may",
+  "s": 68.62,
+  "e": 69.52,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "seek",
+  "s": 69.52,
+  "e": 69.9,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "redress",
+  "s": 69.9,
+  "e": 70.46,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "under",
+  "s": 70.46,
+  "e": 71.04,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 71.04,
+  "e": 71.32,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "takings",
+  "s": 71.32,
+  "e": 71.7,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "clause,",
+  "s": 71.7,
+  "e": 72.2,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "even",
+  "s": 72.26,
+  "e": 73.12,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "if",
+  "s": 73.12,
+  "e": 73.5,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 73.5,
+  "e": 73.8,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "legislature",
+  "s": 73.8,
+  "e": 74.42,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "has",
+  "s": 74.42,
+  "e": 74.84,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "not",
+  "s": 74.84,
+  "e": 75.2,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "affirmatively",
+  "s": 75.2,
+  "e": 75.98,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "provided",
+  "s": 75.98,
+  "e": 76.56,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "a",
+  "s": 76.56,
+  "e": 76.84,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "cause",
+  "s": 76.84,
+  "e": 77.08,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 77.08,
+  "e": 77.3,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "action.",
+  "s": 77.3,
+  "e": 77.74,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "In",
+  "s": 78.44,
+  "e": 78.86,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "an",
+  "s": 78.86,
+  "e": 79.06,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "opinion",
+  "s": 79.06,
+  "e": 79.44,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "filed",
+  "s": 79.44,
+  "e": 79.86,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "with",
+  "s": 79.86,
+  "e": 80.1,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 80.1,
+  "e": 80.28,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "clerk",
+  "s": 80.28,
+  "e": 80.44,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "today,",
+  "s": 80.44,
+  "e": 80.92,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "we",
+  "s": 81.16,
+  "e": 81.28,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "vacate",
+  "s": 81.28,
+  "e": 81.9,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "and",
+  "s": 81.9,
+  "e": 82.2,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "remand.",
+  "s": 82.2,
+  "e": 82.7,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Constitutional",
+  "s": 83.32,
+  "e": 83.88,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "rights",
+  "s": 83.88,
+  "e": 84.44,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "do",
+  "s": 84.44,
+  "e": 84.7,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "not",
+  "s": 84.7,
+  "e": 84.96,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "generally",
+  "s": 84.96,
+  "e": 85.6,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "come",
+  "s": 85.6,
+  "e": 86.48,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "with",
+  "s": 86.48,
+  "e": 86.86,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "a",
+  "s": 86.86,
+  "e": 87.04,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "built",
+  "s": 87.04,
+  "e": 87.28,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "-in",
+  "s": 87.28,
+  "e": 87.62,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "cause",
+  "s": 87.62,
+  "e": 87.98,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 87.98,
+  "e": 88.26,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "action",
+  "s": 88.26,
+  "e": 88.7,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "that",
+  "s": 88.7,
+  "e": 89.1,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "allows",
+  "s": 89.1,
+  "e": 89.56,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "for",
+  "s": 89.56,
+  "e": 90.88,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "private",
+  "s": 90.88,
+  "e": 91.34,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "enforcement",
+  "s": 91.34,
+  "e": 92.1,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "in",
+  "s": 93.2,
+  "e": 93.66,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "courts.",
+  "s": 93.66,
+  "e": 94.08,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "They",
+  "s": 94.56,
+  "e": 94.84,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "are",
+  "s": 94.84,
+  "e": 95.02,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "typically",
+  "s": 95.02,
+  "e": 95.44,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "asserted",
+  "s": 95.44,
+  "e": 96.0,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "offensively",
+  "s": 96.0,
+  "e": 96.84,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "using",
+  "s": 96.84,
+  "e": 97.6,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "an",
+  "s": 97.6,
+  "e": 98.02,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "independent",
+  "s": 98.02,
+  "e": 98.6,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "cause",
+  "s": 98.6,
+  "e": 98.98,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 98.98,
+  "e": 99.24,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "action",
+  "s": 99.24,
+  "e": 99.58,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "designed",
+  "s": 99.58,
+  "e": 100.12,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "for",
+  "s": 100.12,
+  "e": 100.44,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "that",
+  "s": 100.44,
+  "e": 100.66,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "purpose.",
+  "s": 100.66,
+  "e": 101.14,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "This",
+  "s": 102.01,
+  "e": 102.42,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "case",
+  "s": 102.42,
+  "e": 102.82,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "asks",
+  "s": 102.82,
+  "e": 103.34,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "what",
+  "s": 103.34,
+  "e": 103.78,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "would",
+  "s": 103.78,
+  "e": 104.02,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "happen",
+  "s": 104.02,
+  "e": 104.44,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "if",
+  "s": 104.44,
+  "e": 104.82,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "a",
+  "s": 104.82,
+  "e": 105.06,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "property",
+  "s": 105.06,
+  "e": 105.4,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "owner",
+  "s": 105.4,
+  "e": 105.84,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "had",
+  "s": 105.84,
+  "e": 106.6,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "no",
+  "s": 106.6,
+  "e": 106.84,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "cause",
+  "s": 106.84,
+  "e": 107.2,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 107.2,
+  "e": 107.46,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "action",
+  "s": 107.46,
+  "e": 107.9,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "to",
+  "s": 107.9,
+  "e": 108.26,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "vindicate",
+  "s": 108.26,
+  "e": 108.8,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "his",
+  "s": 108.8,
+  "e": 109.04,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "rights",
+  "s": 109.04,
+  "e": 109.46,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "under",
+  "s": 109.46,
+  "e": 109.98,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 109.98,
+  "e": 110.34,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "takings",
+  "s": 110.34,
+  "e": 110.68,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "clause.",
+  "s": 110.68,
+  "e": 111.14,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "But",
+  "s": 111.58,
+  "e": 111.94,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "it",
+  "s": 111.94,
+  "e": 112.24,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "would",
+  "s": 112.24,
+  "e": 112.42,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "be",
+  "s": 112.42,
+  "e": 112.62,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "imprudent",
+  "s": 112.62,
+  "e": 113.12,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "to",
+  "s": 113.12,
+  "e": 113.36,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "decide",
+  "s": 113.36,
+  "e": 113.8,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "that",
+  "s": 113.8,
+  "e": 114.04,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "question",
+  "s": 114.04,
+  "e": 114.62,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "without",
+  "s": 114.62,
+  "e": 115.6,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "first",
+  "s": 115.6,
+  "e": 116.02,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "satisfying",
+  "s": 116.02,
+  "e": 116.76,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "ourselves",
+  "s": 116.76,
+  "e": 117.48,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 117.48,
+  "e": 117.84,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 117.84,
+  "e": 118.0,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "premise",
+  "s": 118.0,
+  "e": 118.4,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "that",
+  "s": 118.4,
+  "e": 119.28,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "these",
+  "s": 119.28,
+  "e": 119.74,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "petitioners",
+  "s": 119.74,
+  "e": 120.66,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "have",
+  "s": 120.66,
+  "e": 121.08,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "no",
+  "s": 121.08,
+  "e": 121.34,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "such",
+  "s": 121.34,
+  "e": 121.66,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "cause",
+  "s": 121.66,
+  "e": 121.98,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 121.98,
+  "e": 122.26,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "action.",
+  "s": 122.26,
+  "e": 122.68,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Texas",
+  "s": 123.5,
+  "e": 123.92,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "confirmed",
+  "s": 123.92,
+  "e": 124.58,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "an",
+  "s": 124.58,
+  "e": 124.84,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "oral",
+  "s": 124.84,
+  "e": 125.1,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "argument",
+  "s": 125.1,
+  "e": 125.66,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "that",
+  "s": 125.66,
+  "e": 126.22,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "its",
+  "s": 126.22,
+  "e": 127.5,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "state",
+  "s": 127.5,
+  "e": 127.8,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "law",
+  "s": 127.8,
+  "e": 128.22,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "in",
+  "s": 128.22,
+  "e": 128.56,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "inverse",
+  "s": 128.56,
+  "e": 129.18,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "condemnation",
+  "s": 129.18,
+  "e": 129.88,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "cause",
+  "s": 129.88,
+  "e": 130.5,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 130.5,
+  "e": 130.76,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "action",
+  "s": 130.76,
+  "e": 131.22,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "allows",
+  "s": 131.22,
+  "e": 132.44,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "petitioner",
+  "s": 132.44,
+  "e": 132.98,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "to",
+  "s": 132.98,
+  "e": 133.88,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "bring",
+  "s": 133.88,
+  "e": 134.32,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "their",
+  "s": 134.32,
+  "e": 134.56,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "claims",
+  "s": 134.56,
+  "e": 135.04,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "under",
+  "s": 135.04,
+  "e": 135.42,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 135.42,
+  "e": 135.7,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "takings",
+  "s": 135.7,
+  "e": 136.02,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "clause.",
+  "s": 136.02,
+  "e": 136.46,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "This",
+  "s": 137.2,
+  "e": 137.66,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "case",
+  "s": 137.66,
+  "e": 137.98,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "therefore",
+  "s": 137.98,
+  "e": 138.5,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "does",
+  "s": 138.5,
+  "e": 138.86,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "not",
+  "s": 138.86,
+  "e": 139.18,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "present",
+  "s": 139.18,
+  "e": 139.66,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 139.66,
+  "e": 140.58,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "circumstance",
+  "s": 140.58,
+  "e": 141.18,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "in",
+  "s": 141.18,
+  "e": 141.64,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "which",
+  "s": 141.64,
+  "e": 141.88,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "a",
+  "s": 141.88,
+  "e": 142.18,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "property",
+  "s": 142.18,
+  "e": 142.56,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "owner",
+  "s": 142.56,
+  "e": 142.92,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "has",
+  "s": 142.92,
+  "e": 143.34,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "no",
+  "s": 143.34,
+  "e": 143.6,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "cause",
+  "s": 143.6,
+  "e": 143.9,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 143.9,
+  "e": 144.18,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "action",
+  "s": 144.18,
+  "e": 144.46,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "to",
+  "s": 144.46,
+  "e": 144.74,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "seek",
+  "s": 144.74,
+  "e": 145.0,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "just",
+  "s": 145.0,
+  "e": 145.34,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "compensation.",
+  "s": 145.34,
+  "e": 146.16,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "On",
+  "s": 146.16,
+  "e": 147.1,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "remand,",
+  "s": 147.1,
+  "e": 147.88,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 148.5,
+  "e": 148.62,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "petitioner",
+  "s": 148.62,
+  "e": 149.06,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "should",
+  "s": 149.06,
+  "e": 149.46,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "be",
+  "s": 149.46,
+  "e": 149.72,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "permitted",
+  "s": 149.72,
+  "e": 150.1,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "to",
+  "s": 150.1,
+  "e": 150.38,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "pursue",
+  "s": 150.38,
+  "e": 150.76,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "all",
+  "s": 150.76,
+  "e": 151.1,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 151.1,
+  "e": 151.26,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "their",
+  "s": 151.26,
+  "e": 151.4,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "claims",
+  "s": 151.4,
+  "e": 151.84,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "under",
+  "s": 151.84,
+  "e": 152.22,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 152.22,
+  "e": 152.5,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "takings",
+  "s": 152.5,
+  "e": 152.86,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "clause",
+  "s": 152.86,
+  "e": 153.3,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "through",
+  "s": 153.3,
+  "e": 153.98,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 153.98,
+  "e": 154.26,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "cause",
+  "s": 154.26,
+  "e": 154.46,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 154.46,
+  "e": 154.74,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "action",
+  "s": 154.74,
+  "e": 155.14,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "available",
+  "s": 155.14,
+  "e": 155.78,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "under",
+  "s": 155.78,
+  "e": 156.3,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Texas",
+  "s": 156.3,
+  "e": 156.74,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "law.",
+  "s": 156.74,
+  "e": 157.12,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "For",
+  "s": 157.96,
+  "e": 158.1,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "these",
+  "s": 158.1,
+  "e": 158.38,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "reasons",
+  "s": 158.38,
+  "e": 158.9,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "and",
+  "s": 158.9,
+  "e": 159.18,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "others",
+  "s": 159.18,
+  "e": 159.44,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "set",
+  "s": 159.44,
+  "e": 159.8,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "forth",
+  "s": 159.8,
+  "e": 160.14,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "in",
+  "s": 160.14,
+  "e": 160.34,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "our",
+  "s": 160.34,
+  "e": 160.62,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "opinion,",
+  "s": 160.62,
+  "e": 161.08,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "we",
+  "s": 161.62,
+  "e": 161.72,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "vacate",
+  "s": 161.72,
+  "e": 162.3,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "and",
+  "s": 162.3,
+  "e": 162.48,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "remand",
+  "s": 162.48,
+  "e": 163.02,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "to",
+  "s": 163.02,
+  "e": 163.24,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 163.24,
+  "e": 163.42,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Fifth",
+  "s": 163.42,
+  "e": 163.6,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "Circuit",
+  "s": 163.6,
+  "e": 163.96,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "for",
+  "s": 163.96,
+  "e": 164.22,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "further",
+  "s": 164.22,
+  "e": 164.54,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "proceedings",
+  "s": 164.54,
+  "e": 165.22,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "consistent",
+  "s": 165.22,
+  "e": 165.86,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "with",
+  "s": 165.86,
+  "e": 166.16,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "this",
+  "s": 166.16,
+  "e": 166.36,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "opinion.",
+  "s": 166.36,
+  "e": 166.8,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "The",
+  "s": 167.42,
+  "e": 167.52,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "opinion",
+  "s": 167.52,
+  "e": 167.88,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "of",
+  "s": 167.88,
+  "e": 168.1,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "the",
+  "s": 168.1,
+  "e": 168.28,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "court",
+  "s": 168.28,
+  "e": 168.48,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "is",
+  "s": 168.48,
+  "e": 168.8,
+  "speaker": "JUSTICE THOMAS"
+ },
+ {
+  "w": "unanimous.",
+  "s": 168.8,
+  "e": 169.34,
+  "speaker": "JUSTICE THOMAS"
+ }
+]
