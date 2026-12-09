@@ -1,0 +1,6716 @@
+[
+ {
+  "w": "Justice",
+  "s": 0.0,
+  "e": 0.52,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Breyer",
+  "s": 0.52,
+  "e": 1.0,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "has",
+  "s": 1.0,
+  "e": 1.32,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "the",
+  "s": 1.32,
+  "e": 1.5,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "opinion",
+  "s": 1.5,
+  "e": 1.72,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "of",
+  "s": 1.72,
+  "e": 1.9,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "the",
+  "s": 1.9,
+  "e": 2.06,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Court",
+  "s": 2.06,
+  "e": 2.2,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "in",
+  "s": 2.2,
+  "e": 2.44,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "two",
+  "s": 2.44,
+  "e": 2.64,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "cases",
+  "s": 2.64,
+  "e": 2.98,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "this",
+  "s": 2.98,
+  "e": 3.24,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "morning.",
+  "s": 3.24,
+  "e": 3.5,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Breyer.",
+  "s": 4.6,
+  "e": 5.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "The",
+  "s": 5.24,
+  "e": 5.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "first",
+  "s": 5.24,
+  "e": 5.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "case",
+  "s": 5.54,
+  "e": 5.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 5.9,
+  "e": 6.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Kirtsaeng",
+  "s": 6.24,
+  "e": 6.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "v.",
+  "s": 6.78,
+  "e": 7.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "John",
+  "s": 7.34,
+  "e": 7.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Wiley,",
+  "s": 7.6,
+  "e": 8.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 9.02,
+  "e": 9.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 9.38,
+  "e": 9.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Respondent",
+  "s": 9.98,
+  "e": 10.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 10.84,
+  "e": 11.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "John",
+  "s": 11.28,
+  "e": 11.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Wiley",
+  "s": 11.56,
+  "e": 11.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 11.96,
+  "e": 12.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Sons",
+  "s": 12.16,
+  "e": 12.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "as",
+  "s": 12.36,
+  "e": 12.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 12.54,
+  "e": 12.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "publisher",
+  "s": 12.76,
+  "e": 13.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 13.16,
+  "e": 13.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "textbooks.",
+  "s": 13.56,
+  "e": 14.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "It",
+  "s": 14.76,
+  "e": 14.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "holds",
+  "s": 14.78,
+  "e": 15.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 15.02,
+  "e": 15.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyright",
+  "s": 15.32,
+  "e": 15.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "on",
+  "s": 15.82,
+  "e": 16.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "certain",
+  "s": 16.24,
+  "e": 16.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "textbooks",
+  "s": 16.54,
+  "e": 17.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 17.06,
+  "e": 17.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "it",
+  "s": 17.32,
+  "e": 17.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "publishes",
+  "s": 17.5,
+  "e": 17.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 17.84,
+  "e": 18.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 18.2,
+  "e": 18.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "United",
+  "s": 18.32,
+  "e": 18.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "States,",
+  "s": 18.62,
+  "e": 19.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "but",
+  "s": 19.6,
+  "e": 19.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "it's",
+  "s": 19.82,
+  "e": 20.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "granted",
+  "s": 20.04,
+  "e": 20.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "an",
+  "s": 20.34,
+  "e": 20.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Asian",
+  "s": 20.66,
+  "e": 21.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "subsidiary",
+  "s": 21.02,
+  "e": 21.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 21.78,
+  "e": 22.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "right",
+  "s": 22.14,
+  "e": 22.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 22.32,
+  "e": 22.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "publish",
+  "s": 22.56,
+  "e": 22.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 22.9,
+  "e": 23.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "same",
+  "s": 23.2,
+  "e": 23.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "textbooks",
+  "s": 23.48,
+  "e": 24.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "abroad.",
+  "s": 24.08,
+  "e": 24.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "The",
+  "s": 25.46,
+  "e": 26.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Petitioner,",
+  "s": 26.06,
+  "e": 26.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Soupap",
+  "s": 26.8,
+  "e": 27.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Kirtsaeng,",
+  "s": 27.28,
+  "e": 27.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 27.94,
+  "e": 28.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 28.1,
+  "e": 28.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Thai",
+  "s": 28.34,
+  "e": 28.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "national",
+  "s": 28.6,
+  "e": 29.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "who",
+  "s": 29.22,
+  "e": 29.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "was",
+  "s": 29.52,
+  "e": 29.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "studying",
+  "s": 29.68,
+  "e": 30.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "on",
+  "s": 30.08,
+  "e": 30.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 30.3,
+  "e": 30.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "scholarship",
+  "s": 30.5,
+  "e": 30.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 30.98,
+  "e": 31.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 31.3,
+  "e": 31.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "United",
+  "s": 31.44,
+  "e": 31.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "States.",
+  "s": 31.72,
+  "e": 32.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "He",
+  "s": 32.6,
+  "e": 33.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "discovered",
+  "s": 33.2,
+  "e": 33.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 33.72,
+  "e": 33.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 33.96,
+  "e": 34.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Asian",
+  "s": 34.16,
+  "e": 34.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "edition",
+  "s": 34.56,
+  "e": 34.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 34.98,
+  "e": 35.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "his",
+  "s": 35.22,
+  "e": 35.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "textbooks",
+  "s": 35.42,
+  "e": 36.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 36.0,
+  "e": 36.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Wiley",
+  "s": 36.44,
+  "e": 36.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "had",
+  "s": 36.7,
+  "e": 37.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "licensed",
+  "s": 37.44,
+  "e": 37.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "was",
+  "s": 37.88,
+  "e": 38.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "cheaper,",
+  "s": 38.8,
+  "e": 39.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 39.54,
+  "e": 39.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "he",
+  "s": 39.86,
+  "e": 39.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "had",
+  "s": 39.98,
+  "e": 40.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "his",
+  "s": 40.1,
+  "e": 40.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "friends",
+  "s": 40.26,
+  "e": 40.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 40.62,
+  "e": 40.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "relations",
+  "s": 40.86,
+  "e": 41.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "buy",
+  "s": 41.46,
+  "e": 41.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copies",
+  "s": 41.86,
+  "e": 42.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 42.34,
+  "e": 42.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 42.64,
+  "e": 42.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "edition",
+  "s": 42.86,
+  "e": 43.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 43.3,
+  "e": 43.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Thailand,",
+  "s": 43.76,
+  "e": 44.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "send",
+  "s": 44.82,
+  "e": 44.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "them",
+  "s": 44.94,
+  "e": 45.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 45.12,
+  "e": 45.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "him",
+  "s": 45.28,
+  "e": 45.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 45.44,
+  "e": 45.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 45.58,
+  "e": 45.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "United",
+  "s": 45.68,
+  "e": 45.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "States,",
+  "s": 45.98,
+  "e": 46.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 46.48,
+  "e": 46.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "he",
+  "s": 46.62,
+  "e": 46.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "resold",
+  "s": 46.76,
+  "e": 47.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "them",
+  "s": 47.14,
+  "e": 47.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "at",
+  "s": 47.34,
+  "e": 47.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 47.44,
+  "e": 47.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "profit.",
+  "s": 47.62,
+  "e": 47.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Because",
+  "s": 49.12,
+  "e": 49.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 49.76,
+  "e": 50.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 50.0,
+  "e": 50.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyright",
+  "s": 50.32,
+  "e": 50.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "law",
+  "s": 50.86,
+  "e": 51.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "provision",
+  "s": 51.3,
+  "e": 51.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "called",
+  "s": 51.9,
+  "e": 52.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 52.36,
+  "e": 52.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "first",
+  "s": 52.64,
+  "e": 53.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sale",
+  "s": 53.06,
+  "e": 53.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine,",
+  "s": 53.58,
+  "e": 54.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "if",
+  "s": 55.08,
+  "e": 55.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Kirtsaeng",
+  "s": 55.34,
+  "e": 55.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "or",
+  "s": 55.94,
+  "e": 56.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "anyone",
+  "s": 56.06,
+  "e": 56.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "else",
+  "s": 56.36,
+  "e": 56.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "had",
+  "s": 56.86,
+  "e": 58.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "bought",
+  "s": 58.02,
+  "e": 58.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copies",
+  "s": 58.32,
+  "e": 58.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made",
+  "s": 58.82,
+  "e": 59.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 59.32,
+  "e": 59.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 59.68,
+  "e": 59.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "United",
+  "s": 59.8,
+  "e": 60.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "States,",
+  "s": 60.12,
+  "e": 60.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "after",
+  "s": 61.38,
+  "e": 61.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "he",
+  "s": 61.88,
+  "e": 62.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "bought",
+  "s": 62.04,
+  "e": 62.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "them,",
+  "s": 62.24,
+  "e": 62.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "he",
+  "s": 62.56,
+  "e": 62.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "would",
+  "s": 62.62,
+  "e": 62.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "be",
+  "s": 62.78,
+  "e": 62.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "free",
+  "s": 62.92,
+  "e": 63.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 63.14,
+  "e": 63.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "resell",
+  "s": 63.32,
+  "e": 63.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "them.",
+  "s": 63.72,
+  "e": 64.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "The",
+  "s": 65.2,
+  "e": 65.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "first",
+  "s": 65.4,
+  "e": 65.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sale",
+  "s": 65.56,
+  "e": 65.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine",
+  "s": 65.92,
+  "e": 66.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "provides",
+  "s": 66.4,
+  "e": 66.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 66.94,
+  "e": 67.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "if",
+  "s": 67.38,
+  "e": 67.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "you",
+  "s": 67.7,
+  "e": 67.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "buy",
+  "s": 67.86,
+  "e": 68.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 68.1,
+  "e": 68.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "first",
+  "s": 68.18,
+  "e": 68.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sale",
+  "s": 68.52,
+  "e": 70.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "once",
+  "s": 70.1,
+  "e": 71.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 71.2,
+  "e": 71.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "book",
+  "s": 71.46,
+  "e": 71.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 71.58,
+  "e": 71.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sold,",
+  "s": 71.84,
+  "e": 72.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 72.72,
+  "e": 72.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "exhausts",
+  "s": 72.96,
+  "e": 73.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 73.62,
+  "e": 73.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyright",
+  "s": 73.7,
+  "e": 74.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 74.18,
+  "e": 74.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 74.4,
+  "e": 74.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "buyer",
+  "s": 74.6,
+  "e": 74.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 74.84,
+  "e": 75.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "pretty",
+  "s": 75.08,
+  "e": 75.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "much",
+  "s": 75.28,
+  "e": 75.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "free,",
+  "s": 75.58,
+  "e": 75.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "you",
+  "s": 76.5,
+  "e": 76.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "or",
+  "s": 76.64,
+  "e": 76.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "anybody",
+  "s": 76.82,
+  "e": 77.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "else,",
+  "s": 77.18,
+  "e": 77.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 77.94,
+  "e": 78.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "do",
+  "s": 78.1,
+  "e": 78.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "what",
+  "s": 78.24,
+  "e": 78.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "he",
+  "s": 78.38,
+  "e": 78.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "wants",
+  "s": 78.48,
+  "e": 78.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "with",
+  "s": 78.88,
+  "e": 79.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 79.2,
+  "e": 79.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copy",
+  "s": 79.4,
+  "e": 79.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 79.6,
+  "e": 79.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "he's",
+  "s": 79.8,
+  "e": 80.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "bought.",
+  "s": 80.02,
+  "e": 80.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "But",
+  "s": 81.02,
+  "e": 81.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "does",
+  "s": 81.56,
+  "e": 81.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 81.96,
+  "e": 82.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine,",
+  "s": 82.38,
+  "e": 82.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "which",
+  "s": 83.46,
+  "e": 83.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 83.72,
+  "e": 83.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 83.9,
+  "e": 84.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "section",
+  "s": 84.16,
+  "e": 84.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "109",
+  "s": 84.5,
+  "e": 85.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 85.32,
+  "e": 85.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 85.84,
+  "e": 86.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Copyright",
+  "s": 86.06,
+  "e": 86.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Act,",
+  "s": 86.46,
+  "e": 87.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "does",
+  "s": 87.44,
+  "e": 87.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 87.7,
+  "e": 88.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine",
+  "s": 88.0,
+  "e": 88.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "apply",
+  "s": 88.38,
+  "e": 88.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "when",
+  "s": 88.86,
+  "e": 89.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 89.34,
+  "e": 89.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copy",
+  "s": 89.54,
+  "e": 89.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "was",
+  "s": 89.88,
+  "e": 90.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made",
+  "s": 90.14,
+  "e": 90.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "not",
+  "s": 90.74,
+  "e": 91.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 91.56,
+  "e": 91.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 91.76,
+  "e": 91.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "United",
+  "s": 91.88,
+  "e": 92.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "States,",
+  "s": 92.2,
+  "e": 92.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "but",
+  "s": 92.82,
+  "e": 93.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "it",
+  "s": 93.32,
+  "e": 93.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "was",
+  "s": 93.42,
+  "e": 93.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made",
+  "s": 93.56,
+  "e": 93.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "abroad?",
+  "s": 93.82,
+  "e": 94.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "That",
+  "s": 94.98,
+  "e": 95.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "legal",
+  "s": 95.66,
+  "e": 95.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "question",
+  "s": 95.96,
+  "e": 96.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 96.4,
+  "e": 96.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "difficult.",
+  "s": 96.64,
+  "e": 97.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "We",
+  "s": 97.86,
+  "e": 98.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "held",
+  "s": 98.16,
+  "e": 98.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 98.52,
+  "e": 98.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 98.72,
+  "e": 98.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "case",
+  "s": 98.9,
+  "e": 99.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "called",
+  "s": 99.1,
+  "e": 99.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Quality",
+  "s": 99.48,
+  "e": 99.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "King",
+  "s": 99.96,
+  "e": 100.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 100.38,
+  "e": 101.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 101.16,
+  "e": 101.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "first",
+  "s": 101.32,
+  "e": 101.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sale",
+  "s": 101.6,
+  "e": 101.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine",
+  "s": 101.92,
+  "e": 102.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 102.52,
+  "e": 103.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 103.08,
+  "e": 103.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "defense",
+  "s": 103.42,
+  "e": 103.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 103.68,
+  "e": 104.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 104.34,
+  "e": 104.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyright",
+  "s": 104.52,
+  "e": 105.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "infringement",
+  "s": 105.06,
+  "e": 105.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "suit",
+  "s": 105.72,
+  "e": 106.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 106.28,
+  "e": 107.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "involved",
+  "s": 107.04,
+  "e": 107.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 107.56,
+  "e": 107.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "importation",
+  "s": 107.92,
+  "e": 108.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 108.78,
+  "e": 108.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 108.94,
+  "e": 109.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "book",
+  "s": 109.12,
+  "e": 109.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "from",
+  "s": 109.28,
+  "e": 109.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "abroad.",
+  "s": 109.56,
+  "e": 110.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "And",
+  "s": 110.44,
+  "e": 111.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "we",
+  "s": 111.04,
+  "e": 111.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "further",
+  "s": 111.22,
+  "e": 111.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "said",
+  "s": 111.58,
+  "e": 111.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "it",
+  "s": 111.92,
+  "e": 112.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "wasn't",
+  "s": 112.08,
+  "e": 112.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "relevant",
+  "s": 112.38,
+  "e": 112.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "whether",
+  "s": 112.9,
+  "e": 113.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 113.32,
+  "e": 113.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "first",
+  "s": 113.56,
+  "e": 113.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sale",
+  "s": 113.76,
+  "e": 114.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "took",
+  "s": 114.04,
+  "e": 114.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "place",
+  "s": 114.26,
+  "e": 114.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "domestically",
+  "s": 114.6,
+  "e": 115.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "or",
+  "s": 115.3,
+  "e": 115.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "abroad,",
+  "s": 115.74,
+  "e": 116.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "but",
+  "s": 117.08,
+  "e": 117.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Quality",
+  "s": 117.64,
+  "e": 118.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "King",
+  "s": 118.74,
+  "e": 119.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "was",
+  "s": 119.1,
+  "e": 119.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 119.38,
+  "e": 119.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "case",
+  "s": 119.6,
+  "e": 119.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "where",
+  "s": 119.86,
+  "e": 120.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 120.1,
+  "e": 120.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyrighted",
+  "s": 120.34,
+  "e": 120.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "items",
+  "s": 120.96,
+  "e": 121.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "were",
+  "s": 121.56,
+  "e": 122.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made",
+  "s": 122.96,
+  "e": 123.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 123.4,
+  "e": 123.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 123.68,
+  "e": 123.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "United",
+  "s": 123.8,
+  "e": 124.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "States,",
+  "s": 124.1,
+  "e": 124.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 124.92,
+  "e": 125.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they",
+  "s": 125.12,
+  "e": 125.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "were",
+  "s": 125.24,
+  "e": 125.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sent",
+  "s": 125.38,
+  "e": 125.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "abroad",
+  "s": 125.68,
+  "e": 126.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 126.08,
+  "e": 126.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "somebody",
+  "s": 126.3,
+  "e": 126.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "was",
+  "s": 126.58,
+  "e": 126.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "trying",
+  "s": 126.74,
+  "e": 126.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 126.96,
+  "e": 127.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "bring",
+  "s": 127.1,
+  "e": 127.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "them",
+  "s": 127.24,
+  "e": 127.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "back.",
+  "s": 127.46,
+  "e": 127.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "But",
+  "s": 128.46,
+  "e": 128.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "here",
+  "s": 128.86,
+  "e": 129.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 129.06,
+  "e": 129.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copies",
+  "s": 129.26,
+  "e": 129.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "were",
+  "s": 129.62,
+  "e": 129.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made",
+  "s": 129.9,
+  "e": 130.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "abroad.",
+  "s": 130.12,
+  "e": 130.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "And",
+  "s": 130.64,
+  "e": 131.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 131.2,
+  "e": 131.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "fact",
+  "s": 131.44,
+  "e": 131.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 131.78,
+  "e": 132.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "important",
+  "s": 132.0,
+  "e": 132.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "because",
+  "s": 132.5,
+  "e": 132.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "section",
+  "s": 132.88,
+  "e": 133.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "109",
+  "s": 133.34,
+  "e": 133.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 133.98,
+  "e": 134.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 134.3,
+  "e": 134.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyright",
+  "s": 134.52,
+  "e": 135.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine",
+  "s": 135.04,
+  "e": 135.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "says",
+  "s": 135.6,
+  "e": 135.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 135.96,
+  "e": 136.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 136.18,
+  "e": 136.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "first",
+  "s": 136.32,
+  "e": 137.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sale",
+  "s": 137.78,
+  "e": 138.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine",
+  "s": 138.12,
+  "e": 138.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "applies",
+  "s": 138.6,
+  "e": 139.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 139.1,
+  "e": 139.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copies,",
+  "s": 139.38,
+  "e": 139.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "quote,",
+  "s": 140.36,
+  "e": 140.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "lawfully",
+  "s": 141.24,
+  "e": 141.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made",
+  "s": 141.84,
+  "e": 142.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "under",
+  "s": 142.54,
+  "e": 143.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "this",
+  "s": 143.32,
+  "e": 143.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "title,",
+  "s": 143.9,
+  "e": 144.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "end",
+  "s": 144.86,
+  "e": 145.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "quote.",
+  "s": 145.34,
+  "e": 145.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "So",
+  "s": 146.52,
+  "e": 146.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "what",
+  "s": 146.8,
+  "e": 147.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "do",
+  "s": 147.06,
+  "e": 147.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "those",
+  "s": 147.2,
+  "e": 147.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "five",
+  "s": 147.48,
+  "e": 147.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "words,",
+  "s": 147.82,
+  "e": 148.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "lawfully",
+  "s": 148.34,
+  "e": 148.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made",
+  "s": 148.66,
+  "e": 149.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "under",
+  "s": 149.12,
+  "e": 149.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "this",
+  "s": 149.44,
+  "e": 149.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "title,",
+  "s": 149.76,
+  "e": 150.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "what",
+  "s": 150.58,
+  "e": 150.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "do",
+  "s": 150.8,
+  "e": 150.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "those",
+  "s": 150.92,
+  "e": 151.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "five",
+  "s": 151.16,
+  "e": 151.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "words",
+  "s": 151.5,
+  "e": 151.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "mean?",
+  "s": 151.9,
+  "e": 152.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Should",
+  "s": 153.22,
+  "e": 153.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "we",
+  "s": 153.6,
+  "e": 153.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "interpret",
+  "s": 153.8,
+  "e": 154.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "them",
+  "s": 154.28,
+  "e": 154.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "geographically,",
+  "s": 154.56,
+  "e": 155.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "holding",
+  "s": 155.86,
+  "e": 156.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 156.64,
+  "e": 156.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they",
+  "s": 156.86,
+  "e": 157.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "apply,",
+  "s": 157.04,
+  "e": 157.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 157.9,
+  "e": 158.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "thus",
+  "s": 158.52,
+  "e": 158.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 158.72,
+  "e": 158.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "first",
+  "s": 158.94,
+  "e": 159.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sale",
+  "s": 159.16,
+  "e": 159.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine",
+  "s": 159.44,
+  "e": 159.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "applies,",
+  "s": 159.94,
+  "e": 160.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "only",
+  "s": 160.56,
+  "e": 161.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 161.52,
+  "e": 161.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copies",
+  "s": 161.74,
+  "e": 162.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 162.1,
+  "e": 162.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "have",
+  "s": 162.28,
+  "e": 162.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "been",
+  "s": 162.38,
+  "e": 162.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made",
+  "s": 162.52,
+  "e": 162.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 162.72,
+  "e": 162.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 162.86,
+  "e": 162.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "United",
+  "s": 162.96,
+  "e": 163.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "States?",
+  "s": 163.26,
+  "e": 163.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "That",
+  "s": 164.26,
+  "e": 164.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 164.92,
+  "e": 165.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "what",
+  "s": 165.12,
+  "e": 165.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Wiley",
+  "s": 165.44,
+  "e": 165.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 165.74,
+  "e": 166.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 166.16,
+  "e": 166.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Solicitor",
+  "s": 166.4,
+  "e": 166.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "General",
+  "s": 166.88,
+  "e": 167.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "roughly",
+  "s": 167.38,
+  "e": 168.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "argue.",
+  "s": 168.16,
+  "e": 168.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Or",
+  "s": 169.44,
+  "e": 170.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "should",
+  "s": 170.1,
+  "e": 170.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "we",
+  "s": 170.34,
+  "e": 170.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "interpret",
+  "s": 170.54,
+  "e": 170.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 170.96,
+  "e": 171.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "words",
+  "s": 171.2,
+  "e": 171.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "nongeographically",
+  "s": 171.52,
+  "e": 172.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "as",
+  "s": 172.62,
+  "e": 173.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "applying",
+  "s": 173.6,
+  "e": 173.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 173.98,
+  "e": 174.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copies,",
+  "s": 174.18,
+  "e": 174.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "whether",
+  "s": 174.8,
+  "e": 175.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made",
+  "s": 175.12,
+  "e": 175.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "here",
+  "s": 175.56,
+  "e": 175.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "or",
+  "s": 175.94,
+  "e": 176.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "abroad,",
+  "s": 176.28,
+  "e": 176.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 177.58,
+  "e": 177.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "have",
+  "s": 177.78,
+  "e": 177.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "been",
+  "s": 177.94,
+  "e": 178.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made",
+  "s": 178.12,
+  "e": 178.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 178.44,
+  "e": 178.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "accordance",
+  "s": 178.66,
+  "e": 179.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "with",
+  "s": 179.22,
+  "e": 179.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 179.84,
+  "e": 180.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Copyright's",
+  "s": 180.1,
+  "e": 180.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Act",
+  "s": 180.78,
+  "e": 180.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "requirements?",
+  "s": 180.96,
+  "e": 181.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "That",
+  "s": 181.96,
+  "e": 182.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 182.62,
+  "e": 182.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "what",
+  "s": 182.76,
+  "e": 183.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Kurtzang",
+  "s": 183.06,
+  "e": 183.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "argues.",
+  "s": 183.5,
+  "e": 184.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Ultimately,",
+  "s": 184.62,
+  "e": 185.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "we",
+  "s": 186.1,
+  "e": 186.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "conclude",
+  "s": 186.18,
+  "e": 186.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 186.82,
+  "e": 187.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Kurtzang's",
+  "s": 187.22,
+  "e": 187.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 187.84,
+  "e": 188.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 188.0,
+  "e": 188.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "better",
+  "s": 188.24,
+  "e": 188.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "interpretation.",
+  "s": 188.52,
+  "e": 189.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "It",
+  "s": 189.66,
+  "e": 190.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 190.48,
+  "e": 190.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "more",
+  "s": 190.66,
+  "e": 190.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "consistent",
+  "s": 190.88,
+  "e": 191.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "with",
+  "s": 191.48,
+  "e": 191.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 191.76,
+  "e": 191.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "legislative",
+  "s": 191.98,
+  "e": 192.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "intent",
+  "s": 192.4,
+  "e": 193.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 193.04,
+  "e": 193.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 193.58,
+  "e": 193.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Act",
+  "s": 193.8,
+  "e": 194.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "reflects.",
+  "s": 194.0,
+  "e": 194.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Four",
+  "s": 195.68,
+  "e": 195.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sets",
+  "s": 195.98,
+  "e": 196.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 196.42,
+  "e": 196.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "considerations",
+  "s": 196.68,
+  "e": 197.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "lead",
+  "s": 197.44,
+  "e": 197.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "us",
+  "s": 197.88,
+  "e": 198.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 198.08,
+  "e": 198.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "this",
+  "s": 198.26,
+  "e": 198.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "conclusion.",
+  "s": 198.46,
+  "e": 199.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "First,",
+  "s": 200.1,
+  "e": 200.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "we",
+  "s": 200.76,
+  "e": 200.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "think",
+  "s": 200.88,
+  "e": 201.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 201.2,
+  "e": 201.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "language",
+  "s": 201.44,
+  "e": 201.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "leans",
+  "s": 201.94,
+  "e": 202.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "at",
+  "s": 202.36,
+  "e": 202.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "least",
+  "s": 202.64,
+  "e": 202.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "slightly",
+  "s": 202.82,
+  "e": 203.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 203.4,
+  "e": 203.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Kurtzang's",
+  "s": 203.9,
+  "e": 204.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "favor.",
+  "s": 204.74,
+  "e": 204.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "As",
+  "s": 205.36,
+  "e": 206.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "interpreted",
+  "s": 206.22,
+  "e": 206.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "nongeographically,",
+  "s": 206.8,
+  "e": 207.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "those",
+  "s": 208.26,
+  "e": 208.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "five",
+  "s": 208.52,
+  "e": 208.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "words,",
+  "s": 208.94,
+  "e": 209.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "lawfully",
+  "s": 209.76,
+  "e": 210.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made",
+  "s": 210.28,
+  "e": 210.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "under",
+  "s": 210.88,
+  "e": 211.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "this",
+  "s": 211.46,
+  "e": 211.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "title,",
+  "s": 211.98,
+  "e": 212.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "basically",
+  "s": 213.34,
+  "e": 214.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "distinguish",
+  "s": 214.02,
+  "e": 214.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "lawfully",
+  "s": 214.7,
+  "e": 215.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made",
+  "s": 215.44,
+  "e": 215.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copies",
+  "s": 215.98,
+  "e": 216.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "from",
+  "s": 216.56,
+  "e": 217.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "pirated",
+  "s": 217.52,
+  "e": 218.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copies,",
+  "s": 218.04,
+  "e": 218.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "protecting",
+  "s": 219.36,
+  "e": 219.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "purchasers",
+  "s": 219.88,
+  "e": 220.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "only",
+  "s": 220.56,
+  "e": 220.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "when",
+  "s": 220.94,
+  "e": 221.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they,",
+  "s": 221.14,
+  "e": 221.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "when",
+  "s": 221.66,
+  "e": 221.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "what",
+  "s": 221.8,
+  "e": 222.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they",
+  "s": 222.04,
+  "e": 222.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "buy",
+  "s": 222.26,
+  "e": 222.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "has",
+  "s": 222.58,
+  "e": 222.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "been",
+  "s": 222.8,
+  "e": 222.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "lawfully",
+  "s": 222.98,
+  "e": 223.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made,",
+  "s": 223.48,
+  "e": 223.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "according",
+  "s": 223.96,
+  "e": 224.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 224.34,
+  "e": 224.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 224.58,
+  "e": 224.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "U",
+  "s": 224.74,
+  "e": 224.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": ".S.",
+  "s": 224.88,
+  "e": 225.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Copyright",
+  "s": 225.26,
+  "e": 225.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Act.",
+  "s": 225.52,
+  "e": 226.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "The",
+  "s": 226.58,
+  "e": 227.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "geographical",
+  "s": 227.14,
+  "e": 227.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "interpretation,",
+  "s": 227.8,
+  "e": 228.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "however,",
+  "s": 228.82,
+  "e": 229.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "bristles",
+  "s": 229.58,
+  "e": 229.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "with",
+  "s": 229.96,
+  "e": 230.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "linguistic",
+  "s": 230.24,
+  "e": 230.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "difficulties.",
+  "s": 230.88,
+  "e": 231.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Since",
+  "s": 232.4,
+  "e": 232.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 232.86,
+  "e": 233.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "phrase",
+  "s": 233.12,
+  "e": 233.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "says",
+  "s": 233.44,
+  "e": 233.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "nothing",
+  "s": 233.72,
+  "e": 234.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "about",
+  "s": 234.14,
+  "e": 234.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "geography,",
+  "s": 234.52,
+  "e": 235.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Wiley,",
+  "s": 236.34,
+  "e": 236.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "for",
+  "s": 236.56,
+  "e": 236.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "example,",
+  "s": 236.66,
+  "e": 237.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "must",
+  "s": 237.16,
+  "e": 237.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "claim",
+  "s": 237.36,
+  "e": 237.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 237.68,
+  "e": 237.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "it",
+  "s": 237.86,
+  "e": 238.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "refers",
+  "s": 238.02,
+  "e": 238.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 238.4,
+  "e": 238.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "where",
+  "s": 238.68,
+  "e": 239.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 239.02,
+  "e": 239.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Act",
+  "s": 239.4,
+  "e": 239.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "applies",
+  "s": 239.64,
+  "e": 240.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 240.18,
+  "e": 240.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "then",
+  "s": 240.52,
+  "e": 240.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "add",
+  "s": 240.7,
+  "e": 240.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 240.94,
+  "e": 241.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Act",
+  "s": 241.14,
+  "e": 241.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "does",
+  "s": 241.36,
+  "e": 241.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "not",
+  "s": 241.54,
+  "e": 241.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "apply",
+  "s": 241.8,
+  "e": 242.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 242.14,
+  "e": 242.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copies",
+  "s": 242.32,
+  "e": 242.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "made",
+  "s": 242.7,
+  "e": 242.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "abroad.",
+  "s": 242.98,
+  "e": 243.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "It",
+  "s": 243.78,
+  "e": 244.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doesn't?",
+  "s": 244.46,
+  "e": 244.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Why",
+  "s": 244.94,
+  "e": 245.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "not?",
+  "s": 245.08,
+  "e": 245.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "At",
+  "s": 246.08,
+  "e": 246.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "least",
+  "s": 246.4,
+  "e": 246.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "linguistically",
+  "s": 246.7,
+  "e": 247.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "speaking,",
+  "s": 247.56,
+  "e": 248.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 248.5,
+  "e": 248.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "statute",
+  "s": 248.66,
+  "e": 249.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 249.04,
+  "e": 249.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "imposes",
+  "s": 249.34,
+  "e": 249.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 249.8,
+  "e": 250.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "tariff",
+  "s": 250.12,
+  "e": 250.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "on",
+  "s": 250.4,
+  "e": 250.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "rhododendrons",
+  "s": 250.82,
+  "e": 251.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "grown",
+  "s": 251.64,
+  "e": 252.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 252.0,
+  "e": 252.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Nepal",
+  "s": 252.26,
+  "e": 252.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "applies",
+  "s": 252.7,
+  "e": 253.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 253.84,
+  "e": 254.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "some",
+  "s": 254.14,
+  "e": 254.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sense",
+  "s": 254.48,
+  "e": 254.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 254.88,
+  "e": 255.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "those",
+  "s": 255.24,
+  "e": 255.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "foreign",
+  "s": 255.48,
+  "e": 255.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "rhododendrons",
+  "s": 255.86,
+  "e": 256.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "from",
+  "s": 256.64,
+  "e": 257.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 257.18,
+  "e": 257.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "day",
+  "s": 257.36,
+  "e": 257.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they",
+  "s": 257.54,
+  "e": 257.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "first",
+  "s": 257.78,
+  "e": 258.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "bud.",
+  "s": 258.1,
+  "e": 258.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Second,",
+  "s": 259.84,
+  "e": 260.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 260.72,
+  "e": 260.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "context,",
+  "s": 260.88,
+  "e": 261.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "including",
+  "s": 261.68,
+  "e": 262.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 262.08,
+  "e": 262.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "history",
+  "s": 262.34,
+  "e": 262.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 262.7,
+  "e": 262.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 262.9,
+  "e": 263.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "1976",
+  "s": 263.06,
+  "e": 263.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "revisions",
+  "s": 263.98,
+  "e": 264.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 264.58,
+  "e": 264.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 264.94,
+  "e": 265.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Act,",
+  "s": 265.14,
+  "e": 265.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "indicates",
+  "s": 265.82,
+  "e": 266.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 266.38,
+  "e": 266.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Congress",
+  "s": 266.78,
+  "e": 267.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "used",
+  "s": 267.14,
+  "e": 267.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "those",
+  "s": 267.5,
+  "e": 267.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "five",
+  "s": 267.78,
+  "e": 268.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "words",
+  "s": 268.1,
+  "e": 268.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 268.44,
+  "e": 268.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 268.62,
+  "e": 268.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "statute",
+  "s": 268.84,
+  "e": 269.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "not",
+  "s": 269.32,
+  "e": 270.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 270.06,
+  "e": 270.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "prevent",
+  "s": 270.34,
+  "e": 270.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 270.64,
+  "e": 270.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine",
+  "s": 270.92,
+  "e": 271.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "from",
+  "s": 271.32,
+  "e": 271.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "applying",
+  "s": 271.52,
+  "e": 271.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 271.98,
+  "e": 272.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sales",
+  "s": 272.3,
+  "e": 272.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "abroad,",
+  "s": 272.54,
+  "e": 273.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "but",
+  "s": 273.68,
+  "e": 273.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 273.92,
+  "e": 274.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "achieve",
+  "s": 274.06,
+  "e": 274.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "totally",
+  "s": 274.4,
+  "e": 274.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "unrelated",
+  "s": 274.98,
+  "e": 275.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "purposes.",
+  "s": 275.66,
+  "e": 276.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Third,",
+  "s": 277.3,
+  "e": 277.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "we",
+  "s": 278.12,
+  "e": 278.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "normally",
+  "s": 278.36,
+  "e": 278.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "approach",
+  "s": 278.82,
+  "e": 279.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "relevant",
+  "s": 279.36,
+  "e": 279.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "statutory",
+  "s": 279.96,
+  "e": 280.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "text",
+  "s": 280.68,
+  "e": 281.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "with",
+  "s": 281.16,
+  "e": 281.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "an",
+  "s": 281.4,
+  "e": 281.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "assumption",
+  "s": 281.52,
+  "e": 282.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 282.0,
+  "e": 282.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Congress",
+  "s": 282.32,
+  "e": 282.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "intended",
+  "s": 282.66,
+  "e": 283.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 283.26,
+  "e": 283.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "codify,",
+  "s": 283.6,
+  "e": 284.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "not",
+  "s": 284.68,
+  "e": 285.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 285.0,
+  "e": 285.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "displace,",
+  "s": 285.22,
+  "e": 285.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 286.54,
+  "e": 286.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "well",
+  "s": 286.78,
+  "e": 286.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "-established",
+  "s": 286.96,
+  "e": 287.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "common",
+  "s": 287.56,
+  "e": 288.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "law",
+  "s": 288.04,
+  "e": 288.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine.",
+  "s": 288.3,
+  "e": 288.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "And",
+  "s": 289.06,
+  "e": 289.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 289.74,
+  "e": 289.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "first",
+  "s": 289.92,
+  "e": 290.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sale",
+  "s": 290.26,
+  "e": 290.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine",
+  "s": 290.72,
+  "e": 291.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 291.22,
+  "e": 291.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 291.54,
+  "e": 291.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "historically",
+  "s": 291.78,
+  "e": 292.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "venerable",
+  "s": 292.5,
+  "e": 293.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "common",
+  "s": 293.12,
+  "e": 293.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "law",
+  "s": 293.68,
+  "e": 293.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine.",
+  "s": 293.94,
+  "e": 294.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "About",
+  "s": 295.18,
+  "e": 295.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 295.5,
+  "e": 295.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "century",
+  "s": 295.78,
+  "e": 296.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "before",
+  "s": 296.14,
+  "e": 296.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 296.62,
+  "e": 296.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Framers",
+  "s": 296.9,
+  "e": 297.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "wrote",
+  "s": 297.26,
+  "e": 297.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "our",
+  "s": 297.58,
+  "e": 297.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Constitution,",
+  "s": 297.86,
+  "e": 298.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Lord",
+  "s": 299.44,
+  "e": 299.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Cook",
+  "s": 299.66,
+  "e": 299.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 299.94,
+  "e": 300.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "his",
+  "s": 300.18,
+  "e": 300.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "treatise",
+  "s": 300.42,
+  "e": 300.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "on",
+  "s": 300.78,
+  "e": 300.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Lyttelton",
+  "s": 300.96,
+  "e": 301.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "explained",
+  "s": 301.46,
+  "e": 302.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 302.12,
+  "e": 302.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 302.84,
+  "e": 303.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "English",
+  "s": 303.04,
+  "e": 303.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "common",
+  "s": 303.52,
+  "e": 303.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "law",
+  "s": 303.92,
+  "e": 304.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "had",
+  "s": 304.2,
+  "e": 304.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "long",
+  "s": 304.52,
+  "e": 304.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "embodied",
+  "s": 304.96,
+  "e": 305.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 305.54,
+  "e": 305.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine.",
+  "s": 305.92,
+  "e": 306.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "It",
+  "s": 307.4,
+  "e": 307.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "reflected",
+  "s": 307.46,
+  "e": 308.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 308.04,
+  "e": 308.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "commercial",
+  "s": 308.32,
+  "e": 308.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "need",
+  "s": 308.76,
+  "e": 309.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "not",
+  "s": 309.24,
+  "e": 309.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "unnecessarily",
+  "s": 309.94,
+  "e": 311.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 311.02,
+  "e": 311.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "interfere",
+  "s": 311.44,
+  "e": 311.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "with",
+  "s": 311.96,
+  "e": 312.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "competition",
+  "s": 312.24,
+  "e": 312.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 312.94,
+  "e": 313.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "trade,",
+  "s": 313.3,
+  "e": 313.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "as",
+  "s": 313.82,
+  "e": 314.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "well",
+  "s": 314.62,
+  "e": 314.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "as",
+  "s": 314.82,
+  "e": 315.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 315.06,
+  "e": 315.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "practical",
+  "s": 315.22,
+  "e": 315.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "difficulties",
+  "s": 315.76,
+  "e": 316.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 316.44,
+  "e": 316.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "would",
+  "s": 316.72,
+  "e": 316.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "have",
+  "s": 316.88,
+  "e": 317.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "accompanied",
+  "s": 317.0,
+  "e": 317.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "any",
+  "s": 317.84,
+  "e": 318.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "judicial",
+  "s": 318.24,
+  "e": 318.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "effort",
+  "s": 318.82,
+  "e": 319.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 319.22,
+  "e": 319.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "trace",
+  "s": 319.46,
+  "e": 319.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "what",
+  "s": 319.94,
+  "e": 320.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 320.86,
+  "e": 321.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "purchaser",
+  "s": 321.28,
+  "e": 321.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 321.66,
+  "e": 322.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "moveable",
+  "s": 322.14,
+  "e": 322.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "goods",
+  "s": 322.66,
+  "e": 323.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "was",
+  "s": 323.02,
+  "e": 323.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doing",
+  "s": 323.54,
+  "e": 323.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "with",
+  "s": 323.8,
+  "e": 324.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "them.",
+  "s": 324.08,
+  "e": 324.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "In",
+  "s": 325.0,
+  "e": 325.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "1908,",
+  "s": 325.4,
+  "e": 326.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "this",
+  "s": 326.32,
+  "e": 326.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Court",
+  "s": 326.48,
+  "e": 326.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 326.72,
+  "e": 326.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Bobbs",
+  "s": 326.98,
+  "e": 327.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "-Merrill,",
+  "s": 327.48,
+  "e": 327.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 327.82,
+  "e": 327.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "well",
+  "s": 327.96,
+  "e": 328.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "-known",
+  "s": 328.12,
+  "e": 328.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyright",
+  "s": 328.46,
+  "e": 329.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "case,",
+  "s": 329.08,
+  "e": 329.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "held",
+  "s": 329.52,
+  "e": 329.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 329.78,
+  "e": 330.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 330.02,
+  "e": 330.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyright",
+  "s": 330.22,
+  "e": 330.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "law",
+  "s": 330.72,
+  "e": 331.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "embodied,",
+  "s": 331.02,
+  "e": 331.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 331.68,
+  "e": 331.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "some",
+  "s": 331.84,
+  "e": 332.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sense,",
+  "s": 332.08,
+  "e": 332.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "this",
+  "s": 332.54,
+  "e": 332.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine.",
+  "s": 332.74,
+  "e": 333.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "And",
+  "s": 333.38,
+  "e": 334.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 334.0,
+  "e": 334.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "course,",
+  "s": 334.16,
+  "e": 334.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Congress",
+  "s": 334.44,
+  "e": 334.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "codified",
+  "s": 334.86,
+  "e": 335.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 335.5,
+  "e": 335.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doctrine",
+  "s": 335.76,
+  "e": 336.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 336.08,
+  "e": 336.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "1909.",
+  "s": 336.32,
+  "e": 337.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Fourth,",
+  "s": 338.76,
+  "e": 339.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 339.3,
+  "e": 339.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "accept",
+  "s": 339.38,
+  "e": 339.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 339.8,
+  "e": 340.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "contrary",
+  "s": 340.06,
+  "e": 340.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "geographical",
+  "s": 340.54,
+  "e": 341.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "interpretation",
+  "s": 341.3,
+  "e": 342.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "threatens",
+  "s": 342.34,
+  "e": 342.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "serious",
+  "s": 342.84,
+  "e": 343.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyright",
+  "s": 343.44,
+  "e": 344.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "-related",
+  "s": 344.08,
+  "e": 344.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "harm.",
+  "s": 344.54,
+  "e": 344.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Library",
+  "s": 346.1,
+  "e": 346.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "associations",
+  "s": 346.54,
+  "e": 347.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "tell",
+  "s": 347.16,
+  "e": 347.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "us",
+  "s": 347.76,
+  "e": 347.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 347.98,
+  "e": 348.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they",
+  "s": 348.14,
+  "e": 348.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "buy",
+  "s": 348.3,
+  "e": 348.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "many",
+  "s": 348.52,
+  "e": 348.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "thousands",
+  "s": 348.92,
+  "e": 349.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 349.48,
+  "e": 349.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "books",
+  "s": 349.9,
+  "e": 350.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "printed",
+  "s": 350.18,
+  "e": 350.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "abroad.",
+  "s": 350.56,
+  "e": 351.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "The",
+  "s": 351.98,
+  "e": 352.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "libraries",
+  "s": 352.22,
+  "e": 352.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "do",
+  "s": 352.62,
+  "e": 352.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "not",
+  "s": 352.9,
+  "e": 353.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "necessarily",
+  "s": 353.14,
+  "e": 353.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "obtain",
+  "s": 353.76,
+  "e": 354.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "permission",
+  "s": 354.2,
+  "e": 354.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 354.7,
+  "e": 355.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "circulate",
+  "s": 355.0,
+  "e": 355.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "those",
+  "s": 355.44,
+  "e": 355.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "books",
+  "s": 355.76,
+  "e": 356.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 356.02,
+  "e": 356.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 356.22,
+  "e": 356.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "United",
+  "s": 356.32,
+  "e": 356.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "States",
+  "s": 356.62,
+  "e": 357.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "after",
+  "s": 357.12,
+  "e": 357.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they",
+  "s": 357.46,
+  "e": 357.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "buy",
+  "s": 357.66,
+  "e": 357.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "them.",
+  "s": 357.92,
+  "e": 358.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "How",
+  "s": 358.2,
+  "e": 359.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "are",
+  "s": 359.08,
+  "e": 359.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they",
+  "s": 359.26,
+  "e": 359.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 359.38,
+  "e": 359.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "find",
+  "s": 359.54,
+  "e": 359.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 359.74,
+  "e": 359.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyright",
+  "s": 359.98,
+  "e": 360.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "owners",
+  "s": 360.38,
+  "e": 360.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 360.86,
+  "e": 361.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "obtain",
+  "s": 361.2,
+  "e": 361.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 361.6,
+  "e": 361.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "permission?",
+  "s": 361.84,
+  "e": 362.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Should",
+  "s": 363.24,
+  "e": 363.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they",
+  "s": 363.52,
+  "e": 363.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "stop",
+  "s": 363.72,
+  "e": 364.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "circulating",
+  "s": 364.1,
+  "e": 364.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 364.7,
+  "e": 364.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "books?",
+  "s": 364.94,
+  "e": 365.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Used",
+  "s": 366.2,
+  "e": 366.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "book",
+  "s": 366.5,
+  "e": 366.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "dealers",
+  "s": 366.8,
+  "e": 367.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "tell",
+  "s": 367.1,
+  "e": 367.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "us",
+  "s": 367.48,
+  "e": 367.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 367.74,
+  "e": 367.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "for",
+  "s": 367.96,
+  "e": 368.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "similar",
+  "s": 368.14,
+  "e": 368.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "reasons",
+  "s": 368.56,
+  "e": 368.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 368.96,
+  "e": 369.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "geographical",
+  "s": 369.24,
+  "e": 369.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "interpretation",
+  "s": 369.88,
+  "e": 370.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "threatens",
+  "s": 370.7,
+  "e": 371.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "their",
+  "s": 371.24,
+  "e": 371.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "trade.",
+  "s": 371.52,
+  "e": 371.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Retailers",
+  "s": 373.06,
+  "e": 373.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 373.62,
+  "e": 373.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "billions",
+  "s": 373.82,
+  "e": 374.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 374.18,
+  "e": 374.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "dollars'",
+  "s": 374.48,
+  "e": 374.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "worth",
+  "s": 375.0,
+  "e": 375.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 375.08,
+  "e": 375.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "imported",
+  "s": 375.32,
+  "e": 375.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "merchandise,",
+  "s": 375.8,
+  "e": 376.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "often",
+  "s": 376.68,
+  "e": 376.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "with",
+  "s": 376.96,
+  "e": 377.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyrighted",
+  "s": 377.2,
+  "e": 377.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "labels,",
+  "s": 377.76,
+  "e": 378.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "shapes,",
+  "s": 378.52,
+  "e": 378.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "designs",
+  "s": 378.96,
+  "e": 379.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "or",
+  "s": 379.38,
+  "e": 379.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "instructions,",
+  "s": 379.6,
+  "e": 380.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "tell",
+  "s": 380.5,
+  "e": 381.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "us",
+  "s": 381.08,
+  "e": 381.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "again",
+  "s": 381.32,
+  "e": 381.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "for",
+  "s": 381.66,
+  "e": 381.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "similar",
+  "s": 381.92,
+  "e": 382.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "reasons",
+  "s": 382.34,
+  "e": 382.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 382.82,
+  "e": 383.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they",
+  "s": 383.28,
+  "e": 383.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "face",
+  "s": 383.5,
+  "e": 383.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "similar",
+  "s": 383.84,
+  "e": 384.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "threats.",
+  "s": 384.48,
+  "e": 385.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Museums",
+  "s": 385.9,
+  "e": 386.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "tell",
+  "s": 386.5,
+  "e": 386.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "us",
+  "s": 386.8,
+  "e": 387.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 387.06,
+  "e": 387.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they",
+  "s": 387.28,
+  "e": 387.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "may",
+  "s": 387.44,
+  "e": 387.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "find",
+  "s": 387.64,
+  "e": 387.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "it",
+  "s": 387.9,
+  "e": 388.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "difficult",
+  "s": 388.08,
+  "e": 388.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 388.46,
+  "e": 388.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "display",
+  "s": 388.78,
+  "e": 389.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "20th",
+  "s": 389.14,
+  "e": 389.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "-century",
+  "s": 389.72,
+  "e": 389.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "paintings",
+  "s": 389.98,
+  "e": 390.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "on",
+  "s": 390.5,
+  "e": 390.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "loan",
+  "s": 390.8,
+  "e": 391.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "from",
+  "s": 391.04,
+  "e": 391.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "foreign",
+  "s": 391.34,
+  "e": 391.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "museums",
+  "s": 391.62,
+  "e": 392.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "without",
+  "s": 392.14,
+  "e": 392.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "also",
+  "s": 392.68,
+  "e": 393.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "obtaining",
+  "s": 393.14,
+  "e": 393.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "permission",
+  "s": 393.56,
+  "e": 394.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "from",
+  "s": 394.04,
+  "e": 394.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 394.3,
+  "e": 394.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyright",
+  "s": 394.52,
+  "e": 394.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "holders,",
+  "s": 394.94,
+  "e": 395.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "perhaps",
+  "s": 395.54,
+  "e": 395.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 395.82,
+  "e": 396.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "artists",
+  "s": 396.06,
+  "e": 396.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "or",
+  "s": 396.36,
+  "e": 396.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "his",
+  "s": 396.56,
+  "e": 396.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "heirs,",
+  "s": 396.76,
+  "e": 397.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "who",
+  "s": 397.2,
+  "e": 397.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "may",
+  "s": 397.58,
+  "e": 397.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "be",
+  "s": 397.7,
+  "e": 397.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "difficult",
+  "s": 397.88,
+  "e": 398.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 398.26,
+  "e": 398.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "find.",
+  "s": 398.52,
+  "e": 398.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Can",
+  "s": 399.6,
+  "e": 399.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 399.78,
+  "e": 400.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "student",
+  "s": 400.0,
+  "e": 400.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "resell",
+  "s": 400.3,
+  "e": 400.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 400.82,
+  "e": 400.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "used",
+  "s": 400.98,
+  "e": 401.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "textbook",
+  "s": 401.22,
+  "e": 401.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "bought",
+  "s": 401.7,
+  "e": 402.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "abroad?",
+  "s": 402.02,
+  "e": 402.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Can",
+  "s": 402.8,
+  "e": 402.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 402.96,
+  "e": 403.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "buyer",
+  "s": 403.12,
+  "e": 403.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 403.36,
+  "e": 403.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 403.58,
+  "e": 403.8,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "foreign",
+  "s": 403.8,
+  "e": 404.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "automobile,",
+  "s": 404.04,
+  "e": 404.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "which",
+  "s": 404.7,
+  "e": 404.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "typically",
+  "s": 404.88,
+  "e": 405.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "contains",
+  "s": 405.3,
+  "e": 405.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "many",
+  "s": 405.82,
+  "e": 406.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "pieces",
+  "s": 406.12,
+  "e": 406.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 406.46,
+  "e": 406.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyrighted",
+  "s": 406.76,
+  "e": 407.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "software,",
+  "s": 407.56,
+  "e": 407.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "resell",
+  "s": 408.22,
+  "e": 408.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 408.7,
+  "e": 408.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "car",
+  "s": 408.9,
+  "e": 409.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "as",
+  "s": 409.1,
+  "e": 409.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "used?",
+  "s": 409.28,
+  "e": 409.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Whom",
+  "s": 410.02,
+  "e": 410.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "should",
+  "s": 410.24,
+  "e": 410.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they",
+  "s": 410.42,
+  "e": 410.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "contact",
+  "s": 410.62,
+  "e": 411.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 411.14,
+  "e": 411.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "get",
+  "s": 411.7,
+  "e": 411.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 411.88,
+  "e": 412.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "necessary",
+  "s": 412.06,
+  "e": 412.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "permissions?",
+  "s": 412.58,
+  "e": 413.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "There",
+  "s": 413.62,
+  "e": 414.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "may",
+  "s": 414.06,
+  "e": 414.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "be",
+  "s": 414.24,
+  "e": 414.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "answers",
+  "s": 414.52,
+  "e": 414.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 414.88,
+  "e": 415.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "these",
+  "s": 415.2,
+  "e": 415.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "problems,",
+  "s": 415.4,
+  "e": 415.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "but",
+  "s": 416.14,
+  "e": 416.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "there",
+  "s": 416.86,
+  "e": 417.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "does",
+  "s": 417.02,
+  "e": 417.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "seem",
+  "s": 417.22,
+  "e": 417.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 417.48,
+  "e": 417.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "us",
+  "s": 417.66,
+  "e": 417.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "too",
+  "s": 417.82,
+  "e": 418.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "many",
+  "s": 418.04,
+  "e": 418.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "linguistic",
+  "s": 418.28,
+  "e": 418.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 418.84,
+  "e": 419.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "other",
+  "s": 419.08,
+  "e": 419.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "hurdles",
+  "s": 419.36,
+  "e": 419.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "preventing",
+  "s": 419.74,
+  "e": 420.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 420.32,
+  "e": 420.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "adoption",
+  "s": 420.6,
+  "e": 421.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 421.06,
+  "e": 421.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "other",
+  "s": 421.6,
+  "e": 421.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "answers",
+  "s": 421.9,
+  "e": 422.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 422.44,
+  "e": 422.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "rely",
+  "s": 422.92,
+  "e": 423.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "upon",
+  "s": 423.28,
+  "e": 423.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "alternative",
+  "s": 423.68,
+  "e": 424.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "interpretive",
+  "s": 424.4,
+  "e": 425.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "solutions",
+  "s": 425.22,
+  "e": 425.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 425.66,
+  "e": 425.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "keep",
+  "s": 425.92,
+  "e": 426.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "these",
+  "s": 426.14,
+  "e": 426.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "problems",
+  "s": 426.4,
+  "e": 426.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "within",
+  "s": 426.88,
+  "e": 427.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "bounds.",
+  "s": 427.3,
+  "e": 427.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Nor",
+  "s": 428.2,
+  "e": 428.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "can",
+  "s": 428.9,
+  "e": 429.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "we",
+  "s": 429.14,
+  "e": 429.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "rely",
+  "s": 429.34,
+  "e": 429.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "simply",
+  "s": 429.7,
+  "e": 430.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "upon",
+  "s": 430.14,
+  "e": 430.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 430.48,
+  "e": 430.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "hope",
+  "s": 430.7,
+  "e": 430.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 430.94,
+  "e": 431.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyright",
+  "s": 431.46,
+  "e": 431.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "holders",
+  "s": 431.88,
+  "e": 432.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "would",
+  "s": 432.34,
+  "e": 432.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "not",
+  "s": 432.64,
+  "e": 432.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "enforce",
+  "s": 432.86,
+  "e": 433.34,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "their",
+  "s": 433.34,
+  "e": 433.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "rights.",
+  "s": 433.66,
+  "e": 434.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "To",
+  "s": 434.3,
+  "e": 434.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "rely",
+  "s": 434.9,
+  "e": 435.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "upon",
+  "s": 435.22,
+  "e": 435.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "widespread",
+  "s": 435.62,
+  "e": 436.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "noncompliance",
+  "s": 436.3,
+  "e": 437.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 437.28,
+  "e": 437.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "make",
+  "s": 437.62,
+  "e": 437.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 437.78,
+  "e": 438.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "law",
+  "s": 438.0,
+  "e": 438.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "workable",
+  "s": 438.18,
+  "e": 438.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "risks",
+  "s": 438.9,
+  "e": 439.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "undermining",
+  "s": 439.54,
+  "e": 440.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "habits",
+  "s": 440.24,
+  "e": 440.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "of",
+  "s": 440.74,
+  "e": 440.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "obedience,",
+  "s": 440.96,
+  "e": 441.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "thereby",
+  "s": 441.86,
+  "e": 442.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "threatening",
+  "s": 442.26,
+  "e": 442.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "respect",
+  "s": 442.82,
+  "e": 443.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "for",
+  "s": 443.38,
+  "e": 443.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 443.72,
+  "e": 443.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "copyright",
+  "s": 443.9,
+  "e": 444.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "law",
+  "s": 444.3,
+  "e": 444.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "itself.",
+  "s": 444.62,
+  "e": 445.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "For",
+  "s": 445.78,
+  "e": 446.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "these",
+  "s": 446.42,
+  "e": 446.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "reasons,",
+  "s": 446.7,
+  "e": 447.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 447.32,
+  "e": 447.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "others",
+  "s": 447.44,
+  "e": 447.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "set",
+  "s": 447.78,
+  "e": 448.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "forth",
+  "s": 448.06,
+  "e": 448.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 448.32,
+  "e": 448.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "our",
+  "s": 448.5,
+  "e": 448.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "opinion,",
+  "s": 448.68,
+  "e": 449.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "we",
+  "s": 449.42,
+  "e": 449.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "conclude",
+  "s": 449.7,
+  "e": 450.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 450.16,
+  "e": 450.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Petitioner",
+  "s": 450.42,
+  "e": 451.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Kertzang",
+  "s": 451.08,
+  "e": 451.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "has",
+  "s": 451.5,
+  "e": 451.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "correctly",
+  "s": 451.74,
+  "e": 452.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "interpreted",
+  "s": 452.28,
+  "e": 452.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 452.84,
+  "e": 453.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "statute",
+  "s": 453.1,
+  "e": 453.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 453.54,
+  "e": 454.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "we",
+  "s": 454.1,
+  "e": 454.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "set",
+  "s": 454.26,
+  "e": 454.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "aside",
+  "s": 454.48,
+  "e": 454.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 454.88,
+  "e": 455.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "lower",
+  "s": 455.12,
+  "e": 455.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "court's",
+  "s": 455.36,
+  "e": 455.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "decision",
+  "s": 455.84,
+  "e": 456.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 456.2,
+  "e": 456.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 456.4,
+  "e": 456.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "contrary.",
+  "s": 456.6,
+  "e": 457.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Justice",
+  "s": 457.96,
+  "e": 458.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Kagan",
+  "s": 458.36,
+  "e": 458.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "has",
+  "s": 458.74,
+  "e": 459.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "filed",
+  "s": 459.0,
+  "e": 459.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 459.32,
+  "e": 459.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "concurring",
+  "s": 459.52,
+  "e": 459.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "opinion",
+  "s": 459.94,
+  "e": 460.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 460.38,
+  "e": 460.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "which",
+  "s": 460.66,
+  "e": 460.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "she",
+  "s": 460.82,
+  "e": 460.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 460.96,
+  "e": 461.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "joined",
+  "s": 461.14,
+  "e": 461.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "by",
+  "s": 461.46,
+  "e": 461.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Justice",
+  "s": 461.76,
+  "e": 462.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Alito.",
+  "s": 462.16,
+  "e": 462.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "The",
+  "s": 463.42,
+  "e": 463.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "interpretive",
+  "s": 463.68,
+  "e": 464.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "question",
+  "s": 464.28,
+  "e": 464.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is,",
+  "s": 464.66,
+  "e": 465.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "as",
+  "s": 465.08,
+  "e": 465.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "I",
+  "s": 465.24,
+  "e": 465.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "have",
+  "s": 465.42,
+  "e": 465.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "said,",
+  "s": 465.6,
+  "e": 465.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 465.88,
+  "e": 466.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "difficult",
+  "s": 466.12,
+  "e": 466.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "one,",
+  "s": 466.52,
+  "e": 466.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 466.94,
+  "e": 467.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 467.36,
+  "e": 467.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "arguments",
+  "s": 467.56,
+  "e": 468.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "for",
+  "s": 468.02,
+  "e": 468.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 468.24,
+  "e": 468.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "contrary",
+  "s": 468.48,
+  "e": 468.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "interpretation",
+  "s": 468.94,
+  "e": 469.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "are",
+  "s": 469.76,
+  "e": 470.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "clearly",
+  "s": 470.02,
+  "e": 470.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "set",
+  "s": 470.4,
+  "e": 470.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "forth",
+  "s": 470.7,
+  "e": 471.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 471.08,
+  "e": 471.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 471.48,
+  "e": 471.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "dissenting",
+  "s": 471.62,
+  "e": 471.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "opinion",
+  "s": 471.98,
+  "e": 472.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "written",
+  "s": 472.46,
+  "e": 472.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "by",
+  "s": 472.72,
+  "e": 473.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Justice",
+  "s": 473.02,
+  "e": 473.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Ginsburg",
+  "s": 473.42,
+  "e": 474.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 474.04,
+  "e": 474.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "which",
+  "s": 474.42,
+  "e": 474.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "she",
+  "s": 474.6,
+  "e": 474.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 474.76,
+  "e": 474.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "joined",
+  "s": 474.94,
+  "e": 475.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "by",
+  "s": 475.3,
+  "e": 475.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Justice",
+  "s": 475.6,
+  "e": 476.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Kennedy",
+  "s": 476.02,
+  "e": 476.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 476.46,
+  "e": 476.96,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 476.96,
+  "e": 477.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "which",
+  "s": 477.06,
+  "e": 477.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Justice",
+  "s": 477.28,
+  "e": 477.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Scalia",
+  "s": 477.68,
+  "e": 478.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "joins",
+  "s": 478.04,
+  "e": 478.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "except",
+  "s": 478.54,
+  "e": 479.08,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "as",
+  "s": 479.08,
+  "e": 479.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 479.32,
+  "e": 479.48,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "parts",
+  "s": 479.48,
+  "e": 479.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "3",
+  "s": 479.76,
+  "e": 480.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 480.18,
+  "e": 480.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "5b",
+  "s": 480.66,
+  "e": 481.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "-1.",
+  "s": 481.42,
+  "e": 481.82,
+  "speaker": "JUSTICE BREYER"
+ }
+]

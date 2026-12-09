@@ -1,0 +1,592 @@
+{
+ "pdf_url_arg": null,
+ "mp3_url_arg": null,
+ "terms": [],
+ "mentions": null,
+ "laugh_rows": [],
+ "long_qs": null,
+ "long_n": 0,
+ "quote_rows": null,
+ "quotes": [],
+ "silence_db": -48.7,
+ "opening_start": 11.64,
+ "opening": [
+  [
+   11.64,
+   "MR. ROSENKRANZ",
+   "Thank you, Mr. Chief Justice, and may it please the Court: This case presents a stark choice between two plausible definitions of the phrase, \"lawfully made under this title.\" Our definition is the more consistent with the English language, and is the only definition that does not do mischief with the same use of that phrase each time it's repeated. Ours is the only one consistent with a 400-year common law history, and 65-year-old right that was in the statute through 1976, and consistent with the principle that Congress doesn't abolish those things without being clear. Ours gives the copyright owners much of what they asked for when they were seeking an importation provision, just not everything; whereas, Wiley's grants them rights far beyond anything that anyone could have imagined asking for back then. Ours --"
+  ],
+  [
+   70.84,
+   "JUSTICE GINSBURG",
+   "But your reading -- your reading is essentially, once a copy is sold anywhere, the copyright owner loses control of distribution everywhere. That is essentially your argument."
+  ],
+  [
+   88.52,
+   "MR. ROSENKRANZ",
+   "That is correct, Your Honor. And to put a finer point on it, ours is that \"lawfully made under this title\" means made wherever, in a way that satisfies U.S. copyright standards, made in accordance with --"
+  ],
+  [
+   103.06,
+   "JUSTICE GINSBURG",
+   "So -- but -- so this notion of sold anywhere, end of distribution rights everywhere, that has been called, I think, the universal exhaustion principle."
+  ],
+  [
+   122.68,
+   "MR. ROSENKRANZ",
+   "International exhaustion. Yes, Your Honor."
+  ],
+  [
+   124.18,
+   "JUSTICE GINSBURG",
+   "And we are told that no country has adopted that international exhaustion regime, that most countries adhere to the national exhaustion regime, which nobody is contesting here. That is, if it's manufactured in the United States and sold in the United States, that copy belongs to the person who purchased it, end of case. But if the exhaustion doctrine applies only nationally, then your argument is asking for something that runs against the regime that is accepted in most places."
+  ],
+  [
+   169.32,
+   "MR. ROSENKRANZ",
+   "Your Honor, I have a few answers to that. The first is it is not true that no country adopts national exhaustion. Congress adopted national exhaustion in sections 905 and 906 6 years after the statute was passed, as to microchips. But second, Wiley is making the point that there is now a norm. They say most States --"
+  ]
+ ],
+ "opinion": {
+  "case_url": "https://api.oyez.org/cases/2012/11-697",
+  "page_url": "https://www.oyez.org/cases/2012/11-697",
+  "found": true,
+  "count": 1,
+  "title": "Opinion Announcement - March 19, 2013",
+  "media_url": "https://api.oyez.org/case_media/opinion_announcement_audio/22985",
+  "mp3_url": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/2012/11-697/20130319o_11-697.delivery.mp3",
+  "duration": 484.1535,
+  "mp3_bytes": 2043110,
+  "asr_elapsed_s": 201.3,
+  "trimmed": 0,
+  "rewindowed": 0,
+  "gaps_filled": [],
+  "speaker_turns": 2,
+  "speakers_inferred": 0,
+  "oyez_agree": [
+   1058,
+   1119,
+   1116
+  ],
+  "diffs": [
+   [
+    4.6,
+    "Breyer.",
+    ""
+   ],
+   [
+    26.8,
+    "Soupap",
+    "Supap"
+   ],
+   [
+    29.52,
+    "was",
+    "is"
+   ],
+   [
+    68.52,
+    "sale",
+    "-- the first -- if you a first-sale,"
+   ],
+   [
+    79.2,
+    "a",
+    "the"
+   ],
+   [
+    85.84,
+    "the",
+    "a"
+   ],
+   [
+    136.18,
+    "",
+    "first law -- says that"
+   ],
+   [
+    144.86,
+    "end quote.",
+    ""
+   ],
+   [
+    149.44,
+    "",
+    "in"
+   ],
+   [
+    158.52,
+    "thus",
+    "does"
+   ],
+   [
+    177.58,
+    "that",
+    "but"
+   ],
+   [
+    183.06,
+    "Kurtzang",
+    "Kirtsaeng"
+   ],
+   [
+    187.22,
+    "Kurtzang's",
+    "Kirtsaeng's"
+   ],
+   [
+    203.9,
+    "Kurtzang's",
+    "Kirtsaeng's"
+   ],
+   [
+    214.02,
+    "distinguish",
+    "distinguished,"
+   ],
+   [
+    299.66,
+    "Cook",
+    "Coke"
+   ],
+   [
+    300.96,
+    "Lyttelton",
+    "Littleton"
+   ],
+   [
+    322.14,
+    "moveable",
+    "movable"
+   ],
+   [
+    326.72,
+    "in Bobbs",
+    "involves"
+   ],
+   [
+    338.76,
+    "Fourth,",
+    "Forth,"
+   ],
+   [
+    342.34,
+    "threatens",
+    "threatened"
+   ],
+   [
+    368.96,
+    "a",
+    "the"
+   ],
+   [
+    378.96,
+    "designs",
+    "design"
+   ],
+   [
+    383.5,
+    "face",
+    "faced"
+   ],
+   [
+    396.06,
+    "artists",
+    "artist"
+   ],
+   [
+    406.76,
+    "copyrighted",
+    "copyright and"
+   ],
+   [
+    416.86,
+    "there does",
+    "they're just"
+   ],
+   [
+    447.44,
+    "others",
+    "other"
+   ],
+   [
+    451.08,
+    "Kertzang",
+    "Kirtsaeng"
+   ],
+   [
+    459.32,
+    "a",
+    "the"
+   ],
+   [
+    465.42,
+    "have",
+    ""
+   ],
+   [
+    471.48,
+    "a",
+    "the"
+   ]
+  ],
+  "dropped": [],
+  "redone": [],
+  "words": 1119,
+  "opening": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "Justice Breyer has the opinion of the Court in two cases this morning."
+   ],
+   [
+    4.6,
+    "JUSTICE BREYER",
+    "Breyer. The first case is Kirtsaeng v. John Wiley, and the Respondent is John Wiley and Sons as a publisher of textbooks. It holds a copyright on certain textbooks that it publishes in the United States, but it's granted an Asian subsidiary the right to publish the same textbooks abroad. The Petitioner, Soupap Kirtsaeng, is a Thai national who was studying on a scholarship in the United States. He discovered that the Asian edition of his textbooks that Wiley had licensed was cheaper, and he had his friends in relations buy copies of that edition in Thailand, send them to him in the United States, and he resold them at a profit. Because of a copyright law provision called the first sale doctrine, if Kirtsaeng or anyone else had bought copies made in the United States, after he bought them, he would be free to resell them. The first sale doctrine provides that if you buy a first sale once the book is sold, that exhausts the copyright and the buyer is pretty much free, you or anybody else, to do what he wants with a copy that he's bought. But does that doctrine, which is in section 109 of the Copyright Act, does that doctrine apply when the copy was made not in the United States, but it was made abroad? That legal question is difficult. We held in a case called Quality King that the first sale doctrine is a defense in a copyright infringement suit that involved the importation of a book from abroad. And we further said it wasn't relevant whether the first sale took place domestically or abroad, but Quality King was a case where the copyrighted items were made in the United States, and they were sent abroad and somebody was trying to bring them back. But here the copies were made abroad. And that fact is important because section 109 of the copyright doctrine says that the first sale doctrine applies to copies, quote, lawfully made under this title, end quote. So what do those five words, lawfully made under this title, what do those five words mean? Should we interpret them geographically, holding that they apply, and thus the first sale doctrine applies, only to copies that have been made in the United States? That is what Wiley and the Solicitor General roughly argue. Or should we interpret the words nongeographically as applying to copies, whether made here or abroad, that have been made in accordance with the"
+   ]
+  ],
+  "full_text": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "Justice Breyer has the opinion of the Court in two cases this morning."
+   ],
+   [
+    4.6,
+    "JUSTICE BREYER",
+    "Breyer. The first case is Kirtsaeng v. John Wiley, and the Respondent is John Wiley and Sons as a publisher of textbooks. It holds a copyright on certain textbooks that it publishes in the United States, but it's granted an Asian subsidiary the right to publish the same textbooks abroad. The Petitioner, Soupap Kirtsaeng, is a Thai national who was studying on a scholarship in the United States. He discovered that the Asian edition of his textbooks that Wiley had licensed was cheaper, and he had his friends in relations buy copies of that edition in Thailand, send them to him in the United States, and he resold them at a profit. Because of a copyright law provision called the first sale doctrine, if Kirtsaeng or anyone else had bought copies made in the United States, after he bought them, he would be free to resell them. The first sale doctrine provides that if you buy a first sale once the book is sold, that exhausts the copyright and the buyer is pretty much free, you or anybody else, to do what he wants with a copy that he's bought. But does that doctrine, which is in section 109 of the Copyright Act, does that doctrine apply when the copy was made not in the United States, but it was made abroad? That legal question is difficult. We held in a case called Quality King that the first sale doctrine is a defense in a copyright infringement suit that involved the importation of a book from abroad. And we further said it wasn't relevant whether the first sale took place domestically or abroad, but Quality King was a case where the copyrighted items were made in the United States, and they were sent abroad and somebody was trying to bring them back. But here the copies were made abroad. And that fact is important because section 109 of the copyright doctrine says that the first sale doctrine applies to copies, quote, lawfully made under this title, end quote. So what do those five words, lawfully made under this title, what do those five words mean? Should we interpret them geographically, holding that they apply, and thus the first sale doctrine applies, only to copies that have been made in the United States? That is what Wiley and the Solicitor General roughly argue. Or should we interpret the words nongeographically as applying to copies, whether made here or abroad, that have been made in accordance with the Copyright's Act requirements? That is what Kurtzang argues. Ultimately, we conclude that Kurtzang's is the better interpretation. It is more consistent with the legislative intent that the Act reflects. Four sets of considerations lead us to this conclusion. First, we think the language leans at least slightly in Kurtzang's favor. As interpreted nongeographically, those five words, lawfully made under this title, basically distinguish lawfully made copies from pirated copies, protecting purchasers only when they, when what they buy has been lawfully made, according to the U .S. Copyright Act. The geographical interpretation, however, bristles with linguistic difficulties. Since the phrase says nothing about geography, Wiley, for example, must claim that it refers to where the Act applies and then add the Act does not apply to copies made abroad. It doesn't? Why not? At least linguistically speaking, a statute that imposes a tariff on rhododendrons grown in Nepal applies in some sense to those foreign rhododendrons from the day they first bud. Second, the context, including the history of the 1976 revisions to the Act, indicates that Congress used those five words in the statute not to prevent the doctrine from applying to sales abroad, but to achieve totally unrelated purposes. Third, we normally approach relevant statutory text with an assumption that Congress intended to codify, not to displace, a well-established common law doctrine. And the first sale doctrine is a historically venerable common law doctrine. About a century before the Framers wrote our Constitution, Lord Cook in his treatise on Lyttelton explained that the English common law had long embodied that doctrine. It reflected the commercial need not unnecessarily to interfere with competition and trade, as well as the practical difficulties that would have accompanied any judicial effort to trace what a purchaser of moveable goods was doing with them. In 1908, this Court in Bobbs-Merrill, a well-known copyright case, held that the copyright law embodied, in some sense, this doctrine. And of course, Congress codified the doctrine in 1909. Fourth, to accept the contrary geographical interpretation threatens serious copyright-related harm. Library associations tell us that they buy many thousands of books printed abroad. The libraries do not necessarily obtain permission to circulate those books in the United States after they buy them. How are they to find the copyright owners and obtain that permission? Should they stop circulating the books? Used book dealers tell us that for similar reasons a geographical interpretation threatens their trade. Retailers of billions of dollars' worth of imported merchandise, often with copyrighted labels, shapes, designs or instructions, tell us again for similar reasons that they face similar threats. Museums tell us that they may find it difficult to display 20th-century paintings on loan from foreign museums without also obtaining permission from the copyright holders, perhaps the artists or his heirs, who may be difficult to find. Can a student resell a used textbook bought abroad? Can a buyer of a foreign automobile, which typically contains many pieces of copyrighted software, resell the car as used? Whom should they contact to get the necessary permissions? There may be answers to these problems, but there does seem to us too many linguistic and other hurdles preventing the adoption of other answers to rely upon alternative interpretive solutions to keep these problems within bounds. Nor can we rely simply upon the hope that copyright holders would not enforce their rights. To rely upon widespread noncompliance to make the law workable risks undermining habits of obedience, thereby threatening respect for the copyright law itself. For these reasons, and others set forth in our opinion, we conclude that Petitioner Kertzang has correctly interpreted the statute and we set aside the lower court's decision to the contrary. Justice Kagan has filed a concurring opinion in which she is joined by Justice Alito. The interpretive question is, as I have said, a difficult one, and the arguments for a contrary interpretation are clearly set forth in a dissenting opinion written by Justice Ginsburg in which she is joined by Justice Kennedy and in which Justice Scalia joins except as to parts 3 and 5b-1."
+   ]
+  ],
+  "sentences": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "Justice Breyer has the opinion of the Court in two cases this morning."
+   ],
+   [
+    4.6,
+    "JUSTICE BREYER",
+    "Breyer."
+   ],
+   [
+    5.24,
+    "JUSTICE BREYER",
+    "The first case is Kirtsaeng v. John Wiley, and the Respondent is John Wiley and Sons as a publisher of textbooks."
+   ],
+   [
+    14.76,
+    "JUSTICE BREYER",
+    "It holds a copyright on certain textbooks that it publishes in the United States, but it's granted an Asian subsidiary the right to publish the same textbooks abroad."
+   ],
+   [
+    25.46,
+    "JUSTICE BREYER",
+    "The Petitioner, Soupap Kirtsaeng, is a Thai national who was studying on a scholarship in the United States."
+   ],
+   [
+    32.6,
+    "JUSTICE BREYER",
+    "He discovered that the Asian edition of his textbooks that Wiley had licensed was cheaper, and he had his friends in relations buy copies of that edition in Thailand, send them to him in the United States, and he resold them at a profit."
+   ],
+   [
+    49.12,
+    "JUSTICE BREYER",
+    "Because of a copyright law provision called the first sale doctrine, if Kirtsaeng or anyone else had bought copies made in the United States, after he bought them, he would be free to resell them."
+   ],
+   [
+    65.2,
+    "JUSTICE BREYER",
+    "The first sale doctrine provides that if you buy a first sale once the book is sold, that exhausts the copyright and the buyer is pretty much free, you or anybody else, to do what he wants with a copy that he's bought."
+   ],
+   [
+    81.02,
+    "JUSTICE BREYER",
+    "But does that doctrine, which is in section 109 of the Copyright Act, does that doctrine apply when the copy was made not in the United States, but it was made abroad?"
+   ],
+   [
+    94.98,
+    "JUSTICE BREYER",
+    "That legal question is difficult."
+   ],
+   [
+    97.86,
+    "JUSTICE BREYER",
+    "We held in a case called Quality King that the first sale doctrine is a defense in a copyright infringement suit that involved the importation of a book from abroad."
+   ],
+   [
+    110.44,
+    "JUSTICE BREYER",
+    "And we further said it wasn't relevant whether the first sale took place domestically or abroad, but Quality King was a case where the copyrighted items were made in the United States, and they were sent abroad and somebody was trying to bring them back."
+   ],
+   [
+    128.46,
+    "JUSTICE BREYER",
+    "But here the copies were made abroad."
+   ],
+   [
+    130.64,
+    "JUSTICE BREYER",
+    "And that fact is important because section 109 of the copyright doctrine says that the first sale doctrine applies to copies, quote, lawfully made under this title, end quote."
+   ],
+   [
+    146.52,
+    "JUSTICE BREYER",
+    "So what do those five words, lawfully made under this title, what do those five words mean?"
+   ],
+   [
+    153.22,
+    "JUSTICE BREYER",
+    "Should we interpret them geographically, holding that they apply, and thus the first sale doctrine applies, only to copies that have been made in the United States?"
+   ],
+   [
+    164.26,
+    "JUSTICE BREYER",
+    "That is what Wiley and the Solicitor General roughly argue."
+   ],
+   [
+    169.44,
+    "JUSTICE BREYER",
+    "Or should we interpret the words nongeographically as applying to copies, whether made here or abroad, that have been made in accordance with the Copyright's Act requirements?"
+   ],
+   [
+    181.96,
+    "JUSTICE BREYER",
+    "That is what Kurtzang argues."
+   ],
+   [
+    184.62,
+    "JUSTICE BREYER",
+    "Ultimately, we conclude that Kurtzang's is the better interpretation."
+   ],
+   [
+    189.66,
+    "JUSTICE BREYER",
+    "It is more consistent with the legislative intent that the Act reflects."
+   ],
+   [
+    195.68,
+    "JUSTICE BREYER",
+    "Four sets of considerations lead us to this conclusion."
+   ],
+   [
+    200.1,
+    "JUSTICE BREYER",
+    "First, we think the language leans at least slightly in Kurtzang's favor."
+   ],
+   [
+    205.36,
+    "JUSTICE BREYER",
+    "As interpreted nongeographically, those five words, lawfully made under this title, basically distinguish lawfully made copies from pirated copies, protecting purchasers only when they, when what they buy has been lawfully made, according to the U .S."
+   ],
+   [
+    225.26,
+    "JUSTICE BREYER",
+    "Copyright Act."
+   ],
+   [
+    226.58,
+    "JUSTICE BREYER",
+    "The geographical interpretation, however, bristles with linguistic difficulties."
+   ],
+   [
+    232.4,
+    "JUSTICE BREYER",
+    "Since the phrase says nothing about geography, Wiley, for example, must claim that it refers to where the Act applies and then add the Act does not apply to copies made abroad."
+   ],
+   [
+    243.78,
+    "JUSTICE BREYER",
+    "It doesn't?"
+   ],
+   [
+    244.94,
+    "JUSTICE BREYER",
+    "Why not?"
+   ],
+   [
+    246.08,
+    "JUSTICE BREYER",
+    "At least linguistically speaking, a statute that imposes a tariff on rhododendrons grown in Nepal applies in some sense to those foreign rhododendrons from the day they first bud."
+   ],
+   [
+    259.84,
+    "JUSTICE BREYER",
+    "Second, the context, including the history of the 1976 revisions to the Act, indicates that Congress used those five words in the statute not to prevent the doctrine from applying to sales abroad, but to achieve totally unrelated purposes."
+   ],
+   [
+    277.3,
+    "JUSTICE BREYER",
+    "Third, we normally approach relevant statutory text with an assumption that Congress intended to codify, not to displace, a well-established common law doctrine."
+   ],
+   [
+    289.06,
+    "JUSTICE BREYER",
+    "And the first sale doctrine is a historically venerable common law doctrine."
+   ],
+   [
+    295.18,
+    "JUSTICE BREYER",
+    "About a century before the Framers wrote our Constitution, Lord Cook in his treatise on Lyttelton explained that the English common law had long embodied that doctrine."
+   ],
+   [
+    307.4,
+    "JUSTICE BREYER",
+    "It reflected the commercial need not unnecessarily to interfere with competition and trade, as well as the practical difficulties that would have accompanied any judicial effort to trace what a purchaser of moveable goods was doing with them."
+   ],
+   [
+    325.0,
+    "JUSTICE BREYER",
+    "In 1908, this Court in Bobbs-Merrill, a well-known copyright case, held that the copyright law embodied, in some sense, this doctrine."
+   ],
+   [
+    333.38,
+    "JUSTICE BREYER",
+    "And of course, Congress codified the doctrine in 1909."
+   ],
+   [
+    338.76,
+    "JUSTICE BREYER",
+    "Fourth, to accept the contrary geographical interpretation threatens serious copyright-related harm."
+   ],
+   [
+    346.1,
+    "JUSTICE BREYER",
+    "Library associations tell us that they buy many thousands of books printed abroad."
+   ],
+   [
+    351.98,
+    "JUSTICE BREYER",
+    "The libraries do not necessarily obtain permission to circulate those books in the United States after they buy them."
+   ],
+   [
+    358.2,
+    "JUSTICE BREYER",
+    "How are they to find the copyright owners and obtain that permission?"
+   ],
+   [
+    363.24,
+    "JUSTICE BREYER",
+    "Should they stop circulating the books?"
+   ],
+   [
+    366.2,
+    "JUSTICE BREYER",
+    "Used book dealers tell us that for similar reasons a geographical interpretation threatens their trade."
+   ],
+   [
+    373.06,
+    "JUSTICE BREYER",
+    "Retailers of billions of dollars' worth of imported merchandise, often with copyrighted labels, shapes, designs or instructions, tell us again for similar reasons that they face similar threats."
+   ],
+   [
+    385.9,
+    "JUSTICE BREYER",
+    "Museums tell us that they may find it difficult to display 20th-century paintings on loan from foreign museums without also obtaining permission from the copyright holders, perhaps the artists or his heirs, who may be difficult to find."
+   ],
+   [
+    399.6,
+    "JUSTICE BREYER",
+    "Can a student resell a used textbook bought abroad?"
+   ],
+   [
+    402.8,
+    "JUSTICE BREYER",
+    "Can a buyer of a foreign automobile, which typically contains many pieces of copyrighted software, resell the car as used?"
+   ],
+   [
+    410.02,
+    "JUSTICE BREYER",
+    "Whom should they contact to get the necessary permissions?"
+   ],
+   [
+    413.62,
+    "JUSTICE BREYER",
+    "There may be answers to these problems, but there does seem to us too many linguistic and other hurdles preventing the adoption of other answers to rely upon alternative interpretive solutions to keep these problems within bounds."
+   ],
+   [
+    428.2,
+    "JUSTICE BREYER",
+    "Nor can we rely simply upon the hope that copyright holders would not enforce their rights."
+   ],
+   [
+    434.3,
+    "JUSTICE BREYER",
+    "To rely upon widespread noncompliance to make the law workable risks undermining habits of obedience, thereby threatening respect for the copyright law itself."
+   ],
+   [
+    445.78,
+    "JUSTICE BREYER",
+    "For these reasons, and others set forth in our opinion, we conclude that Petitioner Kertzang has correctly interpreted the statute and we set aside the lower court's decision to the contrary."
+   ],
+   [
+    457.96,
+    "JUSTICE BREYER",
+    "Justice Kagan has filed a concurring opinion in which she is joined by Justice Alito."
+   ],
+   [
+    463.42,
+    "JUSTICE BREYER",
+    "The interpretive question is, as I have said, a difficult one, and the arguments for a contrary interpretation are clearly set forth in a dissenting opinion written by Justice Ginsburg in which she is joined by Justice Kennedy and in which Justice Scalia joins except as to parts 3 and 5b-1."
+   ]
+  ],
+  "lines": [
+   [
+    "CHIEF JUSTICE ROBERTS",
+    0.0,
+    3.5,
+    13
+   ],
+   [
+    "JUSTICE BREYER",
+    4.6,
+    481.82,
+    1100
+   ]
+  ],
+  "checks": {
+   "order_bad": 0,
+   "long_bad": []
+  },
+  "show_full": false,
+  "mention_terms": [],
+  "mentions": null
+ },
+ "case": "11-697",
+ "year": "2012",
+ "page_url": "https://www.supremecourt.gov/oral_arguments/audio/2012/11-697",
+ "mp3_url": "https://www.supremecourt.gov/media/audio/mp3files/11-697.mp3",
+ "pdf_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2012/11-697.pdf",
+ "model": "medium.en",
+ "duration": 3642.77551,
+ "asr_elapsed_s": 1936.7,
+ "asr_words": 8867,
+ "official_words": 8933,
+ "matched": 8486,
+ "shared": 7,
+ "clamped": 0,
+ "trimmed": 22,
+ "rewindowed": 0,
+ "match_rate": 94.99608194335609,
+ "turns": 188,
+ "laugh_markers": 0,
+ "mp3_bytes": 29142457,
+ "pauses": 284,
+ "checks": {
+  "time_order": {
+   "ok": true,
+   "detail": "0 words start before the previous word; 0 words end before they start"
+  },
+  "max_duration": {
+   "ok": true,
+   "detail": "0 words longer than 3 s outside laugh positions",
+   "examples": [],
+   "numbers": []
+  },
+  "short_words": 240,
+  "match_rate": {
+   "ok": true,
+   "detail": "95.00% (threshold 85%)"
+  }
+ },
+ "generated": "2026-12-09"
+}
