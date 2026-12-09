@@ -1,0 +1,3608 @@
+[
+ {
+  "w": "We're",
+  "s": 0.0,
+  "e": 0.48,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "here",
+  "s": 0.48,
+  "e": 0.68,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "because",
+  "s": 0.68,
+  "e": 1.04,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Mr.",
+  "s": 1.04,
+  "e": 1.42,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Lucas's",
+  "s": 1.66,
+  "e": 1.94,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "land",
+  "s": 1.94,
+  "e": 2.22,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "has",
+  "s": 2.22,
+  "e": 2.46,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "been",
+  "s": 2.46,
+  "e": 2.7,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "taken",
+  "s": 2.7,
+  "e": 2.96,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "without",
+  "s": 2.96,
+  "e": 3.42,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "just",
+  "s": 3.42,
+  "e": 4.54,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "compensation",
+  "s": 4.54,
+  "e": 5.26,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "being",
+  "s": 5.26,
+  "e": 5.72,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "paid.",
+  "s": 5.72,
+  "e": 6.2,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "The",
+  "s": 7.48,
+  "e": 7.54,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "guiding",
+  "s": 7.54,
+  "e": 7.82,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "principle",
+  "s": 7.82,
+  "e": 8.3,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "in",
+  "s": 8.3,
+  "e": 8.48,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "a",
+  "s": 8.48,
+  "e": 8.62,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "case",
+  "s": 8.62,
+  "e": 8.8,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "like",
+  "s": 8.8,
+  "e": 9.08,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "this",
+  "s": 9.08,
+  "e": 9.4,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "seems",
+  "s": 9.4,
+  "e": 9.74,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "to",
+  "s": 9.74,
+  "e": 9.96,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "rest",
+  "s": 9.96,
+  "e": 10.26,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "on",
+  "s": 10.26,
+  "e": 10.44,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "a",
+  "s": 10.44,
+  "e": 10.6,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "determination",
+  "s": 10.6,
+  "e": 11.2,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "when",
+  "s": 11.2,
+  "e": 11.58,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "justice",
+  "s": 11.58,
+  "e": 11.98,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "and",
+  "s": 11.98,
+  "e": 12.36,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "fairness",
+  "s": 12.36,
+  "e": 12.86,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "require",
+  "s": 12.86,
+  "e": 13.86,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 13.86,
+  "e": 14.1,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 14.1,
+  "e": 14.28,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "economic",
+  "s": 14.28,
+  "e": 14.74,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "injuries",
+  "s": 14.74,
+  "e": 15.24,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "caused",
+  "s": 15.24,
+  "e": 15.62,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "by",
+  "s": 15.62,
+  "e": 15.9,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "public",
+  "s": 15.9,
+  "e": 16.32,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "action",
+  "s": 16.32,
+  "e": 16.8,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "should",
+  "s": 16.8,
+  "e": 17.7,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "be",
+  "s": 17.7,
+  "e": 17.88,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "borne",
+  "s": 17.88,
+  "e": 18.2,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "by",
+  "s": 18.2,
+  "e": 18.5,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 18.5,
+  "e": 18.7,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "many",
+  "s": 18.7,
+  "e": 18.94,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "rather",
+  "s": 18.94,
+  "e": 19.26,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "than",
+  "s": 19.26,
+  "e": 19.52,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 19.52,
+  "e": 19.66,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "few.",
+  "s": 19.66,
+  "e": 19.94,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Or,",
+  "s": 20.76,
+  "e": 21.12,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "as",
+  "s": 21.64,
+  "e": 21.92,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Justice",
+  "s": 21.92,
+  "e": 22.26,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Holmes",
+  "s": 22.26,
+  "e": 22.52,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "said,",
+  "s": 22.52,
+  "e": 22.96,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "when",
+  "s": 23.08,
+  "e": 23.22,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "has",
+  "s": 23.22,
+  "e": 23.46,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "a",
+  "s": 23.46,
+  "e": 23.64,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "regulation",
+  "s": 23.64,
+  "e": 24.2,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "gone",
+  "s": 24.2,
+  "e": 24.6,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "too",
+  "s": 24.6,
+  "e": 24.94,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "far?",
+  "s": 24.94,
+  "e": 25.34,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Our",
+  "s": 25.34,
+  "e": 26.04,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "position",
+  "s": 26.04,
+  "e": 26.46,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "is",
+  "s": 26.46,
+  "e": 26.68,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "simple.",
+  "s": 26.68,
+  "e": 27.02,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "When",
+  "s": 27.92,
+  "e": 28.18,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Mr.",
+  "s": 28.18,
+  "e": 28.5,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Lucas",
+  "s": 28.76,
+  "e": 28.76,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "was",
+  "s": 28.76,
+  "e": 29.12,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "denied",
+  "s": 29.12,
+  "e": 29.46,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "all",
+  "s": 29.46,
+  "e": 29.9,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "economically",
+  "s": 29.9,
+  "e": 30.6,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "viable",
+  "s": 30.6,
+  "e": 31.1,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "uses",
+  "s": 31.1,
+  "e": 31.5,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "of",
+  "s": 31.5,
+  "e": 31.72,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "his",
+  "s": 31.72,
+  "e": 31.92,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "land,",
+  "s": 31.92,
+  "e": 32.3,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "these",
+  "s": 33.1,
+  "e": 33.38,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "basic",
+  "s": 33.38,
+  "e": 33.84,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "principles",
+  "s": 33.84,
+  "e": 34.34,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "demand",
+  "s": 34.34,
+  "e": 34.84,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 34.84,
+  "e": 35.08,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Mr.",
+  "s": 35.08,
+  "e": 35.4,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Lucas",
+  "s": 35.82,
+  "e": 35.82,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "be",
+  "s": 35.82,
+  "e": 36.46,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "paid",
+  "s": 36.46,
+  "e": 36.76,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "just",
+  "s": 36.76,
+  "e": 37.02,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "compensation",
+  "s": 37.02,
+  "e": 37.84,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "for",
+  "s": 37.84,
+  "e": 38.2,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 38.2,
+  "e": 38.44,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "taking.",
+  "s": 38.44,
+  "e": 38.84,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Mr.",
+  "s": 39.24,
+  "e": 39.5,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "Lewis,",
+  "s": 39.5,
+  "e": 39.7,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "is",
+  "s": 39.8,
+  "e": 39.9,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "it",
+  "s": 39.9,
+  "e": 40.08,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "perfectly",
+  "s": 40.08,
+  "e": 40.52,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "clear",
+  "s": 40.52,
+  "e": 41.06,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "from",
+  "s": 41.06,
+  "e": 41.68,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "the",
+  "s": 41.68,
+  "e": 41.88,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "opinion",
+  "s": 41.88,
+  "e": 42.22,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "of",
+  "s": 42.22,
+  "e": 42.42,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "the",
+  "s": 42.42,
+  "e": 42.6,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "majority",
+  "s": 42.6,
+  "e": 43.04,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "in",
+  "s": 43.04,
+  "e": 43.26,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "the",
+  "s": 43.26,
+  "e": 43.42,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "Supreme",
+  "s": 43.42,
+  "e": 43.68,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "Court",
+  "s": 43.68,
+  "e": 43.86,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "of",
+  "s": 43.86,
+  "e": 44.08,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "South",
+  "s": 44.08,
+  "e": 44.3,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "Carolina",
+  "s": 44.3,
+  "e": 44.72,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "that",
+  "s": 44.72,
+  "e": 45.28,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "they",
+  "s": 45.28,
+  "e": 45.54,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "accepted",
+  "s": 45.54,
+  "e": 46.12,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "the",
+  "s": 46.12,
+  "e": 46.38,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "hypothesis",
+  "s": 46.38,
+  "e": 47.04,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "that",
+  "s": 47.04,
+  "e": 47.3,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "he",
+  "s": 47.3,
+  "e": 47.44,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "was",
+  "s": 47.44,
+  "e": 47.64,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "denied",
+  "s": 47.64,
+  "e": 48.04,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "all",
+  "s": 48.04,
+  "e": 48.42,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "economically",
+  "s": 48.42,
+  "e": 49.16,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "viable",
+  "s": 49.16,
+  "e": 49.68,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "use",
+  "s": 49.68,
+  "e": 50.04,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "of",
+  "s": 50.04,
+  "e": 50.18,
+  "speaker": "CHIEF JUSTICE REHNQUIST"
+ },
+ {
+  "w": "his",
+  "s": 50.18,
+  "e": 50.36,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "land?",
+  "s": 50.36,
+  "e": 50.44,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Yes,",
+  "s": 50.44,
+  "e": 50.64,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "sir.",
+  "s": 50.78,
+  "e": 50.94,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "So",
+  "s": 51.98,
+  "e": 52.38,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "you",
+  "s": 52.38,
+  "e": 52.54,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "feel",
+  "s": 52.54,
+  "e": 52.82,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "it",
+  "s": 52.82,
+  "e": 52.94,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "was",
+  "s": 52.94,
+  "e": 53.12,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "completely",
+  "s": 53.12,
+  "e": 53.58,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "worthless?",
+  "s": 53.58,
+  "e": 54.62,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "Yes,",
+  "s": 56.04,
+  "e": 56.16,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "sir.",
+  "s": 56.28,
+  "e": 56.44,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Would",
+  "s": 56.68,
+  "e": 56.88,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "you",
+  "s": 56.88,
+  "e": 57.0,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "be",
+  "s": 57.0,
+  "e": 57.16,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "willing",
+  "s": 57.16,
+  "e": 57.38,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "to",
+  "s": 57.38,
+  "e": 57.56,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "give",
+  "s": 57.56,
+  "e": 57.66,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "it",
+  "s": 57.66,
+  "e": 57.8,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "to",
+  "s": 57.8,
+  "e": 57.9,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "me?",
+  "s": 57.9,
+  "e": 58.1,
+  "speaker": "JUSTICE BLACKMUN"
+ },
+ {
+  "w": "I",
+  "s": 59.18,
+  "e": 59.28,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "don't",
+  "s": 59.28,
+  "e": 59.48,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "own",
+  "s": 59.48,
+  "e": 59.68,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "it,",
+  "s": 59.68,
+  "e": 59.8,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "but",
+  "s": 59.88,
+  "e": 59.92,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "if",
+  "s": 59.92,
+  "e": 60.32,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "with",
+  "s": 60.32,
+  "e": 60.54,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 60.54,
+  "e": 60.7,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "taxes",
+  "s": 60.7,
+  "e": 61.04,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "they're",
+  "s": 61.04,
+  "e": 61.38,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "owed",
+  "s": 61.38,
+  "e": 61.48,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "on",
+  "s": 61.48,
+  "e": 61.64,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "it,",
+  "s": 61.64,
+  "e": 61.78,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "I",
+  "s": 61.8,
+  "e": 61.88,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "would",
+  "s": 61.88,
+  "e": 62.02,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "be",
+  "s": 62.02,
+  "e": 62.14,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "willing",
+  "s": 62.14,
+  "e": 62.36,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "to",
+  "s": 62.36,
+  "e": 62.52,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "give",
+  "s": 62.52,
+  "e": 62.66,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "it",
+  "s": 62.66,
+  "e": 62.8,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "to",
+  "s": 62.8,
+  "e": 62.94,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "you.",
+  "s": 62.94,
+  "e": 63.12,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Yes,",
+  "s": 63.26,
+  "e": 63.32,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "sir.",
+  "s": 63.42,
+  "e": 63.94,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "(Laughter.)",
+  "s": 64.1,
+  "e": 66.3,
+  "speaker": "(ROOM)"
+ },
+ {
+  "w": "On",
+  "s": 69.68,
+  "e": 70.08,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "the",
+  "s": 70.08,
+  "e": 70.48,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "subject",
+  "s": 70.48,
+  "e": 70.78,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "of",
+  "s": 70.78,
+  "e": 71.02,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "concessions,",
+  "s": 71.02,
+  "e": 71.56,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "do",
+  "s": 72.66,
+  "e": 72.66,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "you",
+  "s": 72.66,
+  "e": 73.08,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "or",
+  "s": 73.08,
+  "e": 73.42,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "did",
+  "s": 73.42,
+  "e": 73.62,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "you",
+  "s": 73.62,
+  "e": 73.8,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "concede",
+  "s": 73.8,
+  "e": 74.38,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "that",
+  "s": 75.25,
+  "e": 75.98,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "the",
+  "s": 75.98,
+  "e": 76.4,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "discouraging",
+  "s": 76.4,
+  "e": 77.44,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "construction,",
+  "s": 77.44,
+  "e": 78.08,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "and",
+  "s": 78.08,
+  "e": 78.2,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "I'm",
+  "s": 78.2,
+  "e": 78.64,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "referring,",
+  "s": 78.64,
+  "e": 78.96,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "by",
+  "s": 79.12,
+  "e": 79.18,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "the",
+  "s": 79.18,
+  "e": 79.3,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "way,",
+  "s": 79.3,
+  "e": 79.42,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "to",
+  "s": 79.46,
+  "e": 79.54,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "the",
+  "s": 79.54,
+  "e": 79.74,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "findings",
+  "s": 79.74,
+  "e": 79.98,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "set",
+  "s": 79.98,
+  "e": 80.24,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "out",
+  "s": 80.24,
+  "e": 80.5,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "on",
+  "s": 80.5,
+  "e": 80.74,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "page",
+  "s": 80.74,
+  "e": 80.96,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "16",
+  "s": 80.96,
+  "e": 81.4,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "of",
+  "s": 81.4,
+  "e": 81.62,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "the",
+  "s": 81.62,
+  "e": 81.76,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "Red",
+  "s": 81.76,
+  "e": 81.9,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "Brief,",
+  "s": 81.9,
+  "e": 82.24,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "that",
+  "s": 83.62,
+  "e": 83.7,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "discouraging",
+  "s": 83.7,
+  "e": 84.18,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "the",
+  "s": 84.18,
+  "e": 84.44,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "construction",
+  "s": 84.44,
+  "e": 84.94,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "near",
+  "s": 84.94,
+  "e": 86.32,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "the",
+  "s": 86.32,
+  "e": 86.78,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "Veatch",
+  "s": 86.78,
+  "e": 86.88,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "Dune",
+  "s": 86.88,
+  "e": 87.08,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "area",
+  "s": 87.08,
+  "e": 87.36,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "is",
+  "s": 87.36,
+  "e": 87.74,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "necessary",
+  "s": 87.74,
+  "e": 88.3,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "to",
+  "s": 88.3,
+  "e": 88.54,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "prevent",
+  "s": 88.54,
+  "e": 89.42,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "a",
+  "s": 89.42,
+  "e": 89.66,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "great",
+  "s": 89.66,
+  "e": 89.92,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "public",
+  "s": 89.92,
+  "e": 90.3,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "harm?",
+  "s": 90.3,
+  "e": 90.7,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "No,",
+  "s": 90.78,
+  "e": 91.0,
+  "speaker": "JUSTICE SOUTER"
+ },
+ {
+  "w": "sir,",
+  "s": 91.16,
+  "e": 91.22,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "we",
+  "s": 91.46,
+  "e": 91.62,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "did",
+  "s": 91.62,
+  "e": 91.76,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "not",
+  "s": 91.76,
+  "e": 92.0,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "concede",
+  "s": 92.0,
+  "e": 92.44,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that.",
+  "s": 92.44,
+  "e": 92.76,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "We",
+  "s": 93.26,
+  "e": 93.38,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "conceded",
+  "s": 93.38,
+  "e": 93.94,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 93.94,
+  "e": 94.26,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 94.26,
+  "e": 94.5,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "regulation",
+  "s": 94.5,
+  "e": 95.14,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "was",
+  "s": 95.14,
+  "e": 96.64,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "a",
+  "s": 96.64,
+  "e": 97.02,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "regulation",
+  "s": 97.02,
+  "e": 97.62,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 97.62,
+  "e": 97.86,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "substantially",
+  "s": 97.86,
+  "e": 98.58,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "advanced",
+  "s": 98.58,
+  "e": 99.12,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "legitimate",
+  "s": 99.12,
+  "e": 99.68,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "State",
+  "s": 99.68,
+  "e": 100.18,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "interests.",
+  "s": 100.18,
+  "e": 100.68,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "That's",
+  "s": 101.24,
+  "e": 101.54,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "all",
+  "s": 101.54,
+  "e": 101.7,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "we",
+  "s": 101.7,
+  "e": 101.86,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "did.",
+  "s": 101.86,
+  "e": 102.02,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "We",
+  "s": 102.02,
+  "e": 102.22,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "did",
+  "s": 102.22,
+  "e": 102.4,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "not",
+  "s": 102.4,
+  "e": 102.66,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "challenge",
+  "s": 102.66,
+  "e": 103.18,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 103.18,
+  "e": 103.44,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "regulation",
+  "s": 103.44,
+  "e": 104.04,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "on",
+  "s": 104.04,
+  "e": 104.3,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 104.3,
+  "e": 104.58,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "first",
+  "s": 104.58,
+  "e": 104.84,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "prong",
+  "s": 104.84,
+  "e": 105.34,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "of",
+  "s": 105.34,
+  "e": 106.14,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 106.14,
+  "e": 106.48,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Tiburon",
+  "s": 106.48,
+  "e": 107.94,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "or",
+  "s": 107.94,
+  "e": 108.22,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Agan's",
+  "s": 108.22,
+  "e": 108.7,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "test.",
+  "s": 108.7,
+  "e": 108.92,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "We",
+  "s": 109.12,
+  "e": 109.22,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "just",
+  "s": 109.22,
+  "e": 109.44,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "said",
+  "s": 109.44,
+  "e": 109.7,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 109.7,
+  "e": 109.88,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "we",
+  "s": 109.88,
+  "e": 110.02,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "were",
+  "s": 110.02,
+  "e": 110.16,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "not",
+  "s": 110.16,
+  "e": 110.36,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "going",
+  "s": 110.36,
+  "e": 110.62,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "to",
+  "s": 110.62,
+  "e": 110.88,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "challenge",
+  "s": 110.88,
+  "e": 111.24,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that,",
+  "s": 111.24,
+  "e": 111.64,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 111.94,
+  "e": 112.08,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "we",
+  "s": 112.08,
+  "e": 112.26,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "were",
+  "s": 112.26,
+  "e": 112.42,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "going",
+  "s": 112.42,
+  "e": 112.64,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "to",
+  "s": 112.64,
+  "e": 112.88,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "say,",
+  "s": 112.88,
+  "e": 113.16,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "and",
+  "s": 113.46,
+  "e": 113.56,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "as",
+  "s": 113.56,
+  "e": 113.76,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "we",
+  "s": 113.76,
+  "e": 113.98,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "did",
+  "s": 113.98,
+  "e": 114.18,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "prove,",
+  "s": 114.18,
+  "e": 114.6,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 115.02,
+  "e": 115.12,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "all",
+  "s": 115.12,
+  "e": 115.4,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "economically",
+  "s": 115.4,
+  "e": 116.04,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "viable",
+  "s": 116.04,
+  "e": 116.44,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "uses",
+  "s": 116.44,
+  "e": 116.82,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "of",
+  "s": 116.82,
+  "e": 117.06,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 117.06,
+  "e": 117.2,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "land",
+  "s": 117.2,
+  "e": 117.4,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "were",
+  "s": 117.4,
+  "e": 117.6,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "gone.",
+  "s": 117.6,
+  "e": 117.96,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Does",
+  "s": 119.3,
+  "e": 119.38,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "that",
+  "s": 119.38,
+  "e": 119.66,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "always",
+  "s": 119.66,
+  "e": 120.02,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "require,",
+  "s": 120.02,
+  "e": 120.56,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "in",
+  "s": 120.84,
+  "e": 120.9,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "your",
+  "s": 120.9,
+  "e": 121.08,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "view,",
+  "s": 121.08,
+  "e": 121.46,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "the",
+  "s": 122.12,
+  "e": 124.78,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "payment",
+  "s": 124.78,
+  "e": 125.08,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "of",
+  "s": 125.08,
+  "e": 125.32,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "compensation",
+  "s": 125.32,
+  "e": 125.92,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "if",
+  "s": 125.92,
+  "e": 126.9,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "all",
+  "s": 126.9,
+  "e": 127.24,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "economically",
+  "s": 127.24,
+  "e": 127.9,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "viable",
+  "s": 127.9,
+  "e": 128.36,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "use",
+  "s": 128.36,
+  "e": 129.5,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "of",
+  "s": 129.5,
+  "e": 129.74,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "the",
+  "s": 129.74,
+  "e": 129.86,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "land",
+  "s": 129.86,
+  "e": 130.02,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "is",
+  "s": 130.02,
+  "e": 130.18,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "gone?",
+  "s": 130.18,
+  "e": 130.52,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "Or",
+  "s": 130.52,
+  "e": 131.18,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "is",
+  "s": 131.18,
+  "e": 131.44,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "that",
+  "s": 131.44,
+  "e": 131.82,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "not",
+  "s": 131.82,
+  "e": 133.32,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "applicable",
+  "s": 133.32,
+  "e": 133.8,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "if",
+  "s": 133.8,
+  "e": 134.12,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "there's",
+  "s": 134.12,
+  "e": 134.34,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "a",
+  "s": 134.34,
+  "e": 134.46,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "nuisance?",
+  "s": 134.46,
+  "e": 134.72,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "I",
+  "s": 136.92,
+  "e": 136.92,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "think",
+  "s": 136.92,
+  "e": 137.4,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "it",
+  "s": 137.4,
+  "e": 137.54,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "is",
+  "s": 137.54,
+  "e": 137.74,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "always",
+  "s": 137.74,
+  "e": 138.12,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "applicable,",
+  "s": 138.12,
+  "e": 138.72,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "and",
+  "s": 139.0,
+  "e": 139.06,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "I",
+  "s": 139.06,
+  "e": 139.16,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "don't",
+  "s": 139.16,
+  "e": 139.36,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "think",
+  "s": 139.36,
+  "e": 139.58,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that...",
+  "s": 139.58,
+  "e": 140.28,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Even",
+  "s": 140.28,
+  "e": 140.48,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "if",
+  "s": 140.48,
+  "e": 140.66,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "this",
+  "s": 140.66,
+  "e": 140.82,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "were",
+  "s": 140.82,
+  "e": 141.08,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "a",
+  "s": 141.08,
+  "e": 141.24,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "nuisance,",
+  "s": 141.24,
+  "e": 141.56,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "compensation",
+  "s": 142.32,
+  "e": 143.06,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "would",
+  "s": 143.06,
+  "e": 143.34,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "be",
+  "s": 143.34,
+  "e": 143.48,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "required",
+  "s": 143.48,
+  "e": 143.98,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "if",
+  "s": 143.98,
+  "e": 144.66,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "the",
+  "s": 144.66,
+  "e": 146.14,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "restriction",
+  "s": 146.14,
+  "e": 146.5,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "on",
+  "s": 146.5,
+  "e": 146.68,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "the",
+  "s": 146.68,
+  "e": 146.8,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "land",
+  "s": 146.8,
+  "e": 147.0,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "took",
+  "s": 147.0,
+  "e": 147.22,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "away",
+  "s": 147.22,
+  "e": 147.52,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "all",
+  "s": 147.52,
+  "e": 147.92,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "of",
+  "s": 147.92,
+  "e": 148.14,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "its",
+  "s": 148.14,
+  "e": 148.32,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "economic",
+  "s": 148.32,
+  "e": 148.72,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "viability?",
+  "s": 148.72,
+  "e": 149.12,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "Yes,",
+  "s": 149.64,
+  "e": 149.78,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "sir.",
+  "s": 149.88,
+  "e": 150.12,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "My",
+  "s": 150.52,
+  "e": 150.7,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "question",
+  "s": 150.7,
+  "e": 151.7,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "would",
+  "s": 151.7,
+  "e": 151.92,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "then",
+  "s": 151.92,
+  "e": 152.08,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "become",
+  "s": 152.08,
+  "e": 152.52,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "is",
+  "s": 152.52,
+  "e": 152.98,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "when",
+  "s": 152.98,
+  "e": 153.14,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "you",
+  "s": 153.14,
+  "e": 153.26,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "look",
+  "s": 153.26,
+  "e": 153.46,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "at",
+  "s": 153.46,
+  "e": 153.64,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 153.64,
+  "e": 153.8,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "uses",
+  "s": 153.8,
+  "e": 154.08,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 154.08,
+  "e": 154.38,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "were",
+  "s": 154.38,
+  "e": 154.62,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "available",
+  "s": 154.62,
+  "e": 155.04,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "before",
+  "s": 155.04,
+  "e": 155.48,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "and",
+  "s": 155.48,
+  "e": 155.72,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "after,",
+  "s": 155.72,
+  "e": 156.08,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "if",
+  "s": 156.08,
+  "e": 156.54,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 156.54,
+  "e": 156.7,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "only",
+  "s": 156.7,
+  "e": 157.0,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "use",
+  "s": 157.0,
+  "e": 157.38,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "was",
+  "s": 157.38,
+  "e": 157.66,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "something",
+  "s": 157.66,
+  "e": 158.32,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 158.32,
+  "e": 158.6,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "was",
+  "s": 158.6,
+  "e": 158.6,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "so",
+  "s": 158.6,
+  "e": 158.78,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "obnoxious",
+  "s": 158.78,
+  "e": 159.64,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "and",
+  "s": 159.64,
+  "e": 160.38,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "so",
+  "s": 160.38,
+  "e": 160.58,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "bad",
+  "s": 160.58,
+  "e": 160.92,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "as",
+  "s": 160.92,
+  "e": 161.22,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "to",
+  "s": 161.22,
+  "e": 161.38,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "be",
+  "s": 161.38,
+  "e": 161.56,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "able",
+  "s": 161.56,
+  "e": 161.76,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "to",
+  "s": 161.76,
+  "e": 161.96,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "meet",
+  "s": 161.96,
+  "e": 162.16,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "whatever",
+  "s": 162.16,
+  "e": 162.56,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "definition",
+  "s": 162.56,
+  "e": 163.16,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "you",
+  "s": 163.16,
+  "e": 163.38,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "want",
+  "s": 163.38,
+  "e": 163.62,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "to",
+  "s": 163.62,
+  "e": 163.78,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "as",
+  "s": 163.78,
+  "e": 163.9,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "a",
+  "s": 163.9,
+  "e": 164.08,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Lucas,",
+  "s": 164.08,
+  "e": 164.28,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "it",
+  "s": 164.46,
+  "e": 164.52,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "wouldn't",
+  "s": 164.52,
+  "e": 164.72,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "be",
+  "s": 164.72,
+  "e": 164.9,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "worth",
+  "s": 164.9,
+  "e": 165.34,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "very",
+  "s": 165.34,
+  "e": 165.64,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "much",
+  "s": 165.64,
+  "e": 165.86,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "money.",
+  "s": 165.86,
+  "e": 166.48,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "So",
+  "s": 166.96,
+  "e": 167.02,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "therefore",
+  "s": 167.02,
+  "e": 167.48,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "when",
+  "s": 167.48,
+  "e": 167.74,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "you",
+  "s": 167.74,
+  "e": 167.86,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "apply",
+  "s": 167.86,
+  "e": 168.3,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 168.3,
+  "e": 168.72,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "before",
+  "s": 168.72,
+  "e": 169.1,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "and",
+  "s": 169.1,
+  "e": 169.28,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "after",
+  "s": 169.28,
+  "e": 169.64,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "value",
+  "s": 169.64,
+  "e": 170.54,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "or",
+  "s": 170.54,
+  "e": 171.52,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 171.52,
+  "e": 171.66,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "before",
+  "s": 171.66,
+  "e": 172.0,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "and",
+  "s": 172.0,
+  "e": 172.16,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "after",
+  "s": 172.16,
+  "e": 172.4,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "use,",
+  "s": 172.4,
+  "e": 172.72,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "I",
+  "s": 172.86,
+  "e": 172.92,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "think",
+  "s": 172.92,
+  "e": 173.08,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 173.08,
+  "e": 173.3,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "takes",
+  "s": 173.3,
+  "e": 173.6,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "care",
+  "s": 173.6,
+  "e": 173.82,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "of",
+  "s": 173.82,
+  "e": 173.96,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 173.96,
+  "e": 174.12,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "extreme",
+  "s": 174.12,
+  "e": 174.56,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "case",
+  "s": 174.56,
+  "e": 175.12,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 175.12,
+  "e": 175.54,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "I",
+  "s": 175.54,
+  "e": 175.68,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "can't",
+  "s": 175.68,
+  "e": 175.98,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "imagine",
+  "s": 175.98,
+  "e": 176.3,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 176.3,
+  "e": 176.52,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "you've",
+  "s": 176.52,
+  "e": 176.74,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "just",
+  "s": 176.74,
+  "e": 176.9,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "mentioned.",
+  "s": 176.9,
+  "e": 177.26,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "I",
+  "s": 177.98,
+  "e": 177.98,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "guess",
+  "s": 177.98,
+  "e": 178.2,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "the",
+  "s": 178.2,
+  "e": 178.38,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "reason",
+  "s": 178.38,
+  "e": 178.56,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "we",
+  "s": 178.56,
+  "e": 178.76,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "can't",
+  "s": 178.76,
+  "e": 179.18,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "imagine",
+  "s": 179.18,
+  "e": 179.32,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "it",
+  "s": 179.32,
+  "e": 179.48,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "when",
+  "s": 179.48,
+  "e": 179.58,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "we",
+  "s": 179.58,
+  "e": 179.86,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "haven't",
+  "s": 179.86,
+  "e": 180.04,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "had",
+  "s": 180.04,
+  "e": 180.2,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "a",
+  "s": 180.2,
+  "e": 180.34,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "case",
+  "s": 180.34,
+  "e": 180.5,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "on",
+  "s": 180.5,
+  "e": 180.7,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "it",
+  "s": 180.7,
+  "e": 180.82,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "is",
+  "s": 180.82,
+  "e": 180.92,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "because",
+  "s": 180.92,
+  "e": 181.22,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "the",
+  "s": 181.22,
+  "e": 181.72,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "definition",
+  "s": 181.72,
+  "e": 182.8,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "of",
+  "s": 182.8,
+  "e": 183.02,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "nuisance",
+  "s": 183.02,
+  "e": 183.28,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "would",
+  "s": 183.28,
+  "e": 183.5,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "be",
+  "s": 183.5,
+  "e": 183.66,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "so",
+  "s": 183.66,
+  "e": 183.8,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "expansive.",
+  "s": 183.8,
+  "e": 184.32,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "Yes,",
+  "s": 184.32,
+  "e": 184.8,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "sir.",
+  "s": 184.84,
+  "e": 184.94,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "The",
+  "s": 185.16,
+  "e": 185.28,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "nuisance",
+  "s": 185.28,
+  "e": 185.5,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "is",
+  "s": 185.5,
+  "e": 185.86,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "everything.",
+  "s": 185.86,
+  "e": 186.2,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "It's",
+  "s": 186.36,
+  "e": 186.44,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "different",
+  "s": 186.44,
+  "e": 186.68,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "to",
+  "s": 186.68,
+  "e": 186.86,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "everybody.",
+  "s": 186.86,
+  "e": 187.28,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Yes,",
+  "s": 187.52,
+  "e": 187.52,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "sir.",
+  "s": 187.58,
+  "e": 187.78,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "Is",
+  "s": 188.28,
+  "e": 188.44,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "land",
+  "s": 188.44,
+  "e": 188.72,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "different",
+  "s": 188.72,
+  "e": 189.06,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "from",
+  "s": 189.06,
+  "e": 189.28,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "other",
+  "s": 189.28,
+  "e": 189.5,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "property",
+  "s": 189.5,
+  "e": 189.92,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "in",
+  "s": 189.92,
+  "e": 190.1,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "that",
+  "s": 190.1,
+  "e": 190.26,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "regard?",
+  "s": 190.26,
+  "e": 190.64,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Yes,",
+  "s": 190.96,
+  "e": 191.12,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "sir.",
+  "s": 191.12,
+  "e": 191.34,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "You",
+  "s": 191.36,
+  "e": 191.48,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "have",
+  "s": 191.48,
+  "e": 191.68,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "said",
+  "s": 191.68,
+  "e": 191.98,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "in",
+  "s": 191.98,
+  "e": 192.2,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 192.2,
+  "e": 192.6,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Tiburon",
+  "s": 192.6,
+  "e": 193.66,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "case,",
+  "s": 193.66,
+  "e": 194.04,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "and",
+  "s": 194.16,
+  "e": 194.22,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "I",
+  "s": 194.22,
+  "e": 194.34,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "think",
+  "s": 194.34,
+  "e": 194.52,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "it's",
+  "s": 194.52,
+  "e": 194.72,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "very",
+  "s": 194.72,
+  "e": 195.0,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "different.",
+  "s": 195.0,
+  "e": 195.5,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "In",
+  "s": 195.64,
+  "e": 195.7,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 195.7,
+  "e": 195.84,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Tiburon",
+  "s": 195.84,
+  "e": 196.18,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "case,",
+  "s": 196.18,
+  "e": 196.52,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "you're",
+  "s": 196.7,
+  "e": 197.22,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "denies",
+  "s": 197.22,
+  "e": 197.66,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "an",
+  "s": 197.66,
+  "e": 197.94,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "owner",
+  "s": 197.94,
+  "e": 198.3,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "economically",
+  "s": 198.3,
+  "e": 198.98,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "viable",
+  "s": 198.98,
+  "e": 199.44,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "use",
+  "s": 199.44,
+  "e": 199.78,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "of",
+  "s": 199.78,
+  "e": 200.16,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 200.16,
+  "e": 200.38,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "land.",
+  "s": 200.38,
+  "e": 200.88,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "You",
+  "s": 201.1,
+  "e": 201.26,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "used",
+  "s": 201.26,
+  "e": 201.5,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "the",
+  "s": 201.5,
+  "e": 201.66,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "word",
+  "s": 201.66,
+  "e": 201.82,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "land",
+  "s": 201.82,
+  "e": 202.16,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "in",
+  "s": 202.16,
+  "e": 202.4,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 202.4,
+  "e": 202.54,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "case.",
+  "s": 202.54,
+  "e": 202.82,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "Well,",
+  "s": 203.06,
+  "e": 203.06,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "it",
+  "s": 203.06,
+  "e": 203.06,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "happened",
+  "s": 203.06,
+  "e": 203.32,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "to",
+  "s": 203.32,
+  "e": 203.5,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "be",
+  "s": 203.5,
+  "e": 203.66,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "land.",
+  "s": 203.66,
+  "e": 203.92,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Yes,",
+  "s": 204.48,
+  "e": 204.48,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "sir.",
+  "s": 204.52,
+  "e": 204.8,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Yes,",
+  "s": 206.34,
+  "e": 206.58,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "sir.",
+  "s": 206.58,
+  "e": 206.92,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "I",
+  "s": 207.82,
+  "e": 208.08,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "mean,",
+  "s": 208.08,
+  "e": 208.26,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "if",
+  "s": 208.72,
+  "e": 208.96,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "it",
+  "s": 208.96,
+  "e": 209.1,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "had",
+  "s": 209.1,
+  "e": 209.22,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "been",
+  "s": 209.22,
+  "e": 209.38,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "a",
+  "s": 209.38,
+  "e": 209.54,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "cow,",
+  "s": 209.54,
+  "e": 209.74,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "we",
+  "s": 209.74,
+  "e": 209.92,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "would",
+  "s": 209.92,
+  "e": 210.04,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "have",
+  "s": 210.04,
+  "e": 210.16,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "said",
+  "s": 210.16,
+  "e": 210.3,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "a",
+  "s": 210.3,
+  "e": 210.46,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "cow,",
+  "s": 210.46,
+  "e": 210.8,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "I",
+  "s": 210.86,
+  "e": 211.0,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "assume.",
+  "s": 211.0,
+  "e": 211.24,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "Yes,",
+  "s": 212.34,
+  "e": 212.62,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "sir.",
+  "s": 212.64,
+  "e": 212.64,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "Well,",
+  "s": 212.64,
+  "e": 212.64,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "that",
+  "s": 212.78,
+  "e": 212.9,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "doesn't",
+  "s": 212.9,
+  "e": 213.3,
+  "speaker": "MR. LEWIS"
+ },
+ {
+  "w": "seem",
+  "s": 213.3,
+  "e": 213.46,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "to",
+  "s": 213.46,
+  "e": 213.56,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "be",
+  "s": 213.56,
+  "e": 213.64,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "very",
+  "s": 213.64,
+  "e": 213.86,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "remarkable.",
+  "s": 213.86,
+  "e": 214.36,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "That",
+  "s": 214.64,
+  "e": 214.64,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "doesn't",
+  "s": 214.64,
+  "e": 215.08,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "show",
+  "s": 215.08,
+  "e": 215.26,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "that",
+  "s": 215.26,
+  "e": 215.48,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "land",
+  "s": 215.48,
+  "e": 215.7,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "is",
+  "s": 215.7,
+  "e": 215.94,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "distinctive.",
+  "s": 215.94,
+  "e": 216.56,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "Suppose",
+  "s": 218.24,
+  "e": 218.8,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "a",
+  "s": 218.8,
+  "e": 219.36,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "state",
+  "s": 219.36,
+  "e": 220.12,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "decides",
+  "s": 220.12,
+  "e": 220.7,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "that",
+  "s": 220.7,
+  "e": 220.9,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "it",
+  "s": 220.9,
+  "e": 221.04,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "wants",
+  "s": 221.04,
+  "e": 221.28,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "to",
+  "s": 221.28,
+  "e": 221.6,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "prohibit",
+  "s": 221.6,
+  "e": 222.24,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "the",
+  "s": 222.24,
+  "e": 222.44,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "sale",
+  "s": 222.44,
+  "e": 222.68,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "of",
+  "s": 222.68,
+  "e": 222.86,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "alcoholic",
+  "s": 222.86,
+  "e": 223.4,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "beverages,",
+  "s": 223.4,
+  "e": 223.92,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "and",
+  "s": 224.78,
+  "e": 224.88,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "it",
+  "s": 224.88,
+  "e": 225.16,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "enacts",
+  "s": 225.16,
+  "e": 225.58,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "a",
+  "s": 225.58,
+  "e": 225.78,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "statute",
+  "s": 225.78,
+  "e": 226.08,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "to",
+  "s": 226.08,
+  "e": 226.3,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "that",
+  "s": 226.3,
+  "e": 226.46,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "effect,",
+  "s": 226.46,
+  "e": 226.84,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "and",
+  "s": 226.98,
+  "e": 227.12,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "somebody",
+  "s": 227.12,
+  "e": 227.56,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "has",
+  "s": 227.56,
+  "e": 227.96,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "a",
+  "s": 227.96,
+  "e": 228.64,
+  "speaker": "JUSTICE SCALIA"
+ },
+ {
+  "w": "factory.",
+  "s": 228.64,
+  "e": 229.28,
+  "speaker": "JUSTICE SCALIA"
+ }
+]
