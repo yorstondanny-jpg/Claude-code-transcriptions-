@@ -1,0 +1,635 @@
+{
+ "pdf_url_arg": "https://www.supremecourt.gov/pdfs/transcripts/2000/00-24.pdf",
+ "mp3_url_arg": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/2000/00-24/20010117a_00-24.delivery.mp3",
+ "terms": [],
+ "mentions": null,
+ "laugh_rows": [
+  {
+   "t": 355.14,
+   "next": 356.14,
+   "speaker": "QUESTION",
+   "before": "say we will give anybody who wants to come in and compete for a place on our team a spot. They are not going to invite me to try out.",
+   "pause": 1.0,
+   "loud_s": 0.65,
+   "mean_over": 21.7,
+   "peak_over": 29.7,
+   "size": "medium"
+  },
+  {
+   "t": 1990.74,
+   "next": 1992.78,
+   "speaker": "QUESTION",
+   "before": "in that circumstance. Well, what would be your example of a superficial disability? Ingrown toenail, Your Honor. Well, I think if you have an ingrown toenail, it doesn't seem superficial.",
+   "pause": 2.04,
+   "loud_s": 1.55,
+   "mean_over": 25.3,
+   "peak_over": 29.3,
+   "size": "big"
+  },
+  {
+   "t": 1998.46,
+   "next": 2000.96,
+   "speaker": "QUESTION",
+   "before": "Honor. Well, I think if you have an ingrown toenail, it doesn't seem superficial. I agree with that, but, but the Act, the Act -- I think it's quite internal, actually.",
+   "pause": 2.5,
+   "loud_s": 2.35,
+   "mean_over": 24.8,
+   "peak_over": 33.0,
+   "size": "big"
+  },
+  {
+   "t": 2238.64,
+   "next": 2240.66,
+   "speaker": "QUESTION",
+   "before": "the game. There is no rule in the rules of golf -- I know. But you realize I'm not the one who will know that. I'm not very good at golf.",
+   "pause": 2.02,
+   "loud_s": 1.65,
+   "mean_over": 28.2,
+   "peak_over": 34.2,
+   "size": "big"
+  },
+  {
+   "t": 2413.81,
+   "next": 2413.81,
+   "speaker": "QUESTION",
+   "before": "lest we seem as ignorant of the rules of baseball as we may well be of the rules of golf, and the former would be a much greater sin, I --",
+   "pause": 0.0,
+   "loud_s": 0.0,
+   "mean_over": null,
+   "peak_over": null,
+   "size": "under speech"
+  },
+  {
+   "t": 2457.23,
+   "next": 2459.61,
+   "speaker": "QUESTION",
+   "before": "base runner, it was okay. We don't have to resolve that here. I saw his -- But I just want to be on the record that we're aware of that problem.",
+   "pause": 2.38,
+   "loud_s": 1.7,
+   "mean_over": 21.3,
+   "peak_over": 30.3,
+   "size": "big"
+  }
+ ],
+ "long_qs": null,
+ "long_n": 0,
+ "quote_rows": null,
+ "quotes": [],
+ "silence_db": -51.8,
+ "opening_start": 14.32,
+ "opening": [
+  [
+   14.32,
+   "MR. FARR",
+   "Mr. Chief Justice and may it please the Court: The Ninth Circuit in our view made two critical mistakes in applying the Disabilities Act to this type of claim by a professional athlete. First it failed to recognize that Title 3 of the act, the public accommodations provision, apply only to claims by persons seeking to obtain inputs of a place of public accommodation, that is seeking to enjoy its goods or services, not to claims by persons seeking to supply inputs as employees or independent contractors. Second, the Ninth Circuit never took account of just what a top-level professional sport really is, nothing more or less than a competition that tests excellence in performing what its rules require. Any attempt to adjust the rules to compensate for an individual player's physical condition fundamentally alters the nature of that competition. Now in turning to the first issue, our position is simply this. That Title 3 of the act would not apply if Respondent were playing in tour events as an employee of the Tour, and the results should be no different just because he is playing in the events --"
+  ],
+  [
+   93.8,
+   "QUESTION",
+   "Mr. Farr, the language of Part 3 of the act literally could cover the player. It says, it refers to any individual, and it refers to any kind of advantage or privilege on a golf course. So you have to construe it some way, it seems to me, to avoid that language."
+  ],
+  [
+   126.36,
+   "MR. FARR",
+   "That's correct, Justice O'Connor. I mean, the argument --"
+  ],
+  [
+   128.84,
+   "QUESTION",
+   "To reach your conclusion."
+  ],
+  [
+   128.84,
+   "MR. FARR",
+   "That's correct. The argument made by Respondent is essentially that Title 3 covers any person who is present at a place of public accommodation, whatever he or she is doing there, whether they are a customer, an employee or an independent contractor. I think that's wrong for several reasons. First of all, just looking at the specific language that you point to, the notion of full and equal enjoyment of goods and services, it seems to me, is quite different from the notion of being allowed to provide the goods and services."
+  ],
+  [
+   163.66,
+   "QUESTION",
+   "Well, Mr. Farr, you keep talking about goods and services, but the statute is not limited to goods and services, as Justice O'Connor's question indicated. It covers the enjoyment of, among other things, privileges, and I, it seems to me the straightforward argument is that the person who is making a claim here is somebody who says, like any other member of the public, I paid my $3,000 and I got my two references and I want to enjoy the privilege of competing"
+  ]
+ ],
+ "opinion": {
+  "case_url": "https://api.oyez.org/cases/2000/00-24",
+  "page_url": "https://www.oyez.org/cases/2000/00-24",
+  "found": true,
+  "count": 1,
+  "title": "Opinion Announcement - May 29, 2001",
+  "media_url": "https://api.oyez.org/case_media/opinion_announcement_audio/21608",
+  "mp3_url": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/2000/00-24/20010529o_00-24.delivery.mp3",
+  "duration": 436.454,
+  "mp3_bytes": 1835387,
+  "asr_elapsed_s": 253.5,
+  "trimmed": 0,
+  "rewindowed": 0,
+  "gaps_filled": [],
+  "speaker_turns": 2,
+  "speakers_inferred": 0,
+  "oyez_agree": [
+   1051,
+   1112,
+   1095
+  ],
+  "diffs": [
+   [
+    39.36,
+    "unquote,",
+    ""
+   ],
+   [
+    68.28,
+    "open",
+    "opened"
+   ],
+   [
+    69.9,
+    "armed",
+    "and"
+   ],
+   [
+    72.14,
+    "a $3 ,000",
+    "the $3,000"
+   ],
+   [
+    76.5,
+    "govern",
+    "governed"
+   ],
+   [
+    82.18,
+    "but to",
+    "that the"
+   ],
+   [
+    97.44,
+    "but",
+    "that"
+   ],
+   [
+    108.8,
+    "The",
+    ""
+   ],
+   [
+    116.32,
+    "",
+    "the"
+   ],
+   [
+    124.14,
+    "with a",
+    "of the"
+   ],
+   [
+    140.18,
+    "",
+    "a"
+   ],
+   [
+    190.9,
+    "that",
+    "the"
+   ],
+   [
+    195.0,
+    "a",
+    "it"
+   ],
+   [
+    198.2,
+    "in",
+    "and"
+   ],
+   [
+    201.62,
+    "the",
+    "a"
+   ],
+   [
+    216.56,
+    "lists",
+    "list"
+   ],
+   [
+    217.84,
+    "as",
+    "is"
+   ],
+   [
+    228.04,
+    "that",
+    "they"
+   ],
+   [
+    234.1,
+    "Q School and",
+    "Q-school"
+   ],
+   [
+    247.02,
+    "prize",
+    "price"
+   ],
+   [
+    277.54,
+    "it",
+    ""
+   ],
+   [
+    279.52,
+    "the games of golf,",
+    ""
+   ],
+   [
+    284.14,
+    "the elite",
+    "athlete"
+   ],
+   [
+    297.78,
+    "a player's",
+    "the player is"
+   ],
+   [
+    315.32,
+    "contends",
+    "contains"
+   ],
+   [
+    322.52,
+    "tournament events.",
+    "tournaments."
+   ],
+   [
+    338.94,
+    "tournament.",
+    "tournaments."
+   ],
+   [
+    347.02,
+    "",
+    "affect"
+   ],
+   [
+    358.14,
+    "the",
+    "a"
+   ],
+   [
+    361.68,
+    "endures",
+    "endorse"
+   ],
+   [
+    379.0,
+    "is",
+    "has"
+   ],
+   [
+    393.64,
+    "enable",
+    "unable"
+   ],
+   [
+    398.26,
+    "are",
+    "our"
+   ],
+   [
+    422.94,
+    "",
+    "the"
+   ]
+  ],
+  "dropped": [
+   [
+    126.32,
+    128.54,
+    "Disabilities Act of the"
+   ]
+  ],
+  "redone": [],
+  "words": 1112,
+  "opening": [
+   [
+    0.0,
+    "UNKNOWN",
+    "The opinion of the Court in No. 0024, PGA Tour, Inc. v. Martin, will be announced by Justice Stevens."
+   ],
+   [
+    8.58,
+    "JUSTICE STEVENS",
+    "This case comes to us from the United States Court of Appeals for the Ninth Circuit. It raises two questions concerning the application of the Americans with Disabilities Act of 1990 to a gifted athlete. First, whether the act protects access to professional golf tournaments by a qualified entrant with a disability. And second, whether a disabled contestant may be denied the use of a golf cart because it would, quote, fundamentally alter the nature, unquote, of the tournaments to allow him to ride when all other contestants must walk. Petitioner, the PGA Tour, Inc., sponsors professional golf tournaments conducted on three annual tours, the PGA Tour, the Nike Tour, and the senior PGA Tour. A player may gain entry into the PGA Tour or Nike Tour by successfully competing in a three-stage qualifying tournament known as the Q School, which is open to any member of the public, armed with two letters of reference and a $3,000 entry fee. Three sets of rules govern Petitioner's tours. First, the rules of golf, which apply not only to Petitioner's tours but to all levels of amateur and professional golf and which do not prohibit the use of golf carts. Second, the so-called hard cards, which apply only to Petitioner's tours. Those cards require players to walk during most tournaments but allow them to use carts during the first two stages of the Q School in open qualifying rounds for each tournament and in senior PGA Tour events. The third are the notices to competitors which are issued for each specific tournament and may authorize the use of golf carts in certain limited situations. Respondent Casey Martin is a talented golfer. He is also an individual with a disability under the Americans with Disabilities Act. From birth, he has been afflicted with a degenerative circulatory disorder that causes severe pain and atrophying in his right leg that puts the leg at risk of hemorrhaging, fracturing, and possible amputation. And that, as the district court found, prevents him from walking an 18-hole round of golf. Under the PGA rules, he was allowed to use a golf cart during the first two rounds of the Q School, but not during the third stage. He made a request supported by detailed medical records for permission to use a cart, but the PGA refused to review those records or to waive its walking rule. Martin, therefore, filed this action under Title III of the Disabilities Act. The district court granted Martin a preliminary injunction requiring the PGA to"
+   ]
+  ],
+  "full_text": [
+   [
+    0.0,
+    "UNKNOWN",
+    "The opinion of the Court in No. 0024, PGA Tour, Inc. v. Martin, will be announced by Justice Stevens."
+   ],
+   [
+    8.58,
+    "JUSTICE STEVENS",
+    "This case comes to us from the United States Court of Appeals for the Ninth Circuit. It raises two questions concerning the application of the Americans with Disabilities Act of 1990 to a gifted athlete. First, whether the act protects access to professional golf tournaments by a qualified entrant with a disability. And second, whether a disabled contestant may be denied the use of a golf cart because it would, quote, fundamentally alter the nature, unquote, of the tournaments to allow him to ride when all other contestants must walk. Petitioner, the PGA Tour, Inc., sponsors professional golf tournaments conducted on three annual tours, the PGA Tour, the Nike Tour, and the senior PGA Tour. A player may gain entry into the PGA Tour or Nike Tour by successfully competing in a three-stage qualifying tournament known as the Q School, which is open to any member of the public, armed with two letters of reference and a $3,000 entry fee. Three sets of rules govern Petitioner's tours. First, the rules of golf, which apply not only to Petitioner's tours but to all levels of amateur and professional golf and which do not prohibit the use of golf carts. Second, the so-called hard cards, which apply only to Petitioner's tours. Those cards require players to walk during most tournaments but allow them to use carts during the first two stages of the Q School in open qualifying rounds for each tournament and in senior PGA Tour events. The third are the notices to competitors which are issued for each specific tournament and may authorize the use of golf carts in certain limited situations. Respondent Casey Martin is a talented golfer. He is also an individual with a disability under the Americans with Disabilities Act. From birth, he has been afflicted with a degenerative circulatory disorder that causes severe pain and atrophying in his right leg that puts the leg at risk of hemorrhaging, fracturing, and possible amputation. And that, as the district court found, prevents him from walking an 18-hole round of golf. Under the PGA rules, he was allowed to use a golf cart during the first two rounds of the Q School, but not during the third stage. He made a request supported by detailed medical records for permission to use a cart, but the PGA refused to review those records or to waive its walking rule. Martin, therefore, filed this action under Title III of the Disabilities Act. The district court granted Martin a preliminary injunction requiring the PGA to permit him to use a cart in its tournaments, and after a bench trial, the district court entered a permanent injunction to the same effect. The Court of Appeals for the Ninth Circuit affirmed, holding that Title III applies to the PGA, and that allowing Martin to use a cart would not fundamentally alter the nature of the competition in its tournaments. That decision conflicted with the Seventh Circuit case, so we granted certiorari. We first hold that the PGA does operate a place of public accommodation. The statute defines public accommodation in terms of 12 broad categories and specifically lists a golf course as one such place. Those courses are not only open to the members of the general public who play outside of the PGA tournaments, but they are also places that are open to the members of the public who either pay to watch those tournaments or pay to enter the Q School and or open qualifying rounds in order to obtain access to PGA's tournaments. Those competitors represent one group of clients or customers of the PGA who compete for prize money in its tournaments. Under the statute, the PGA may not deny those competitors, including Martin, access to tournaments on the basis of a disability covered by the Act. The statute does provide, however, that an entity does not have to modify its rules to grant access to a disabled person if the entity can demonstrate that the modification would fundamentally alter the nature of the activity. The critical question in this case, is whether it would fundamentally alter either the games of golf, the game of golf in general, or the competition in the elite tournaments that the PGA sponsors to waive the walking rule for Martin and to allow him to use a cart. The first part of the question is easy. Carts are now a common feature of the game. Their use does not affect a player's handicap and is not inconsistent with the fundamental character of golf, the essence of which has always been shotmaking. The more difficult question is whether the walking rule is an indispensable feature of tournament golf at its highest level. The PGA contends that any waiver of an outcome-affecting rule would fundamentally alter the character of its tournament events. The PGA relies on both common sense and the testimony of experts to support the proposition that the walking rule may be outcome-affecting because fatigue may adversely affect performance and a shot or two can determine the outcome of the tournament. In response, Martin relies on two findings made by the district court. First, for a variety of reasons, the fatigue from walking during the PGA tournaments is generally not significant. Indeed, many professionals prefer to walk. Second, and of greater importance, is the district court's uncontested finding that Martin endures greater fatigue with a cart than his able-bodied competitors do by walking. Since the sole purpose of the walking rule is to make fatigue a factor in the competition, and since Martin incurs greater fatigue than his competitors, even if he is allowed to use a cart, granting him a waiver of the rule would not impair the purpose of the rule. It, therefore, cannot be said to fundamentally alter the character of the tournaments. Because such a waiver is necessary to enable him to have access to PGA tournaments, which, as we have held, are places of public accommodation, it is a reasonable modification that the statute requires. The waiver will not give Martin an advantage over other competitors, but it will give him access to the privilege of qualifying for and competing in the athletic events the PGA offers to those members of the public who have the skill and the desire to enter. That is exactly what the Americans with the Disabilities Act requires. Accordingly, the judgment of the court of appeals is affirmed. Justice Scalia has filed a dissenting opinion in which Justice Thomas has joined."
+   ]
+  ],
+  "sentences": [
+   [
+    0.0,
+    "UNKNOWN",
+    "The opinion of the Court in No. 0024, PGA Tour, Inc."
+   ],
+   [
+    4.38,
+    "UNKNOWN",
+    "v. Martin, will be announced by Justice Stevens."
+   ],
+   [
+    8.58,
+    "JUSTICE STEVENS",
+    "This case comes to us from the United States Court of Appeals for the Ninth Circuit."
+   ],
+   [
+    13.56,
+    "JUSTICE STEVENS",
+    "It raises two questions concerning the application of the Americans with Disabilities Act of 1990 to a gifted athlete."
+   ],
+   [
+    22.74,
+    "JUSTICE STEVENS",
+    "First, whether the act protects access to professional golf tournaments by a qualified entrant with a disability."
+   ],
+   [
+    30.1,
+    "JUSTICE STEVENS",
+    "And second, whether a disabled contestant may be denied the use of a golf cart because it would, quote, fundamentally alter the nature, unquote, of the tournaments to allow him to ride when all other contestants must walk."
+   ],
+   [
+    46.38,
+    "JUSTICE STEVENS",
+    "Petitioner, the PGA Tour, Inc., sponsors professional golf tournaments conducted on three annual tours, the PGA Tour, the Nike Tour, and the senior PGA Tour."
+   ],
+   [
+    57.46,
+    "JUSTICE STEVENS",
+    "A player may gain entry into the PGA Tour or Nike Tour by successfully competing in a three-stage qualifying tournament known as the Q School, which is open to any member of the public, armed with two letters of reference and a $3,000 entry fee."
+   ],
+   [
+    75.1,
+    "JUSTICE STEVENS",
+    "Three sets of rules govern Petitioner's tours."
+   ],
+   [
+    78.04,
+    "JUSTICE STEVENS",
+    "First, the rules of golf, which apply not only to Petitioner's tours but to all levels of amateur and professional golf and which do not prohibit the use of golf carts."
+   ],
+   [
+    88.78,
+    "JUSTICE STEVENS",
+    "Second, the so-called hard cards, which apply only to Petitioner's tours."
+   ],
+   [
+    94.1,
+    "JUSTICE STEVENS",
+    "Those cards require players to walk during most tournaments but allow them to use carts during the first two stages of the Q School in open qualifying rounds for each tournament and in senior PGA Tour events."
+   ],
+   [
+    108.8,
+    "JUSTICE STEVENS",
+    "The third are the notices to competitors which are issued for each specific tournament and may authorize the use of golf carts in certain limited situations."
+   ],
+   [
+    119.42,
+    "JUSTICE STEVENS",
+    "Respondent Casey Martin is a talented golfer."
+   ],
+   [
+    122.84,
+    "JUSTICE STEVENS",
+    "He is also an individual with a disability under the Americans with Disabilities Act."
+   ],
+   [
+    130.24,
+    "JUSTICE STEVENS",
+    "From birth, he has been afflicted with a degenerative circulatory disorder that causes severe pain and atrophying in his right leg that puts the leg at risk of hemorrhaging, fracturing, and possible amputation."
+   ],
+   [
+    144.1,
+    "JUSTICE STEVENS",
+    "And that, as the district court found, prevents him from walking an 18-hole round of golf."
+   ],
+   [
+    151.5,
+    "JUSTICE STEVENS",
+    "Under the PGA rules, he was allowed to use a golf cart during the first two rounds of the Q School, but not during the third stage."
+   ],
+   [
+    158.92,
+    "JUSTICE STEVENS",
+    "He made a request supported by detailed medical records for permission to use a cart, but the PGA refused to review those records or to waive its walking rule."
+   ],
+   [
+    170.04,
+    "JUSTICE STEVENS",
+    "Martin, therefore, filed this action under Title III of the Disabilities Act."
+   ],
+   [
+    175.58,
+    "JUSTICE STEVENS",
+    "The district court granted Martin a preliminary injunction requiring the PGA to permit him to use a cart in its tournaments, and after a bench trial, the district court entered a permanent injunction to the same effect."
+   ],
+   [
+    188.22,
+    "JUSTICE STEVENS",
+    "The Court of Appeals for the Ninth Circuit affirmed, holding that Title III applies to the PGA, and that allowing Martin to use a cart would not fundamentally alter the nature of the competition in its tournaments."
+   ],
+   [
+    199.66,
+    "JUSTICE STEVENS",
+    "That decision conflicted with the Seventh Circuit case, so we granted certiorari."
+   ],
+   [
+    205.58,
+    "JUSTICE STEVENS",
+    "We first hold that the PGA does operate a place of public accommodation."
+   ],
+   [
+    210.86,
+    "JUSTICE STEVENS",
+    "The statute defines public accommodation in terms of 12 broad categories and specifically lists a golf course as one such place."
+   ],
+   [
+    219.18,
+    "JUSTICE STEVENS",
+    "Those courses are not only open to the members of the general public who play outside of the PGA tournaments, but they are also places that are open to the members of the public who either pay to watch those tournaments or pay to enter the Q School and or open qualifying rounds in order to obtain access to PGA's tournaments."
+   ],
+   [
+    240.9,
+    "JUSTICE STEVENS",
+    "Those competitors represent one group of clients or customers of the PGA who compete for prize money in its tournaments."
+   ],
+   [
+    249.6,
+    "JUSTICE STEVENS",
+    "Under the statute, the PGA may not deny those competitors, including Martin, access to tournaments on the basis of a disability covered by the Act."
+   ],
+   [
+    260.24,
+    "JUSTICE STEVENS",
+    "The statute does provide, however, that an entity does not have to modify its rules to grant access to a disabled person if the entity can demonstrate that the modification would fundamentally alter the nature of the activity."
+   ],
+   [
+    274.86,
+    "JUSTICE STEVENS",
+    "The critical question in this case, is whether it would fundamentally alter either the games of golf, the game of golf in general, or the competition in the elite tournaments that the PGA sponsors to waive the walking rule for Martin and to allow him to use a cart."
+   ],
+   [
+    291.56,
+    "JUSTICE STEVENS",
+    "The first part of the question is easy."
+   ],
+   [
+    294.5,
+    "JUSTICE STEVENS",
+    "Carts are now a common feature of the game."
+   ],
+   [
+    296.76,
+    "JUSTICE STEVENS",
+    "Their use does not affect a player's handicap and is not inconsistent with the fundamental character of golf, the essence of which has always been shotmaking."
+   ],
+   [
+    305.3,
+    "JUSTICE STEVENS",
+    "The more difficult question is whether the walking rule is an indispensable feature of tournament golf at its highest level."
+   ],
+   [
+    314.68,
+    "JUSTICE STEVENS",
+    "The PGA contends that any waiver of an outcome-affecting rule would fundamentally alter the character of its tournament events."
+   ],
+   [
+    323.74,
+    "JUSTICE STEVENS",
+    "The PGA relies on both common sense and the testimony of experts to support the proposition that the walking rule may be outcome-affecting because fatigue may adversely affect performance and a shot or two can determine the outcome of the tournament."
+   ],
+   [
+    340.06,
+    "JUSTICE STEVENS",
+    "In response, Martin relies on two findings made by the district court."
+   ],
+   [
+    345.06,
+    "JUSTICE STEVENS",
+    "First, for a variety of reasons, the fatigue from walking during the PGA tournaments is generally not significant."
+   ],
+   [
+    352.88,
+    "JUSTICE STEVENS",
+    "Indeed, many professionals prefer to walk."
+   ],
+   [
+    356.1,
+    "JUSTICE STEVENS",
+    "Second, and of greater importance, is the district court's uncontested finding that Martin endures greater fatigue with a cart than his able-bodied competitors do by walking."
+   ],
+   [
+    368.06,
+    "JUSTICE STEVENS",
+    "Since the sole purpose of the walking rule is to make fatigue a factor in the competition, and since Martin incurs greater fatigue than his competitors, even if he is allowed to use a cart, granting him a waiver of the rule would not impair the purpose of the rule."
+   ],
+   [
+    385.3,
+    "JUSTICE STEVENS",
+    "It, therefore, cannot be said to fundamentally alter the character of the tournaments."
+   ],
+   [
+    390.84,
+    "JUSTICE STEVENS",
+    "Because such a waiver is necessary to enable him to have access to PGA tournaments, which, as we have held, are places of public accommodation, it is a reasonable modification that the statute requires."
+   ],
+   [
+    404.94,
+    "JUSTICE STEVENS",
+    "The waiver will not give Martin an advantage over other competitors, but it will give him access to the privilege of qualifying for and competing in the athletic events the PGA offers to those members of the public who have the skill and the desire to enter."
+   ],
+   [
+    422.2,
+    "JUSTICE STEVENS",
+    "That is exactly what the Americans with the Disabilities Act requires."
+   ],
+   [
+    427.22,
+    "JUSTICE STEVENS",
+    "Accordingly, the judgment of the court of appeals is affirmed."
+   ],
+   [
+    431.08,
+    "JUSTICE STEVENS",
+    "Justice Scalia has filed a dissenting opinion in which Justice Thomas has joined."
+   ]
+  ],
+  "lines": [
+   [
+    "UNKNOWN",
+    0.0,
+    6.84,
+    19
+   ],
+   [
+    "JUSTICE STEVENS",
+    8.58,
+    435.08,
+    1086
+   ]
+  ],
+  "checks": {
+   "order_bad": 0,
+   "long_bad": []
+  },
+  "show_full": false,
+  "mention_terms": [],
+  "mentions": null
+ },
+ "case": "00-24",
+ "year": "2000",
+ "page_url": "https://www.supremecourt.gov/oral_arguments/audio/2000/00-24",
+ "mp3_url": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/2000/00-24/20010117a_00-24.delivery.mp3",
+ "pdf_url": "https://www.supremecourt.gov/pdfs/transcripts/2000/00-24.pdf",
+ "model": "medium.en",
+ "duration": 3644.421224,
+ "asr_elapsed_s": 1728.8,
+ "asr_words": 7639,
+ "official_words": 7763,
+ "matched": 7316,
+ "shared": 2,
+ "clamped": 0,
+ "trimmed": 10,
+ "rewindowed": 2,
+ "match_rate": 94.24191678474817,
+ "turns": 196,
+ "laugh_markers": 6,
+ "mp3_bytes": 29180730,
+ "pauses": 280,
+ "checks": {
+  "time_order": {
+   "ok": true,
+   "detail": "0 words start before the previous word; 0 words end before they start"
+  },
+  "max_duration": {
+   "ok": true,
+   "detail": "0 words longer than 3 s outside laugh positions",
+   "examples": [],
+   "numbers": []
+  },
+  "short_words": 227,
+  "match_rate": {
+   "ok": true,
+   "detail": "94.24% (threshold 85%)"
+  }
+ },
+ "generated": "2026-12-12"
+}
