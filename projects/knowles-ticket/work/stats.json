@@ -1,0 +1,205 @@
+{
+ "pdf_url_arg": "https://www.supremecourt.gov/pdfs/transcripts/1998/97-7597_11-03-1998.pdf",
+ "mp3_url_arg": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/1998/97-7597/19981103a_97-7597.delivery.mp3",
+ "terms": [],
+ "mentions": null,
+ "laugh_rows": [
+  {
+   "t": 1067.12,
+   "next": 1067.24,
+   "speaker": "QUESTION",
+   "before": "or historical sources in this respect were scarce. And the Court -- Well, I guess we didn't have a lot of cars and trucks back in the 1600's and the 1700's.",
+   "pause": 0.12,
+   "loud_s": 0.0,
+   "mean_over": null,
+   "peak_over": null,
+   "size": "under speech"
+  },
+  {
+   "t": 1450.9,
+   "next": 1450.96,
+   "speaker": "QUESTION",
+   "before": "law? No. Those are arrestable offenses too. The Iowa -- They are arrestable for failure to curb your dog? Yes. Wow. Because the Iowa Supreme Court recently - - They're tough out there --",
+   "pause": 0.06,
+   "loud_s": 0.0,
+   "mean_over": null,
+   "peak_over": null,
+   "size": "under speech"
+  },
+  {
+   "t": 1453.86,
+   "next": 1459.16,
+   "speaker": "MR. ROSENBERG",
+   "before": "Iowa -- They are arrestable for failure to curb your dog? Yes. Wow. Because the Iowa Supreme Court recently - - They're tough out there -- Yes, they are. And that's why we're here.",
+   "pause": 5.3,
+   "loud_s": 4.4,
+   "mean_over": 25.2,
+   "peak_over": 33.6,
+   "size": "big"
+  },
+  {
+   "t": 1538.58,
+   "next": 1539.54,
+   "speaker": "MR. ROSENBERG",
+   "before": "the officer incident to the citation for burglary search the car without more? I'm surprised you're conceding that. No, no, no. Your answer is no. I have to say no.",
+   "pause": 0.96,
+   "loud_s": 0.8,
+   "mean_over": 20.8,
+   "peak_over": 24.4,
+   "size": "medium"
+  },
+  {
+   "t": 1610.18,
+   "next": 1616.96,
+   "speaker": "QUESTION",
+   "before": "burglars anyway. Do you know if they've ever done that? I'm not aware that they do it. It's a theoretical position. Writing --do they ever just give them a warning?",
+   "pause": 6.78,
+   "loud_s": 6.65,
+   "mean_over": 30.5,
+   "peak_over": 38.8,
+   "size": "big"
+  },
+  {
+   "t": 1989.22,
+   "next": 1990.58,
+   "speaker": "QUESTION",
+   "before": "issued in the right name, or has to make a custodial arrest. And it simply - Well, I think you're -- I don't know whether that's -- I'm from a small town too.",
+   "pause": 1.36,
+   "loud_s": 0.95,
+   "mean_over": 27.2,
+   "peak_over": 33.9,
+   "size": "medium"
+  },
+  {
+   "t": 2692.48,
+   "next": 2693.56,
+   "speaker": "QUESTION",
+   "before": "Yes, you can do it if you arrest, but you -- you have to do the paperwork. That would - - Police don't like to do paperwork I gather from watching television movies.",
+   "pause": 1.08,
+   "loud_s": 0.95,
+   "mean_over": 26.7,
+   "peak_over": 30.7,
+   "size": "medium"
+  },
+  {
+   "t": 2717.48,
+   "next": 2717.74,
+   "speaker": "QUESTION",
+   "before": "can promptly release on citation, those -- those practical limits that might -- that might arise don't -- Excuse me. They can arrest, search, and then say never mind the arrest? Yes. Wow.",
+   "pause": 0.26,
+   "loud_s": 0.0,
+   "mean_over": 8.4,
+   "peak_over": 9.3,
+   "size": "under speech"
+  },
+  {
+   "t": 2986.04,
+   "next": 2986.04,
+   "speaker": "MS. CHAMBERS",
+   "before": "course, that's not this case, and it raises I think the question of pretext. Well, but you were the one that said we have the right for a lot - - Right.",
+   "pause": 0.0,
+   "loud_s": 0.0,
+   "mean_over": null,
+   "peak_over": null,
+   "size": "under speech"
+  },
+  {
+   "t": 3276.88,
+   "next": 3276.88,
+   "speaker": "QUESTION",
+   "before": "1983, and secondly, if -- unless it violates the Fourth Amendment, that kind of discriminatory or abusive police procedure, while objectionable -- Or better yet, they might save it for out-of-state motorists.",
+   "pause": 0.0,
+   "loud_s": 0.0,
+   "mean_over": null,
+   "peak_over": null,
+   "size": "under speech"
+  }
+ ],
+ "long_qs": null,
+ "long_n": 0,
+ "quote_rows": null,
+ "quotes": [],
+ "silence_db": -47.2,
+ "opening_start": 34.54,
+ "opening": [
+  [
+   34.54,
+   "MR. ROSENBERG",
+   "Mr. Chief Justice, and may it please the Court: By statute in Iowa, police are authorized to search any motor vehicle in which the driver receives a traffic citation. The question presented here is whether Iowa's search incident citation statute shall be adopted by this Court as a new category of per se reasonable searches. It was in March of 19 --"
+  ],
+  [
+   62.1,
+   "QUESTION",
+   "I'm not sure that's what the statute does. The statute says, I believe, the issuance of a citation in lieu of arrest or in lieu of continued custody does not affect the officer's authority to conduct an otherwise lawful search. So, I took it that the issue was whether this was a lawful search, not whether the statute said there can be a full-blown search. I thought it left it to the subsequent determination of whether the search was lawful. Now, in this case, the Iowa court said that a full search was lawful but, in the course of that, seemed to rely, at least in part, on Federal law under the Fourth Amendment."
+  ],
+  [
+   113.54,
+   "MR. ROSENBERG",
+   "Well, the Iowa Supreme Court has construed this language that says otherwise lawful search to extend the search incident to - - excuse me - - search incident to arrest exception to encompass those circumstances where a citation is issued and there is in fact --"
+  ],
+  [
+   130.42,
+   "QUESTION",
+   "Well, I thought what the court below did was to say that a full search on the occasion of a traffic citation was lawful in their view. Isn't that what happened?"
+  ],
+  [
+   145.2,
+   "MR. ROSENBERG",
+   "Yes. Yes, they did say that."
+  ],
+  [
+   146.26,
+   "QUESTION",
+   "Yes. It isn't that the statute requires that result. They said that kind of a search is lawful. So, I guess what we have to decide is whether under the Federal Constitution that's correct."
+  ],
+  [
+   160.26,
+   "MR. ROSENBERG",
+   "That's correct, Your Honor. In March of 1996, Mr. Knowles was pulled over for speeding in Newton, Iowa. In all respects, this was a routine traffic encounter. Mr. Knowles was obedient to the single deterrent to pull over. He produced a valid driver's license. A computer check revealed that there were no warrants for his arrest, and the police officer testified that he had no suspicion --"
+  ],
+  [
+   185.62,
+   "QUESTION",
+   "Mr. Rosenberg, could you just back up for a minute because in your answer to Justice O'Connor, you said something that I didn't understand you had challenged. That is, I didn't understand that you had contested the authority to make a full custodial arrest for speeding. You had only contested that if they don't and they merely give him a citation, then they can't search. But I hadn't realized that you had raised the question that Justice Stewart left over in the Gustafson case,"
+  ]
+ ],
+ "opinion": null,
+ "case": "97-7597",
+ "year": "1998",
+ "page_url": "https://www.supremecourt.gov/oral_arguments/audio/1998/97-7597",
+ "mp3_url": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/1998/97-7597/19981103a_97-7597.delivery.mp3",
+ "pdf_url": "https://www.supremecourt.gov/pdfs/transcripts/1998/97-7597_11-03-1998.pdf",
+ "model": "medium.en",
+ "duration": 3488.078367,
+ "asr_elapsed_s": 1935.1,
+ "asr_words": 9327,
+ "official_words": 9478,
+ "matched": 8969,
+ "shared": 9,
+ "clamped": 0,
+ "trimmed": 30,
+ "rewindowed": 0,
+ "match_rate": 94.62966870647816,
+ "turns": 260,
+ "laugh_markers": 10,
+ "mp3_bytes": 27929987,
+ "pauses": 410,
+ "checks": {
+  "time_order": {
+   "ok": true,
+   "detail": "0 words start before the previous word; 0 words end before they start"
+  },
+  "max_duration": {
+   "ok": true,
+   "detail": "0 words longer than 3 s outside laugh positions",
+   "examples": [],
+   "numbers": []
+  },
+  "short_words": 317,
+  "match_rate": {
+   "ok": true,
+   "detail": "94.63% (threshold 85%)"
+  }
+ },
+ "generated": "2026-12-13"
+}
