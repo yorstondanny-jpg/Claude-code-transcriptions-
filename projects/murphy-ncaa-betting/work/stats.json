@@ -1,0 +1,234 @@
+{
+ "pdf_url_arg": null,
+ "mp3_url_arg": null,
+ "terms": [],
+ "mentions": null,
+ "laugh_rows": [
+  {
+   "t": 451.1,
+   "next": 452.86,
+   "speaker": "JUSTICE BREYER",
+   "before": "that -- Okay. And then -- -- obstructs the accomplishment of a federal objective. Now, I'm seeing this, I think. Is this your argument? And don't just say yes if it isn't, please.",
+   "pause": 1.76,
+   "loud_s": 0.5,
+   "mean_over": 26.1,
+   "peak_over": 36.0,
+   "size": "medium"
+  },
+  {
+   "t": 509.62,
+   "next": 509.62,
+   "speaker": "MR. OLSON",
+   "before": "how to legislate, in which case it is the state and not the person who becomes the subject of a federal law. I wish I'd said that myself, Justice Breyer.",
+   "pause": 0.0,
+   "loud_s": 0.0,
+   "mean_over": null,
+   "peak_over": null,
+   "size": "under speech"
+  },
+  {
+   "t": 2505.98,
+   "next": 2506.42,
+   "speaker": "JUSTICE BREYER",
+   "before": "\"state-sponsored\" there. \"State-sponsored\" means legislation, and therefore, there is no interstate policy other than the interstate policy of telling the states what to do. Can I amend my answer? Yes.",
+   "pause": 0.44,
+   "loud_s": 0.05,
+   "mean_over": 9.9,
+   "peak_over": 16.0,
+   "size": "small"
+  },
+  {
+   "t": 3451.12,
+   "next": 3451.62,
+   "speaker": "MR. OLSON",
+   "before": "Mr. Olson. Thank you, Your Honor. May it please the Court: If I've got your argument right just now, just say yes. Otherwise forget it. You had it right before.",
+   "pause": 0.5,
+   "loud_s": 0.2,
+   "mean_over": 24.6,
+   "peak_over": 32.7,
+   "size": "small"
+  }
+ ],
+ "long_qs": null,
+ "long_n": 0,
+ "quote_rows": null,
+ "quotes": [],
+ "silence_db": -48.4,
+ "opening_start": 16.12,
+ "opening": [
+  [
+   16.12,
+   "MR. OLSON",
+   "Thank you, Mr. Chief Justice, and may it please the Court: One of the most important decisions made at the Constitutional Convention in 1787 was replacing the failed confederacy that governed states with a national government that could regulate individuals but not states. In the words of this Court in the New York case, Congress may regulate interstate commerce directly, but it may not regulate states' regulation of interstate commerce."
+  ],
+  [
+   50.66,
+   "JUSTICE GINSBURG",
+   "Mr. Olson, isn't that what the government does whenever it preempts state laws? It says you can't regulate."
+  ],
+  [
+   59.92,
+   "MR. OLSON",
+   "When -- when the government preempts state laws, the government -- the federal government has initially taken the position or taken an action to regulate interstate commerce in some respect, and when it does that, this Court has repeatedly held, it may preempt contradictory or inconsistent state laws. But --"
+  ],
+  [
+   79.68,
+   "JUSTICE SOTOMAYOR",
+   "So what do you make of FERC?"
+  ],
+  [
+   81.24,
+   "MR. OLSON",
+   "Pardon?"
+  ],
+  [
+   82.24,
+   "JUSTICE SOTOMAYOR",
+   "What do you make of FERC? FERC, the government gave the state a choice."
+  ],
+  [
+   88.22,
+   "MR. OLSON",
+   "Yes."
+  ],
+  [
+   88.7,
+   "JUSTICE SOTOMAYOR",
+   "Regulate this way or don't regulate at all."
+  ],
+  [
+   92.5,
+   "MR. OLSON",
+   "That's right. It --"
+  ],
+  [
+   93.16,
+   "JUSTICE SOTOMAYOR",
+   "And we won't either."
+  ],
+  [
+   93.74,
+   "MR. OLSON",
+   "It gave -- it gave the states a choice in conjunction with the regulation of the area that was being --"
+  ],
+  [
+   99.84,
+   "JUSTICE SOTOMAYOR",
+   "No, there were federal standards."
+  ],
+  [
+   101.94,
+   "MR. OLSON",
+   "Yes."
+  ],
+  [
+   102.3,
+   "JUSTICE SOTOMAYOR",
+   "The states were told: Accept them or don't."
+  ],
+  [
+   105.46,
+   "MR. OLSON",
+   "Yes."
+  ],
+  [
+   105.66,
+   "JUSTICE SOTOMAYOR",
+   "But if you don't, you won't regulate, neither will we."
+  ],
+  [
+   110.0,
+   "MR. OLSON",
+   "The --"
+  ],
+  [
+   111.38,
+   "JUSTICE SOTOMAYOR",
+   "So --"
+  ],
+  [
+   111.98,
+   "MR. OLSON",
+   "As a matter of fact, what the consequence of that is that the -- the states could regulate according to the standards established by the federal government with respect to the regulation of interstate commerce, and if the states chose not to do that, the field was left to the federal government. This is a direct -- PASPA is a direct command to the states without any effort to regulate sports wagering. It's --"
+  ],
+  [
+   136.88,
+   "JUSTICE BREYER",
+   "Well, the Airline Deregulation Act is the obvious example."
+  ],
+  [
+   141.42,
+   "MR. OLSON",
+   "Yes, and the Airline Deregulation Act is a very, very good example because in that case, the Congress of the United States took a wide responsibility with respect to airline deregulation. Airline regulation, as a matter of fact, that statute has -- has a panoply of provisions regulating airlines in various different respects, including --"
+  ],
+  [
+   161.12,
+   "JUSTICE BREYER",
+   "No, but suppose they hadn't. I mean, they said we don't want the price and routes of airlines de-regulated, period. We don't want to regulate it."
+  ],
+  [
+   167.96,
+   "MR. OLSON",
+   "Well, the --"
+  ],
+  [
+   168.04,
+   "JUSTICE BREYER",
+   "That's the federal statute, and it says, now, states, you can't regulate them and we don't regulate their prices. Free market does. Okay? Here, they say -- imagine -- they say we're not going to regulate sports gambling at all. We're not going to forbid it. And we don't want you or we -- you know, we want you to forbid it. I mean, you can -- you see the analogy."
+  ],
+  [
+   190.54,
+   "MR. OLSON",
+   "I do see the analogy."
+  ],
+  [
+   191.82,
+   "JUSTICE BREYER",
+   "Okay. So we --"
+  ],
+  [
+   191.98,
+   "MR. OLSON",
+   "And the Morales case to which you're referring has -- discusses in"
+  ]
+ ],
+ "opinion": null,
+ "case": "16-476",
+ "year": "2017",
+ "page_url": "https://www.supremecourt.gov/oral_arguments/audio/2017/16-476",
+ "mp3_url": "https://www.supremecourt.gov/media/audio/mp3files/16-476.mp3",
+ "pdf_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2017/16-476_6h78.pdf",
+ "model": "medium.en",
+ "duration": 3818.016,
+ "asr_elapsed_s": 2271.3,
+ "asr_words": 10540,
+ "official_words": 10852,
+ "matched": 10271,
+ "shared": 6,
+ "clamped": 0,
+ "trimmed": 9,
+ "rewindowed": 0,
+ "match_rate": 94.64614817545153,
+ "turns": 275,
+ "laugh_markers": 4,
+ "mp3_bytes": 30544365,
+ "pauses": 287,
+ "checks": {
+  "time_order": {
+   "ok": true,
+   "detail": "0 words start before the previous word; 0 words end before they start"
+  },
+  "max_duration": {
+   "ok": true,
+   "detail": "0 words longer than 3 s outside laugh positions",
+   "examples": [],
+   "numbers": []
+  },
+  "short_words": 353,
+  "match_rate": {
+   "ok": true,
+   "detail": "94.65% (threshold 85%)"
+  }
+ },
+ "generated": "2026-12-15"
+}
