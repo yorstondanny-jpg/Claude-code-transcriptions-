@@ -1,0 +1,310 @@
+{
+ "pdf_url_arg": null,
+ "mp3_url_arg": null,
+ "terms": [],
+ "mentions": null,
+ "laugh_rows": [
+  {
+   "t": 2505.932,
+   "next": 2506.392,
+   "speaker": "JUSTICE BREYER",
+   "before": "\"state-sponsored\" there. \"State-sponsored\" means legislation, and therefore, there is no interstate policy other than the interstate policy of telling the states what to do. Can I amend my answer? Yes.",
+   "pause": 0.46,
+   "loud_s": 0.0,
+   "mean_over": 5.5,
+   "peak_over": 9.5,
+   "size": "small"
+  },
+  {
+   "t": 3451.112,
+   "next": 3451.632,
+   "speaker": "MR. OLSON",
+   "before": "Mr. Olson. Thank you, Your Honor. May it please the Court: If I've got your argument right just now, just say yes. Otherwise forget it. You had it right before.",
+   "pause": 0.52,
+   "loud_s": 0.2,
+   "mean_over": 24.6,
+   "peak_over": 32.7,
+   "size": "small"
+  }
+ ],
+ "long_qs": null,
+ "long_n": 0,
+ "quote_rows": null,
+ "quotes": [],
+ "silence_db": -48.4,
+ "opening_start": null,
+ "opening": [],
+ "opinion": {
+  "case_url": "https://api.oyez.org/cases/2017/16-476",
+  "page_url": "https://www.oyez.org/cases/2017/16-476",
+  "found": true,
+  "count": 1,
+  "title": "Opinion Announcement - May 14, 2018",
+  "media_url": "https://api.oyez.org/case_media/opinion_announcement_audio/24732",
+  "mp3_url": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/2017/16-476/16-476_20180514-opinion.delivery.mp3",
+  "duration": 212.035918,
+  "mp3_bytes": 878022,
+  "asr_elapsed_s": 109.4,
+  "trimmed": 0,
+  "rewindowed": 0,
+  "gaps_filled": [],
+  "speaker_turns": 2,
+  "speakers_inferred": 0,
+  "oyez_agree": [
+   436,
+   448,
+   445
+  ],
+  "diffs": [
+   [
+    9.98,
+    "Alito,",
+    ""
+   ],
+   [
+    80.14,
+    "a",
+    "the"
+   ],
+   [
+    85.44,
+    "has",
+    "is"
+   ],
+   [
+    98.62,
+    "",
+    "a"
+   ],
+   [
+    118.22,
+    "preempts",
+    "preempt"
+   ],
+   [
+    166.64,
+    "Congress's",
+    "Congress'"
+   ],
+   [
+    205.28,
+    "Breyer",
+    "Breye"
+   ]
+  ],
+  "dropped": [],
+  "redone": [
+   [
+    0.64,
+    "No. 16 -476,",
+    "number 16476,"
+   ]
+  ],
+  "words": 448,
+  "opening": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "In Case number 16476, Murphy v. NCAA, and the consolidated case, Justice Alito has the opinion of the Court."
+   ],
+   [
+    9.98,
+    "JUSTICE ALITO",
+    "Alito, these cases concern the constitutionality of provisions of the Federal law called the Professional and Amateur Sports Protection Act, or PASPA. Among other things, PASPA makes it unlawful for a State to authorize sports gambling schemes. In 2014, the New Jersey legislature enacted a law that had the effect of authorizing sports gambling at casinos in Atlantic City and at horse racing tracks. The major professional sports leagues and the NCAA filed suit to enjoin the implementation of this law, arguing that it violates PASPA. Defending the law, New Jersey argued that the PASPA provision prohibiting State authorization of sports gambling is unconstitutional under this Court's anti-commandeering doctrine. The United States Court of Appeals for the Third Circuit rejected New Jersey's argument, and we now reverse. Although the term anti-commandeering sounds arcane, the anti-commandeering doctrine actually simply recognizes a fundamental feature of our Constitution's design. Under the Constitution, Congress has granted certain enumerated powers. They are considerable, but they are not unlimited. And conspicuously, absent from the list of powers granted to Congress is the authority to compel State legislature either to enact or to refrain from enacting legislation. In exercising the powers given to it by the Constitution, Congress may directly regulate the activities of private parties, and when the Federal regulation of private conduct conflicts with State law, Federal law preempts State law under the Supremacy Clause. But Congress lacks the authority to issue orders directly to a State legislature, and that is precisely what PASPA does in prohibiting a State from authorizing sports gambling. This provision does not regulate private conduct, but instead purports to regulate State legislatures. The Constitution does not give the Federal government that power. We therefore hold that the PASPA provision outlawing State authorization of sports gambling is unconstitutional. We reach a similar conclusion with respect to a provision prohibiting State licensing of sports gambling schemes. In light of our conclusion that these provisions exceed Congress's authority, we have considered whether the remaining provisions of PASPA can be severed or whether they, too, must fall. PASPA sets out an integrated scheme with the prohibition of State authorization"
+   ]
+  ],
+  "full_text": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "In Case number 16476, Murphy v. NCAA, and the consolidated case, Justice Alito has the opinion of the Court."
+   ],
+   [
+    9.98,
+    "JUSTICE ALITO",
+    "Alito, these cases concern the constitutionality of provisions of the Federal law called the Professional and Amateur Sports Protection Act, or PASPA. Among other things, PASPA makes it unlawful for a State to authorize sports gambling schemes. In 2014, the New Jersey legislature enacted a law that had the effect of authorizing sports gambling at casinos in Atlantic City and at horse racing tracks. The major professional sports leagues and the NCAA filed suit to enjoin the implementation of this law, arguing that it violates PASPA. Defending the law, New Jersey argued that the PASPA provision prohibiting State authorization of sports gambling is unconstitutional under this Court's anti-commandeering doctrine. The United States Court of Appeals for the Third Circuit rejected New Jersey's argument, and we now reverse. Although the term anti-commandeering sounds arcane, the anti-commandeering doctrine actually simply recognizes a fundamental feature of our Constitution's design. Under the Constitution, Congress has granted certain enumerated powers. They are considerable, but they are not unlimited. And conspicuously, absent from the list of powers granted to Congress is the authority to compel State legislature either to enact or to refrain from enacting legislation. In exercising the powers given to it by the Constitution, Congress may directly regulate the activities of private parties, and when the Federal regulation of private conduct conflicts with State law, Federal law preempts State law under the Supremacy Clause. But Congress lacks the authority to issue orders directly to a State legislature, and that is precisely what PASPA does in prohibiting a State from authorizing sports gambling. This provision does not regulate private conduct, but instead purports to regulate State legislatures. The Constitution does not give the Federal government that power. We therefore hold that the PASPA provision outlawing State authorization of sports gambling is unconstitutional. We reach a similar conclusion with respect to a provision prohibiting State licensing of sports gambling schemes. In light of our conclusion that these provisions exceed Congress's authority, we have considered whether the remaining provisions of PASPA can be severed or whether they, too, must fall. PASPA sets out an integrated scheme with the prohibition of State authorization and licensing at the center. Without those provisions, we conclude the rest of the law cannot stand. For these reasons, the decision of the court of appeals is reversed. Justice Thomas has filed a concurring opinion. Justice Breyer has filed an opinion concurring in part and dissenting in part. Justice Ginsburg has filed a dissenting opinion in which Justice Breyer has joined in part, and Justice Sotomayor has joined in full."
+   ]
+  ],
+  "sentences": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "In Case number 16476, Murphy v. NCAA, and the consolidated case, Justice Alito has the opinion of the Court."
+   ],
+   [
+    9.98,
+    "JUSTICE ALITO",
+    "Alito, these cases concern the constitutionality of provisions of the Federal law called the Professional and Amateur Sports Protection Act, or PASPA."
+   ],
+   [
+    21.44,
+    "JUSTICE ALITO",
+    "Among other things, PASPA makes it unlawful for a State to authorize sports gambling schemes."
+   ],
+   [
+    28.62,
+    "JUSTICE ALITO",
+    "In 2014, the New Jersey legislature enacted a law that had the effect of authorizing sports gambling at casinos in Atlantic City and at horse racing tracks."
+   ],
+   [
+    41.58,
+    "JUSTICE ALITO",
+    "The major professional sports leagues and the NCAA filed suit to enjoin the implementation of this law, arguing that it violates PASPA."
+   ],
+   [
+    52.6,
+    "JUSTICE ALITO",
+    "Defending the law, New Jersey argued that the PASPA provision prohibiting State authorization of sports gambling is unconstitutional under this Court's anti-commandeering doctrine."
+   ],
+   [
+    65.34,
+    "JUSTICE ALITO",
+    "The United States Court of Appeals for the Third Circuit rejected New Jersey's argument, and we now reverse."
+   ],
+   [
+    71.78,
+    "JUSTICE ALITO",
+    "Although the term anti-commandeering sounds arcane, the anti-commandeering doctrine actually simply recognizes a fundamental feature of our Constitution's design."
+   ],
+   [
+    83.34,
+    "JUSTICE ALITO",
+    "Under the Constitution, Congress has granted certain enumerated powers."
+   ],
+   [
+    88.0,
+    "JUSTICE ALITO",
+    "They are considerable, but they are not unlimited."
+   ],
+   [
+    91.44,
+    "JUSTICE ALITO",
+    "And conspicuously, absent from the list of powers granted to Congress is the authority to compel State legislature either to enact or to refrain from enacting legislation."
+   ],
+   [
+    104.66,
+    "JUSTICE ALITO",
+    "In exercising the powers given to it by the Constitution, Congress may directly regulate the activities of private parties, and when the Federal regulation of private conduct conflicts with State law, Federal law preempts State law under the Supremacy Clause."
+   ],
+   [
+    121.22,
+    "JUSTICE ALITO",
+    "But Congress lacks the authority to issue orders directly to a State legislature, and that is precisely what PASPA does in prohibiting a State from authorizing sports gambling."
+   ],
+   [
+    134.58,
+    "JUSTICE ALITO",
+    "This provision does not regulate private conduct, but instead purports to regulate State legislatures."
+   ],
+   [
+    141.14,
+    "JUSTICE ALITO",
+    "The Constitution does not give the Federal government that power."
+   ],
+   [
+    145.46,
+    "JUSTICE ALITO",
+    "We therefore hold that the PASPA provision outlawing State authorization of sports gambling is unconstitutional."
+   ],
+   [
+    153.48,
+    "JUSTICE ALITO",
+    "We reach a similar conclusion with respect to a provision prohibiting State licensing of sports gambling schemes."
+   ],
+   [
+    162.08,
+    "JUSTICE ALITO",
+    "In light of our conclusion that these provisions exceed Congress's authority, we have considered whether the remaining provisions of PASPA can be severed or whether they, too, must fall."
+   ],
+   [
+    175.42,
+    "JUSTICE ALITO",
+    "PASPA sets out an integrated scheme with the prohibition of State authorization and licensing at the center."
+   ],
+   [
+    183.12,
+    "JUSTICE ALITO",
+    "Without those provisions, we conclude the rest of the law cannot stand."
+   ],
+   [
+    187.7,
+    "JUSTICE ALITO",
+    "For these reasons, the decision of the court of appeals is reversed."
+   ],
+   [
+    192.24,
+    "JUSTICE ALITO",
+    "Justice Thomas has filed a concurring opinion."
+   ],
+   [
+    195.2,
+    "JUSTICE ALITO",
+    "Justice Breyer has filed an opinion concurring in part and dissenting in part."
+   ],
+   [
+    200.52,
+    "JUSTICE ALITO",
+    "Justice Ginsburg has filed a dissenting opinion in which Justice Breyer has joined in part, and Justice Sotomayor has joined in full."
+   ]
+  ],
+  "lines": [
+   [
+    "CHIEF JUSTICE ROBERTS",
+    0.0,
+    9.0,
+    19
+   ],
+   [
+    "JUSTICE ALITO",
+    9.98,
+    210.66,
+    426
+   ]
+  ],
+  "checks": {
+   "order_bad": 0,
+   "long_bad": []
+  },
+  "show_full": false,
+  "mention_terms": [],
+  "mentions": null
+ },
+ "case": "16-476",
+ "year": "2017",
+ "page_url": "https://www.supremecourt.gov/oral_arguments/audio/2017/16-476",
+ "mp3_url": "https://www.supremecourt.gov/media/audio/mp3files/16-476.mp3",
+ "pdf_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2017/16-476_6h78.pdf",
+ "model": "medium.en",
+ "duration": 3818.016,
+ "asr_elapsed_s": 1001.9,
+ "asr_words": 4572,
+ "official_words": 4656,
+ "matched": 4422,
+ "shared": 3,
+ "clamped": 0,
+ "trimmed": 4,
+ "rewindowed": 0,
+ "match_rate": 94.97422680412372,
+ "turns": 95,
+ "laugh_markers": 2,
+ "mp3_bytes": 30544365,
+ "pauses": 114,
+ "checks": {
+  "time_order": {
+   "ok": true,
+   "detail": "0 words start before the previous word; 0 words end before they start"
+  },
+  "max_duration": {
+   "ok": true,
+   "detail": "0 words longer than 3 s outside laugh positions",
+   "examples": [],
+   "numbers": []
+  },
+  "short_words": 104,
+  "match_rate": {
+   "ok": true,
+   "detail": "94.97% (threshold 85%)"
+  }
+ },
+ "generated": "2026-12-16"
+}
