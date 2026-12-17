@@ -1,0 +1,91 @@
+{
+ "pdf_url_arg": null,
+ "mp3_url_arg": null,
+ "terms": [],
+ "mentions": null,
+ "laugh_rows": [
+  {
+   "t": 3630.37,
+   "next": 3630.37,
+   "speaker": "MS. BLATT",
+   "before": "ever be dispositive? No. So let me be clear. A district court -- and it sounds like we would have lost had you been the trial court -- could rule against us --",
+   "pause": 0.0,
+   "loud_s": 0.0,
+   "mean_over": null,
+   "peak_over": null,
+   "size": "under speech"
+  }
+ ],
+ "long_qs": null,
+ "long_n": 0,
+ "quote_rows": null,
+ "quotes": [],
+ "silence_db": -61.9,
+ "opening_start": 11.84,
+ "opening": [
+  [
+   11.84,
+   "MS. ROSS",
+   "Mr. Chief Justice, and may it please the Court: It is a fundamental principle of trademark law that no party can obtain a trademark for a generic term like \"wine,\" \"cotton,\" or \"grain.\" As Judge Friendly explained and as the Lanham Act confirmed, a generic term is never entitled to trademark protection no matter how much money and effort the user has poured into promoting the sale of its merchandise and what success it has achieved in securing public identification. In other words, secondary meaning or acquired distinctiveness is simply irrelevant to generic terms. That principle controls here. It is undisputed that \"booking\" is generic for the hotel reservation services Respondent provides. Respondent thus could not federally register \"Booking.\" Nor could Respondent register \"Booking Company\" or \"Booking Inc.\" In Goodyear, this Court held that the mere addition of an entity designation like \"Company\" or \"Inc.\" to an unprotectable term does not create a protectable mark. That is because those terms indicate only that parties have formed an association or partnership to deal in the relevant goods. By prohibiting a first adopter from obtaining a trademark in a phrase like \"Booking Inc.,\" Goodyear ensured that no party can monopolize a generic term. The same result should apply to Booking.com. The addition of \".com\" is the on-line equivalent of \"Company\" or \"Inc.\" It conveys only that Respondent provides its services via a commercial website on the Internet. There is no sound reason for Respondent to be able to federally register \"Booking.com\" as a trademark when it couldn't register \"Booking, Inc.\" Registration would effectively give Respondent a monopoly on the words \"Booking.com\" and would interfere with competitors' ability to use similar domain names. That's particularly problematic because it's how the Internet works. Only one entity can obtain the contractual rights to a domain name at a time. So Respondent already enjoys significant competitive advantages that brick-and-mortar equivalents like \"Booking Inc.\" would lack. That same feature of the Internet also means that if Respondent's survey evidence is enough to obtain federal trademark registration, that nearly every generic.com business can do the same. Because domain names are one of a kind, a significant portion of the public will always understand a generic \".com\" term to refer to a specific business, even if it is not familiar with the particular business at issue --"
+  ],
+  [
+   151.9,
+   "CHIEF JUSTICE ROBERTS",
+   "Counsel --"
+  ],
+  [
+   152.096,
+   "MS. ROSS",
+   "-- thus resulting in --"
+  ],
+  [
+   152.684,
+   "CHIEF JUSTICE ROBERTS",
+   "-- counsel, you mentioned the Goodyear case, but you did not quote the language from the trademark statute that is at issue here. That language says that the primary significance of the mark to the public shall be the test for determining whether the mark has become generic. Now the Goodyear case had a different test, an absolute rule. And it seems to me that, in trying to decide what Congress had in mind, it makes more sense to follow the language that Congress chose in the statute rather"
+  ]
+ ],
+ "opinion": {
+  "case_url": "https://api.oyez.org/cases/2019/19-46",
+  "page_url": "https://www.oyez.org/cases/2019/19-46",
+  "found": false,
+  "count": 0
+ },
+ "case": "19-46",
+ "year": "2019",
+ "page_url": "https://www.supremecourt.gov/oral_arguments/audio/2019/19-46",
+ "mp3_url": "https://www.supremecourt.gov/media/audio/mp3files/19-46.mp3",
+ "pdf_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2019/19-46_bq7d.pdf",
+ "model": "medium.en",
+ "duration": 4550.928,
+ "asr_elapsed_s": 3584.2,
+ "asr_words": 9628,
+ "official_words": 9829,
+ "matched": 9090,
+ "shared": 8,
+ "clamped": 0,
+ "trimmed": 19,
+ "rewindowed": 0,
+ "match_rate": 92.48143249567606,
+ "turns": 140,
+ "laugh_markers": 1,
+ "mp3_bytes": 36407661,
+ "pauses": 425,
+ "checks": {
+  "time_order": {
+   "ok": true,
+   "detail": "0 words start before the previous word; 0 words end before they start"
+  },
+  "max_duration": {
+   "ok": true,
+   "detail": "0 words longer than 3 s outside laugh positions",
+   "examples": [],
+   "numbers": []
+  },
+  "short_words": 281,
+  "match_rate": {
+   "ok": true,
+   "detail": "92.48% (threshold 85%)"
+  }
+ },
+ "generated": "2026-12-17"
+}
