@@ -1,0 +1,114 @@
+{
+ "pdf_url_arg": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2004/04-108.pdf",
+ "mp3_url_arg": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/2004/04-108/20050222a_04-108.delivery.mp3",
+ "terms": [],
+ "mentions": null,
+ "laugh_rows": [],
+ "long_qs": null,
+ "long_n": 0,
+ "quote_rows": null,
+ "quotes": [],
+ "silence_db": -49.5,
+ "opening_start": 1530.949,
+ "opening": [
+  [
+   1530.949,
+   "JUSTICE SOUTER",
+   "make this a quick question. Why do you think it is necessary, given your position, why do you think it's necessary to adopt the test you've just articulated as distinct simply from a good faith requirement. So that if somebody objected and offered to prove bad faith, that would be in effect a defense for the taking?"
+  ],
+  [
+   1553.969,
+   "MR. BULLOCK",
+   "Your Honor, because that does not really provide any protection to property owners. The intent to benefit a private party, and the intent to benefit the public are really one and the same in these types of condemnations. And we believe it is imperative at a minimum because the condemnations are dependent upon private parties even being successful that there has to be reasonable foreseeable uses. And also, if this Court so chooses, minimum standards in place to ensure that those benefits actually go to the public. I would like to reserve the remainder of my time."
+  ],
+  [
+   1586.249,
+   "JUSTICE O'CONNOR",
+   "Very well. Mr. Horton."
+  ],
+  [
+   1599.649,
+   "MR. HORTON",
+   "Justice O'Connor, and may it please the Court: The principal purpose of the takings clause is to provide for just compensation. Now, I want to very briefly state two reasons why you do not want to make a -"
+  ],
+  [
+   1613.049,
+   "JUSTICE O'CONNOR",
+   "Well, but it has to be for a valid public use."
+  ],
+  [
+   1615.809,
+   "MR. HORTON",
+   "Yes, it does, Your Honor."
+  ],
+  [
+   1616.629,
+   "JUSTICE O'CONNOR",
+   "Okay."
+  ],
+  [
+   1617.329,
+   "MR. HORTON",
+   "I completely agree with that, but if the primary purpose of the takings clause is not to regulate legislative determinations of that, but it seems to me that what the opposition is asking for is two tests. One for Berman and Midkiff and National Railroad, and another test for Kelo. There is no principle basis for a court to make what is really a value judgment about whether a long-term plan to revive an economically depressed city is a public use of a higher or lower rank constitutionally -"
+  ],
+  [
+   1654.489,
+   "JUSTICE BREYER",
+   "But he doesn't -- he doesn't, his second test does not adopt that. The second test which he was arguing at the end is just that there has to be a reasonable assurance that the public use, and it could include all those things, will in fact take place."
+  ],
+  [
+   1667.789,
+   "MR. HORTON",
+   "Yes, Justice Breyer. And I noted his remark because that's actually in concession because that's the test the Connecticut Supreme Court imposed. And they have -"
+  ],
+  [
+   1675.989,
+   "JUSTICE BREYER",
+   "That may be, but what do you think of that test?"
+  ],
+  [
+   1677.869,
+   "MR. HORTON",
+   "I don't, I don't agree. I don't think it's necessary to do that, because if you have that test, you have to say, well, what do I do about, about other areas than this. Berman is an excellent example of that, because as Justice Ginsburg said, Mr. Berman's property was not blighted. You needed to take Mr. Berman's property in order for the economic development that was going to occur later on. And the question is, was it reasonably assured that the economic development -- in fact, some of the other side's amicus briefs say that that worked out terribly down"
+  ]
+ ],
+ "opinion": null,
+ "case": "04-108",
+ "year": "2004",
+ "page_url": "https://www.supremecourt.gov/oral_arguments/audio/2004/04-108",
+ "mp3_url": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/2004/04-108/20050222a_04-108.delivery.mp3",
+ "pdf_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2004/04-108.pdf",
+ "model": "medium.en",
+ "duration": 3580.36898,
+ "asr_elapsed_s": 862.6,
+ "asr_words": 2618,
+ "official_words": 2623,
+ "matched": 2453,
+ "shared": 0,
+ "clamped": 0,
+ "trimmed": 5,
+ "rewindowed": 0,
+ "match_rate": 93.51887152115899,
+ "turns": 74,
+ "laugh_markers": 0,
+ "mp3_bytes": 28668312,
+ "pauses": 83,
+ "checks": {
+  "time_order": {
+   "ok": true,
+   "detail": "0 words start before the previous word; 0 words end before they start"
+  },
+  "max_duration": {
+   "ok": true,
+   "detail": "0 words longer than 3 s outside laugh positions",
+   "examples": [],
+   "numbers": []
+  },
+  "short_words": 69,
+  "match_rate": {
+   "ok": true,
+   "detail": "93.52% (threshold 85%)"
+  }
+ },
+ "generated": "2026-12-18"
+}
