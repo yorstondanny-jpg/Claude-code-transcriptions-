@@ -1,0 +1,374 @@
+[
+ {
+  "speaker": "MR. FALK",
+  "s": 0.0,
+  "e": 5.3,
+  "text": "Good morning, may it please the court. Good morning. To answer a question that was asked in the..."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 5.3,
+  "e": 7.32,
+  "text": "Can you tell us who you are first? I'm sorry, you're on."
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 7.62,
+  "e": 88.3,
+  "text": "I'm Jerry Falk, on behalf of the Appellant. Thank you. To answer a question that was posed in the previous case, although I don't think it matters to the outcome of mine, Vernor, the proponent of the defense, has the burden of proof and we've cited some cases that say that on pages 22 to 23 of our opening brief in this case. Of the three cases that you are hearing this morning, this one has the greatest potential economic impact. Mr. Vernor's theory attacks the business model used in the software industry that has been used for upwards of 30 years. Software companies regularly grant licenses to the software copies they distribute rather than transfer them outright, sell them outright, and the license rights are typically subject to material restrictions both on transfer and on use. Vernor seeks a ruling today that would convert these standard software arrangements into outright sales for purposes of copyright law. That would destroy the business model used in the industry and make software routinely subject to resale."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 88.66,
+  "e": 99.98,
+  "text": "Well, if we ruled in favor of Vernor, if we ruled in your favor that Vernor is not entitled to claim the benefit of the first sale doctrine, is there a way for us to restrict our holding to the software context?"
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 100.58,
+  "e": 142.32,
+  "text": "Well, I don't think so, I'd be candid. I think that in theory, the same rule could apply to books, CDs, and DVDs, but that has always been true. After all, the law on this, I hope to persuade you, has been settled in this circuit for quite some time, but book publishers and CD manufacturers don't distribute to consumers in a shrink -wrapped way with a license. They may be shrink -wrapped for other reasons, but they don't purport to be licensed. Books have always been sold at the bookstore and CDs at the record store."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 142.32,
+  "e": 150.02,
+  "text": "That would stop them from changing that model, right? So the book could go out with a shrink -wrapped license and then put the libraries out of business, is that?"
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 152.14,
+  "e": 191.06,
+  "text": "I think in theory, they could be shrink -wrapped and sold on a licensed model, and that has always been so. There are commercial reasons why they don't do that, and there are no particularly good commercial reasons for their doing it. All of the reasons explained in the briefs and we'll touch on today, time permitting, that have always impelled the software industry to use a licensing model, have no corresponding benefits to book publishers or CD issuers, and so there's no particular business reason to do that. They would enormously alienate their customers if they were to do it."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 191.24,
+  "e": 194.78,
+  "text": "Is it just the use of copying that distinguishes your product?"
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 194.78,
+  "e": 255.96,
+  "text": "No, it's certainly one of them, but it's more than that. It has to do with the way software is marketed in part with differential pricing. You recall from the brief discussion of educational licenses, which are sometimes free and in any event discounted. They couldn't do that if that software disk could be sold to anybody, and of course the new buyer is not in privity with the software company, so the contract terms wouldn't bind the new buyer. So software licenses for educational purposes, if they were converted into software sales, those disks could be readily resold to commercial users, and that would preclude as a practical matter educational licenses. The whole differential pricing model that is so important in the software industry because they can tailor the price to the use or uses that the buyer will put it to."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 256.5,
+  "e": 277.1,
+  "text": "Let me ask you this. We have a number of cases looking at what makes a license a license in this context, but it doesn't seem like we could just say anyone who puts the word license on a piece of paper has created a license. Where should we draw the line or do we not have to reach that in this case?"
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 277.1,
+  "e": 377.02,
+  "text": "Well, I'm sure you would want to make your ruling as clear as possible. I think you have done it already. Judges like bright lines, and so that we can say, okay, this makes sense. And so do litigants, and so do private citizens, but I think you have a bright line, at least a very good guidance in the more recent cases in the circuit, which have said where you have a license. And substantial or material restrictions on transfer, and to that I would add end use. I don't know that it's necessary, but it's an additional point. Where you have a license and material restrictions on transfer and material restrictions on use, which you typically have in a software context, then you have so many sticks from the original bundle withheld from the licensee that you can confidently say this is not a sale. I think it's important when you think about these kinds of transactions to recall that the disk starts with the software company. The software company creates the software, they manufacture the disk, they put it in a box and package it, documentation and so forth, and they own it. At that point, they are clearly the owner. Now they transfer it to a customer. They define the terms on which they are willing to part with it and which sticks in the bundle they are conveying and which sticks they are..."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 377.02,
+  "e": 396.06,
+  "text": "But I look at significant restrictions. I take it that you're arguing against a requirement that one of those significant restrictions would have to be you have to send it back when you're done with it because Autodesk doesn't require that. So how do I tell the difference between a significant restriction and a restriction that doesn't rise to that level?"
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 396.34,
+  "e": 413.6,
+  "text": "Well, it would be a restriction that has some material consequence. There is no reason to require return of the software copy. When it is used and the customer doesn't want it anymore..."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 413.6,
+  "e": 419.28,
+  "text": "But if you had required that, that would be something that would be better for you under the current case law."
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 419.8,
+  "e": 423.16,
+  "text": "No, it wouldn't make any difference under the current case law, Judge Callahan."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 423.32,
+  "e": 433.84,
+  "text": "Well, if you had required that, wouldn't you be arguing that that was one of the things that we should consider and why there was a license? It would just make sense. I think that would be disingenuous to say you wouldn't argue that."
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 433.98,
+  "e": 436.52,
+  "text": "Oh, I would argue whatever is available."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 436.54,
+  "e": 439.22,
+  "text": "Yeah, it would be to your advantage if that were present, right?"
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 440.14,
+  "e": 459.66,
+  "text": "But it isn't required by any case law. The relevant case law on this, Hampton rejects that requirement as meaningful. DSC from the Second Circuit rejects that requirement as so do several district court cases. So it's not dispositive."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 459.84,
+  "e": 461.4,
+  "text": "Let's say it's not dispositive, but..."
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 461.4,
+  "e": 469.0,
+  "text": "More than not dispositive. It's meaningless. There's no reason to return it. It's a worthless piece of plastic."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 469.02,
+  "e": 477.48,
+  "text": "You say you own, though, which your client says they own. So if you own something, why aren't you getting it back? I mean, I think that's a reasonable question."
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 477.48,
+  "e": 549.98,
+  "text": "Because we're equally satisfied to have it rest in a drawer on a shelf or be destroyed. The value of ownership in this case, in this kind of situation, is control of use, not return, because it can be made for pennies. It has no reuse value to the software company. It's probably obsolete by the time anyone would send it back. This software is upgraded quite regularly. The software in this case had already been upgraded and replaced by more modern software. And then our customer, CTA, sold the old software. And that's what is the subject of this case. So there's no reason to... All we would be doing by that kind of a requirement, if this court were to say, that's what you have to do in order to have a valid software license and avoid the first sale doctrine, and software companies were to do that, it would be very good for business for the post office or the airlines or Federal Express. We owe a lot of waste of resources and it would accomplish absolutely nothing."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 550.0,
+  "e": 557.56,
+  "text": "Do you make any distinction between ownership of the disk and ownership of the copyright use?"
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 557.56,
+  "e": 564.36,
+  "text": "Yes, we own both and that's what this contract quite clearly spells out."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 566.6,
+  "e": 570.74,
+  "text": "But in law it is a significant distinction."
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 571.5,
+  "e": 581.56,
+  "text": "It's conceded we own the copyright and what we're disagreeing about in this case is who owns the copyright. And the license agreement is very clear on that."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 582.2,
+  "e": 600.64,
+  "text": "So you're saying that significant restrictions per wall data would be you can... we're limiting how you use it and we're limiting how you're transferring it. And that as long as the license has those two elements and calls itself a license, that would meet the wall data criteria. Is that what you're saying?"
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 600.66,
+  "e": 687.3,
+  "text": "Yes. And I believe that that's what this court has said in a consistent line of cases. Judge Canby, you referred to earlier that the Hampton case, that's exactly where I would start in the analysis because it's actually the first of the line of cases. So you start with Hampton which focused on the very issue of permanent possession versus necessity of return and also the one -time payment argument and rejected both of them and found that that transaction involved a sale. Now that wasn't a for sale case but the connection to the for sale doctrine was made in the Wise case which followed it and cited Hampton with approval and cited Hampton as dispositive of the for sale case. Something you said in Wise is very important for this case and I want to just quote it from page 1190 footnote 17 of Wise. With respect to the meaning of first sale, we adhere to the reasoning of Hampton and that's in the discussion of the return point and the one -time payment point. So the line between Hampton and its rejection of those factors is not dispositive and the first sale doctrine was drawn in Wise."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 688.04,
+  "e": 704.26,
+  "text": "Notwithstanding that line of cases, I guess I still have this question, why isn't this a question of state law? It's a contract agreement and our cases say we look at state law of contract unless it interferes with federal law or policy. Why wouldn't we look at the relevant state law?"
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 704.6,
+  "e": 775.14,
+  "text": "I think it is a somewhat mixed choice of law result. The cases do say that there has to be uniformity of the rule in order to have one national copyright system. But I think that you can extract from the cases that the starting point for analysis is state contract law. I don't think there's really any difference between what might be a federal common law rule and state contract rule in terms of the formation or interpretation of this contract. There's no real contract interpretation dispute here. The contract is clear enough. So then the question is does federal law somehow trump the party's characterization of the agreement in this case as a license with the reservation of several major sticks including the right of resale, the right to use it outside the western hemisphere is withheld, and there are other details of some import in the license agreement."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 775.36,
+  "e": 777.9,
+  "text": "Do you want to reserve your remaining two minutes for rebuttal?"
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 777.94,
+  "e": 781.36,
+  "text": "Yes, I meant to do that. Okay. I was so excited I forgot."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 781.36,
+  "e": 787.54,
+  "text": "I know you forgot to tell us your name and you just jumped right in. I saw you moving your lips out in the audience before you got here."
+ },
+ {
+  "speaker": "MR. FALK",
+  "s": 787.64,
+  "e": 790.72,
+  "text": "I'd better sit down if I answered your question, thank you."
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 795.64,
+  "e": 896.82,
+  "text": "Good morning. Good morning, your honor. My name is Greg Beck. I represent the appellee, Timothy Vernor. I'd like to start by trying to clear up what I think is a confusion in the word license. And the reason there's confusion as to this word is because Autodesk uses it and the software industry in general uses it in two different and inconsistent senses. First of all, a license as used in the Copyright Act itself is a grant of rights, a portion of the copyright owner's rights under the statute. So for example, you could grant someone a license to print copies of a book. And that's what happened in Hampton. Hampton was about assignment of the exclusive right to perform movies in a movie theater. So that's a case about assignment of rights. But the way that Autodesk uses the word license is a form of property transfer that is really sort of like a lease. If this agreement had been called a lease agreement and it had said that we are leasing the software to you and there is no other, everything else was the same, there is no periodic payments, no return date, nobody would believe that it's actually a lease. But the fact that Autodesk uses the word license throws this element of confusion in it by melding the concept of ownership of copyright and the concept of ownership of a copy. And I wanted to address what Judge Canby asked about whether how the disk itself, in the case of music, is different from the music that is stored on the disk."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 896.98,
+  "e": 917.24,
+  "text": "If you're moving on to that, before you move on to that, you just said it creates confusion. I don't understand why the use of the word license creates confusion. It's a concept both in federal and state law and we've upheld license agreements between the manufacturer and the recipient of software. So where is the confusion there?"
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 918.22,
+  "e": 959.72,
+  "text": "The term license in this context was developed by the software industry for the purpose of evading the first sale doctrine. That's what the Third Circuit said in the Step Saver versus Weiss case. And the reason it's confusing is because it's used in two senses. In the one sense, the license agreement says we are reserving, that we are granting or reserving certain rights and it says that that's the license. But in the other hand, it also treats it as if this is a limited form of title transfer, a limited form of property transfer in which no property is actually transferred but that Autodesk retains ownership of the physical object."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 959.72,
+  "e": 973.42,
+  "text": "And why is that not okay? We let parties contract fairly flexibly and this is an established form of contract. Is there something in state contract law or in federal copyright law that doesn't allow that sort of contract?"
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 973.74,
+  "e": 992.5,
+  "text": "No. And if there were an actual lease, then Autodesk would be absolutely right. For example, Netflix sends you a movie every month. Everybody understands that they're not actually selling it to you. So if you went out and sold your Netflix movie, after receiving it you'd have a copyright problem."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 992.62,
+  "e": 999.06,
+  "text": "So are you saying that the person who entries into a license is deceived or confused by the nature of the contract?"
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 999.4,
+  "e": 1008.28,
+  "text": "No. I'm saying that you have to look at the economic realities of the exchange rather than the label that is put on the transaction to determine what it actually is."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1008.66,
+  "e": 1028.3,
+  "text": "Well, why isn't Wall Data which says if the copyright owner makes it clear that he or she is granting only a license and impose significant restrictions on the purchaser's ability to redistribute or transfer that copy, why isn't that enough? We said that's a license. You call it a license and you put some significant restrictions."
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 1029.28,
+  "e": 1058.72,
+  "text": "Well, I have a couple points on that. First of all, immediately after that statement there's a footnote in which the court backs away from that statement to some degree. And I think that there would be no reason for a panel to express doubt about what it just said unless it, and then say that there's a more fundamental ground on which to decide the case if it meant that to be binding on future panels. Because a precedent is something that is considered and intentionally decided by a panel. But the confusion, this is a..."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1058.72,
+  "e": 1064.28,
+  "text": "I just have to tell you that in the Ninth Circuit we say that all dicta is precedent and binding on us."
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 1066.06,
+  "e": 1067.34,
+  "text": "Well, there's a..."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1067.34,
+  "e": 1072.2,
+  "text": "Our chief judge. For Barapin v. Enomoto and many other cases."
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 1072.8,
+  "e": 1146.84,
+  "text": "There's a recent decision in the United States versus Johnson that discussed in detail the concept of an en banc decision that discusses the concept of what dicta is and what's binding on future panels. And it is true that an alternative holding, if this was an alternative holding would be binding in both senses. But if the court merely mentions something in passing as background or as explanation for something that wasn't briefed and wasn't decided as a matter, intended to be decided as a legal question, then it's not binding on future panels as per that en banc decision. Getting back to Judge Canby's question, what's important to remember is that when you own a particular copy of a CD, you own not only the... It's not just a piece of plastic you're talking about. There's a piece of plastic, yes, but there's also the copy that's on the plastic, and this is easier to understand in the concept of books. For example, if you buy a book, nobody's going to tell you that you don't have a right to read it, that the publisher retains ownership of the words in the book. When you buy the copy of a book, you own that copy. That includes the physical thing with the printed words in it."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1147.1,
+  "e": 1155.52,
+  "text": "Well, does the phrase owner of a copy have the same meaning in both the first sale doctrine and the essential step defense?"
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 1156.42,
+  "e": 1182.96,
+  "text": "Yes, and I think both parties in this case agree that the meaning is identical, and that's why there can't be, as you just heard from Autodesk, there can't be a different rule for software than from other kinds of goods. So if this court is going to say that there's a rule for licensing that applies to software, it also has to take into account all the people who are out there who are still reading books and who wants to retain ownership of those copies."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1183.26,
+  "e": 1210.98,
+  "text": "Well, let's say that the publisher decides to take a leaf out of the book of the software manufacturers and starts manufacturing books in shrink wrap and saying, and now we're getting books over our Kindle and whatever else, says this is for your personal use only. You can't transfer it to someone else. You can't make a copy, and we license you to use it for your personal use only. Why isn't that, why couldn't the book manufacturer do that? It's just a different model of how it's currently done."
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 1211.36,
+  "e": 1215.98,
+  "text": "Well, that is precisely what the publisher tried to do in Bobbs-Merrill. They tried to bring..."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1215.98,
+  "e": 1230.9,
+  "text": "Not exactly, not exactly. I mean, the book was published, it was put out in the market, and then there was the little mark saying our license is limited to selling for under a dollar, whatever, over a dollar, whatever it was. That's not exactly the same model as what the software companies are doing."
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 1230.9,
+  "e": 1235.3,
+  "text": "It's very close, though, because that was an inscription inside the book."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1235.32,
+  "e": 1240.5,
+  "text": "But very close, you know, whether that only counts in horseshoes and hand grenades or something."
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 1240.84,
+  "e": 1241.02,
+  "text": "Right."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1241.14,
+  "e": 1250.5,
+  "text": "So, you know, I mean, it is distinguishable. Bobbs-Merrill is not exactly the same as what the software people are talking about."
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 1250.82,
+  "e": 1275.92,
+  "text": "Every case is distinguishable somehow, but the point is that each case had a notice that was included with the copyrighted product that purported to withhold the right to distribute. That's what happened in Bobbs-Merrill and here. There was simply...here is just a notice that's included in the packaging. In Bobbs-Merrill, it was a notice that was included in the book. And they both said, used the word license to report to restrict distribution rights."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1276.6,
+  "e": 1291.72,
+  "text": "Go ahead. No, go ahead. So you're saying if there's the license in this case, there's a contract that's entered into between the manufacturer and the first recipient or the purchaser, and that's not enforceable. It's not really a license. Is that your position?"
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 1292.18,
+  "e": 1298.54,
+  "text": "No, because I think that there will be...this may be a case, and there'll be many cases where there will be an enforceable contract."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1299.26,
+  "e": 1307.74,
+  "text": "But you're saying this one is not enforceable between Autodesk and, I guess, it was CTA, that that's not an enforceable contract?"
+ },
+ {
+  "speaker": "MR. BECK",
+  "s": 1307.96,
+  "e": 1319.76,
+  "text": "We have not made that argument. In this case, there was an agreement that apparently was reached between counsel. There seems to have been arm's length negotiation. It sounds like the kind of contract that would probably be binding. And I'm just saying that when..."
+ }
+]
