@@ -1,0 +1,3644 @@
+[
+ {
+  "w": "Justice",
+  "s": 0.0,
+  "e": 1.12,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Kagan",
+  "s": 1.12,
+  "e": 1.48,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "has",
+  "s": 1.48,
+  "e": 1.72,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "the",
+  "s": 1.72,
+  "e": 1.9,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "opinion",
+  "s": 1.9,
+  "e": 2.16,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "of",
+  "s": 2.16,
+  "e": 2.32,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "the",
+  "s": 2.32,
+  "e": 2.48,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "court",
+  "s": 2.48,
+  "e": 2.6,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "this",
+  "s": 2.6,
+  "e": 2.84,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "morning",
+  "s": 2.84,
+  "e": 3.14,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "in",
+  "s": 3.14,
+  "e": 3.36,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "case",
+  "s": 3.36,
+  "e": 3.5,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "2321",
+  "s": 3.5,
+  "e": 4.7,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Harrow",
+  "s": 4.7,
+  "e": 5.22,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "versus",
+  "s": 5.22,
+  "e": 5.54,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Department",
+  "s": 5.54,
+  "e": 6.04,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "of",
+  "s": 6.04,
+  "e": 6.26,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Defense.",
+  "s": 6.26,
+  "e": 6.58,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "This",
+  "s": 7.56,
+  "e": 7.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "case",
+  "s": 7.76,
+  "e": 8.0,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "began",
+  "s": 8.0,
+  "e": 8.44,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "when",
+  "s": 8.44,
+  "e": 8.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 8.84,
+  "e": 9.0,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Department",
+  "s": 9.0,
+  "e": 9.36,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 9.36,
+  "e": 9.6,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Defense",
+  "s": 9.6,
+  "e": 10.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "furloughed",
+  "s": 10.02,
+  "e": 10.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 10.7,
+  "e": 11.06,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "longtime",
+  "s": 11.06,
+  "e": 11.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "employee",
+  "s": 11.42,
+  "e": 12.14,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "named",
+  "s": 12.14,
+  "e": 12.66,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Stuart",
+  "s": 12.66,
+  "e": 13.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Harrow",
+  "s": 13.12,
+  "e": 13.52,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "for",
+  "s": 13.52,
+  "e": 14.08,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "six",
+  "s": 14.08,
+  "e": 14.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "days.",
+  "s": 14.32,
+  "e": 14.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Harrow",
+  "s": 15.58,
+  "e": 15.9,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "challenged",
+  "s": 15.9,
+  "e": 16.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 16.56,
+  "e": 16.8,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "furlough",
+  "s": 16.8,
+  "e": 17.14,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "before",
+  "s": 17.14,
+  "e": 17.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 17.58,
+  "e": 17.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Merit",
+  "s": 17.86,
+  "e": 18.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Systems",
+  "s": 18.12,
+  "e": 18.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Protection",
+  "s": 18.54,
+  "e": 19.06,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Board,",
+  "s": 19.06,
+  "e": 19.48,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "an",
+  "s": 20.06,
+  "e": 20.2,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "agency",
+  "s": 20.2,
+  "e": 20.68,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "that",
+  "s": 20.68,
+  "e": 20.96,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "exists",
+  "s": 20.96,
+  "e": 21.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 21.42,
+  "e": 21.74,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "resolve",
+  "s": 21.74,
+  "e": 22.2,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "federal",
+  "s": 22.2,
+  "e": 22.74,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "employment",
+  "s": 22.74,
+  "e": 23.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "disputes.",
+  "s": 23.32,
+  "e": 23.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "For",
+  "s": 24.8,
+  "e": 25.0,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "various",
+  "s": 25.0,
+  "e": 25.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "reasons",
+  "s": 25.42,
+  "e": 25.98,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "it",
+  "s": 25.98,
+  "e": 26.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "took",
+  "s": 26.3,
+  "e": 26.48,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 26.48,
+  "e": 26.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "board",
+  "s": 26.7,
+  "e": 26.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "over",
+  "s": 26.94,
+  "e": 27.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "five",
+  "s": 27.42,
+  "e": 27.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "years",
+  "s": 27.86,
+  "e": 28.22,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 28.22,
+  "e": 28.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "issue",
+  "s": 28.58,
+  "e": 28.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 28.86,
+  "e": 29.14,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "decision,",
+  "s": 29.14,
+  "e": 29.5,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "but",
+  "s": 29.74,
+  "e": 30.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "at",
+  "s": 30.3,
+  "e": 30.44,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "long",
+  "s": 30.44,
+  "e": 30.66,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "last",
+  "s": 30.66,
+  "e": 31.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 31.04,
+  "e": 31.36,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "board",
+  "s": 31.36,
+  "e": 31.6,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "denied",
+  "s": 31.6,
+  "e": 32.14,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Harrow's",
+  "s": 32.14,
+  "e": 32.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "claim.",
+  "s": 32.7,
+  "e": 32.98,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "It",
+  "s": 33.56,
+  "e": 33.72,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "said",
+  "s": 33.72,
+  "e": 33.96,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 33.96,
+  "e": 34.16,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "furlough",
+  "s": 34.16,
+  "e": 34.48,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "was",
+  "s": 34.48,
+  "e": 34.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "regrettable",
+  "s": 34.86,
+  "e": 35.52,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "but",
+  "s": 35.52,
+  "e": 35.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "not",
+  "s": 35.82,
+  "e": 36.16,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "unlawful.",
+  "s": 36.16,
+  "e": 36.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Under",
+  "s": 38.02,
+  "e": 38.34,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "federal",
+  "s": 38.34,
+  "e": 38.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "law",
+  "s": 38.7,
+  "e": 39.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Harrow",
+  "s": 39.02,
+  "e": 39.4,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "could",
+  "s": 39.4,
+  "e": 39.66,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "appeal",
+  "s": 39.66,
+  "e": 39.98,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "that",
+  "s": 39.98,
+  "e": 40.26,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "decision",
+  "s": 40.26,
+  "e": 40.72,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 40.72,
+  "e": 41.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 41.04,
+  "e": 41.22,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Court",
+  "s": 41.22,
+  "e": 41.34,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 41.34,
+  "e": 41.52,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Appeals",
+  "s": 41.52,
+  "e": 41.8,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "for",
+  "s": 41.8,
+  "e": 42.16,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 42.16,
+  "e": 42.28,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Federal",
+  "s": 42.28,
+  "e": 42.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Circuit,",
+  "s": 42.54,
+  "e": 42.96,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "but",
+  "s": 43.42,
+  "e": 43.74,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "there's",
+  "s": 43.74,
+  "e": 43.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 43.94,
+  "e": 44.14,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "time",
+  "s": 44.14,
+  "e": 44.36,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "limit",
+  "s": 44.36,
+  "e": 44.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "for",
+  "s": 44.7,
+  "e": 44.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "seeking",
+  "s": 44.94,
+  "e": 45.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "appellate",
+  "s": 45.32,
+  "e": 45.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "review.",
+  "s": 45.7,
+  "e": 46.28,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Harrow",
+  "s": 46.9,
+  "e": 47.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "was",
+  "s": 47.32,
+  "e": 47.52,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "supposed",
+  "s": 47.52,
+  "e": 47.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 47.82,
+  "e": 48.06,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "have",
+  "s": 48.06,
+  "e": 48.16,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "filed",
+  "s": 48.16,
+  "e": 48.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 48.54,
+  "e": 48.78,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "notice",
+  "s": 48.78,
+  "e": 48.98,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 48.98,
+  "e": 49.18,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "appeal",
+  "s": 49.18,
+  "e": 49.52,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "within",
+  "s": 49.52,
+  "e": 50.22,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "60",
+  "s": 50.22,
+  "e": 50.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "days",
+  "s": 50.7,
+  "e": 51.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 51.12,
+  "e": 51.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 51.38,
+  "e": 51.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "board's",
+  "s": 51.58,
+  "e": 51.9,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "decision.",
+  "s": 51.9,
+  "e": 52.28,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "He",
+  "s": 53.18,
+  "e": 53.4,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "didn't.",
+  "s": 53.4,
+  "e": 53.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "He",
+  "s": 54.34,
+  "e": 54.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "missed",
+  "s": 54.58,
+  "e": 54.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 54.86,
+  "e": 55.08,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "deadline",
+  "s": 55.08,
+  "e": 55.46,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "by",
+  "s": 55.46,
+  "e": 55.78,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 55.78,
+  "e": 55.96,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "couple",
+  "s": 55.96,
+  "e": 56.14,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 56.14,
+  "e": 56.36,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "months,",
+  "s": 56.36,
+  "e": 56.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "but",
+  "s": 56.76,
+  "e": 57.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "he",
+  "s": 57.54,
+  "e": 57.64,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "told",
+  "s": 57.64,
+  "e": 57.88,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 57.88,
+  "e": 58.1,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court",
+  "s": 58.1,
+  "e": 58.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "that",
+  "s": 58.32,
+  "e": 58.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "he",
+  "s": 58.56,
+  "e": 58.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "had",
+  "s": 58.7,
+  "e": 58.88,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 58.88,
+  "e": 59.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "pretty",
+  "s": 59.04,
+  "e": 59.22,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "good",
+  "s": 59.22,
+  "e": 59.44,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "excuse.",
+  "s": 59.44,
+  "e": 60.0,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "During",
+  "s": 60.82,
+  "e": 61.14,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 61.14,
+  "e": 61.34,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "more",
+  "s": 61.34,
+  "e": 61.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "than",
+  "s": 61.58,
+  "e": 61.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "five",
+  "s": 61.82,
+  "e": 62.18,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "years",
+  "s": 62.18,
+  "e": 62.52,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "he",
+  "s": 62.52,
+  "e": 62.78,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "waited",
+  "s": 62.78,
+  "e": 63.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "for",
+  "s": 63.12,
+  "e": 63.44,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 63.44,
+  "e": 63.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "board",
+  "s": 63.58,
+  "e": 63.78,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "decision,",
+  "s": 63.78,
+  "e": 64.28,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "his",
+  "s": 64.82,
+  "e": 65.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "work",
+  "s": 65.02,
+  "e": 65.36,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "email",
+  "s": 65.36,
+  "e": 65.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "address",
+  "s": 65.82,
+  "e": 66.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "changed",
+  "s": 66.38,
+  "e": 67.1,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "and",
+  "s": 67.1,
+  "e": 67.52,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "eventually",
+  "s": 67.52,
+  "e": 68.06,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "his",
+  "s": 68.06,
+  "e": 68.66,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "old",
+  "s": 68.66,
+  "e": 68.96,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "address",
+  "s": 68.96,
+  "e": 69.36,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "stopped",
+  "s": 69.36,
+  "e": 69.98,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "forwarding",
+  "s": 69.98,
+  "e": 70.52,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 70.52,
+  "e": 70.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "his",
+  "s": 70.82,
+  "e": 71.0,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "new",
+  "s": 71.0,
+  "e": 71.26,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "one.",
+  "s": 71.26,
+  "e": 71.66,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "So",
+  "s": 72.26,
+  "e": 72.44,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "when",
+  "s": 72.44,
+  "e": 72.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 72.56,
+  "e": 72.72,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "board",
+  "s": 72.72,
+  "e": 72.96,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "sent",
+  "s": 72.96,
+  "e": 73.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "notice",
+  "s": 73.32,
+  "e": 73.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 73.7,
+  "e": 73.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "its",
+  "s": 73.94,
+  "e": 74.08,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "decision",
+  "s": 74.08,
+  "e": 74.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 74.54,
+  "e": 74.78,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 74.78,
+  "e": 75.0,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "email",
+  "s": 75.0,
+  "e": 75.4,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "address",
+  "s": 75.4,
+  "e": 75.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "it",
+  "s": 75.86,
+  "e": 76.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "had",
+  "s": 76.12,
+  "e": 76.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "on",
+  "s": 76.32,
+  "e": 76.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "file,",
+  "s": 76.56,
+  "e": 76.96,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "which",
+  "s": 77.18,
+  "e": 77.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "was",
+  "s": 77.54,
+  "e": 77.72,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 77.72,
+  "e": 77.88,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "old",
+  "s": 77.88,
+  "e": 78.18,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "one,",
+  "s": 78.18,
+  "e": 78.64,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Harrow",
+  "s": 79.08,
+  "e": 79.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "never",
+  "s": 79.3,
+  "e": 79.6,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "got",
+  "s": 79.6,
+  "e": 79.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 79.86,
+  "e": 80.08,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "message.",
+  "s": 80.08,
+  "e": 80.44,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "He",
+  "s": 81.14,
+  "e": 81.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "learned",
+  "s": 81.32,
+  "e": 81.6,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "about",
+  "s": 81.6,
+  "e": 81.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 81.84,
+  "e": 82.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "decision",
+  "s": 82.02,
+  "e": 82.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "only",
+  "s": 82.42,
+  "e": 82.88,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "after",
+  "s": 82.88,
+  "e": 83.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 83.32,
+  "e": 83.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "60",
+  "s": 83.56,
+  "e": 83.92,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "-day",
+  "s": 83.92,
+  "e": 84.1,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "deadline",
+  "s": 84.1,
+  "e": 84.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "had",
+  "s": 84.56,
+  "e": 84.78,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "come",
+  "s": 84.78,
+  "e": 85.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "and",
+  "s": 85.04,
+  "e": 85.2,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "gone",
+  "s": 85.2,
+  "e": 85.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "from",
+  "s": 85.58,
+  "e": 86.16,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 86.16,
+  "e": 86.28,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "search",
+  "s": 86.28,
+  "e": 86.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "he",
+  "s": 86.54,
+  "e": 86.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "did",
+  "s": 86.76,
+  "e": 87.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 87.02,
+  "e": 87.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 87.3,
+  "e": 87.48,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "board's",
+  "s": 87.48,
+  "e": 87.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "website.",
+  "s": 87.86,
+  "e": 88.24,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "The",
+  "s": 89.44,
+  "e": 89.66,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "question",
+  "s": 89.66,
+  "e": 90.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "in",
+  "s": 90.02,
+  "e": 90.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "this",
+  "s": 90.3,
+  "e": 90.52,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "case",
+  "s": 90.52,
+  "e": 90.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "is",
+  "s": 90.82,
+  "e": 91.28,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "how",
+  "s": 91.28,
+  "e": 91.9,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "strict",
+  "s": 91.9,
+  "e": 92.46,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "is",
+  "s": 92.46,
+  "e": 92.88,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "that",
+  "s": 92.88,
+  "e": 93.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "60",
+  "s": 93.12,
+  "e": 93.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "-day",
+  "s": 93.56,
+  "e": 93.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "deadline?",
+  "s": 93.76,
+  "e": 94.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Is",
+  "s": 94.76,
+  "e": 95.22,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "it",
+  "s": 95.22,
+  "e": 95.46,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 95.46,
+  "e": 95.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "hard",
+  "s": 95.7,
+  "e": 95.96,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "and",
+  "s": 95.96,
+  "e": 96.2,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "fast",
+  "s": 96.2,
+  "e": 96.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "rule",
+  "s": 96.54,
+  "e": 96.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "or",
+  "s": 96.94,
+  "e": 97.9,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "can",
+  "s": 97.9,
+  "e": 98.18,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 98.18,
+  "e": 98.4,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court",
+  "s": 98.4,
+  "e": 98.64,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "excuse",
+  "s": 98.64,
+  "e": 99.2,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 99.2,
+  "e": 99.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "rule",
+  "s": 99.54,
+  "e": 99.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "for",
+  "s": 99.82,
+  "e": 100.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "good",
+  "s": 100.38,
+  "e": 100.62,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "reasons?",
+  "s": 100.62,
+  "e": 101.24,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "The",
+  "s": 102.32,
+  "e": 102.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Federal",
+  "s": 102.56,
+  "e": 102.8,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Circuit",
+  "s": 102.8,
+  "e": 103.28,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "thought",
+  "s": 103.28,
+  "e": 103.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "it",
+  "s": 103.82,
+  "e": 104.06,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "couldn't",
+  "s": 104.06,
+  "e": 104.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "excuse",
+  "s": 104.42,
+  "e": 104.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 104.86,
+  "e": 105.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "rule",
+  "s": 105.12,
+  "e": 105.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "for",
+  "s": 105.32,
+  "e": 105.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "any",
+  "s": 105.56,
+  "e": 105.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "reason,",
+  "s": 105.84,
+  "e": 106.26,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "no",
+  "s": 106.3,
+  "e": 106.6,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "matter",
+  "s": 106.6,
+  "e": 106.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "how",
+  "s": 106.84,
+  "e": 107.1,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "good.",
+  "s": 107.1,
+  "e": 107.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "The",
+  "s": 107.98,
+  "e": 108.18,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "rule",
+  "s": 108.18,
+  "e": 108.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 108.42,
+  "e": 108.66,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court",
+  "s": 108.66,
+  "e": 108.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "said",
+  "s": 108.86,
+  "e": 109.2,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "was",
+  "s": 109.2,
+  "e": 109.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "jurisdictional.",
+  "s": 109.58,
+  "e": 110.5,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "That",
+  "s": 110.98,
+  "e": 111.48,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "means",
+  "s": 111.48,
+  "e": 111.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 111.82,
+  "e": 112.06,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "violation",
+  "s": 112.06,
+  "e": 112.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 112.58,
+  "e": 112.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 112.84,
+  "e": 113.0,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "rule",
+  "s": 113.0,
+  "e": 113.22,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "deprives",
+  "s": 113.22,
+  "e": 113.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 113.94,
+  "e": 114.16,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court",
+  "s": 114.16,
+  "e": 114.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 114.38,
+  "e": 114.62,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "all",
+  "s": 114.62,
+  "e": 114.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "power",
+  "s": 114.94,
+  "e": 115.36,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 115.36,
+  "e": 115.64,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "hear",
+  "s": 115.64,
+  "e": 115.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 115.84,
+  "e": 116.06,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "case.",
+  "s": 116.06,
+  "e": 116.36,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Today",
+  "s": 117.42,
+  "e": 117.74,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "we",
+  "s": 117.74,
+  "e": 118.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "reject",
+  "s": 118.12,
+  "e": 118.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "that",
+  "s": 118.56,
+  "e": 118.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "view.",
+  "s": 118.86,
+  "e": 119.24,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Hundreds",
+  "s": 120.1,
+  "e": 120.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 120.42,
+  "e": 120.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "rules",
+  "s": 120.76,
+  "e": 121.1,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "governing",
+  "s": 121.1,
+  "e": 121.64,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 121.64,
+  "e": 121.96,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "litigation",
+  "s": 121.96,
+  "e": 122.44,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "process",
+  "s": 122.44,
+  "e": 122.98,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "are",
+  "s": 122.98,
+  "e": 123.34,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "written",
+  "s": 123.34,
+  "e": 123.6,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "in",
+  "s": 123.6,
+  "e": 123.92,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "absolute",
+  "s": 123.92,
+  "e": 124.46,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "terms.",
+  "s": 124.46,
+  "e": 125.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "They",
+  "s": 125.44,
+  "e": 125.88,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "say",
+  "s": 125.88,
+  "e": 126.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "things",
+  "s": 126.12,
+  "e": 126.48,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "like,",
+  "s": 126.48,
+  "e": 126.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 127.0,
+  "e": 127.08,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "person",
+  "s": 127.08,
+  "e": 127.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "shall",
+  "s": 127.42,
+  "e": 127.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "file",
+  "s": 127.84,
+  "e": 128.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "in",
+  "s": 128.3,
+  "e": 128.72,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "this",
+  "s": 128.72,
+  "e": 128.98,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court,",
+  "s": 128.98,
+  "e": 129.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "shall",
+  "s": 129.72,
+  "e": 130.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "file",
+  "s": 130.04,
+  "e": 130.46,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "by",
+  "s": 130.46,
+  "e": 130.78,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 130.78,
+  "e": 131.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "state,",
+  "s": 131.02,
+  "e": 131.34,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "shall",
+  "s": 131.82,
+  "e": 132.08,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "file",
+  "s": 132.08,
+  "e": 132.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "these",
+  "s": 132.56,
+  "e": 132.88,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "particular",
+  "s": 132.88,
+  "e": 133.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "documents.",
+  "s": 133.42,
+  "e": 134.14,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "But",
+  "s": 134.64,
+  "e": 135.08,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "those",
+  "s": 135.08,
+  "e": 135.36,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "rules",
+  "s": 135.36,
+  "e": 135.74,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "are",
+  "s": 135.74,
+  "e": 135.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "usually",
+  "s": 135.94,
+  "e": 136.4,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "not",
+  "s": 136.4,
+  "e": 136.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "as",
+  "s": 136.86,
+  "e": 137.16,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "strict",
+  "s": 137.16,
+  "e": 137.5,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "as",
+  "s": 137.5,
+  "e": 137.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "they",
+  "s": 137.76,
+  "e": 137.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "seem.",
+  "s": 137.94,
+  "e": 138.24,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "When",
+  "s": 139.02,
+  "e": 139.24,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Congress",
+  "s": 139.24,
+  "e": 139.64,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "enacts",
+  "s": 139.64,
+  "e": 140.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "them",
+  "s": 140.12,
+  "e": 140.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "it",
+  "s": 140.38,
+  "e": 140.62,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "does",
+  "s": 140.62,
+  "e": 140.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "so",
+  "s": 140.86,
+  "e": 141.18,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "against",
+  "s": 141.18,
+  "e": 141.6,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 141.6,
+  "e": 141.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "long",
+  "s": 141.82,
+  "e": 142.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "-standing",
+  "s": 142.04,
+  "e": 142.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "principle",
+  "s": 142.54,
+  "e": 143.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "that",
+  "s": 143.02,
+  "e": 143.74,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 143.74,
+  "e": 143.98,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court",
+  "s": 143.98,
+  "e": 144.16,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "may",
+  "s": 144.16,
+  "e": 144.48,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "excuse",
+  "s": 144.48,
+  "e": 145.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "non",
+  "s": 145.04,
+  "e": 145.48,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "-compliance",
+  "s": 145.48,
+  "e": 145.98,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "for",
+  "s": 145.98,
+  "e": 146.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "equitable",
+  "s": 146.38,
+  "e": 146.88,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "reasons.",
+  "s": 146.88,
+  "e": 147.5,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "So",
+  "s": 148.06,
+  "e": 148.4,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "we",
+  "s": 148.4,
+  "e": 148.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "generally",
+  "s": 148.58,
+  "e": 149.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "treat",
+  "s": 149.04,
+  "e": 149.46,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "even",
+  "s": 149.46,
+  "e": 149.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "mandatory",
+  "s": 149.94,
+  "e": 150.68,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "sounding",
+  "s": 150.68,
+  "e": 151.24,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "requirements",
+  "s": 151.24,
+  "e": 152.0,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "as",
+  "s": 152.0,
+  "e": 152.68,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "allowing",
+  "s": 152.68,
+  "e": 153.22,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "equitable",
+  "s": 153.22,
+  "e": 153.92,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "exceptions.",
+  "s": 153.92,
+  "e": 154.64,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "That",
+  "s": 155.24,
+  "e": 155.5,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "is",
+  "s": 155.5,
+  "e": 155.66,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "almost",
+  "s": 155.66,
+  "e": 156.1,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "always",
+  "s": 156.1,
+  "e": 156.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "true",
+  "s": 156.76,
+  "e": 157.2,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "for",
+  "s": 157.2,
+  "e": 157.68,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "time",
+  "s": 157.68,
+  "e": 158.0,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "limits.",
+  "s": 158.0,
+  "e": 158.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "It's",
+  "s": 159.48,
+  "e": 159.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "true",
+  "s": 159.76,
+  "e": 160.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "that",
+  "s": 160.02,
+  "e": 160.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "some",
+  "s": 160.3,
+  "e": 160.6,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "rules",
+  "s": 160.6,
+  "e": 160.98,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "which",
+  "s": 160.98,
+  "e": 161.2,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "we",
+  "s": 161.2,
+  "e": 161.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "label",
+  "s": 161.42,
+  "e": 161.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "jurisdictional",
+  "s": 161.7,
+  "e": 162.5,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "cannot",
+  "s": 162.5,
+  "e": 162.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "be",
+  "s": 162.94,
+  "e": 163.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "forgiven",
+  "s": 163.32,
+  "e": 163.74,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "because",
+  "s": 163.74,
+  "e": 164.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "they",
+  "s": 164.54,
+  "e": 164.8,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "deprive",
+  "s": 164.8,
+  "e": 165.16,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 165.16,
+  "e": 165.4,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court",
+  "s": 165.4,
+  "e": 165.62,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 165.62,
+  "e": 165.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "all",
+  "s": 165.84,
+  "e": 166.16,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "power",
+  "s": 166.16,
+  "e": 166.46,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 166.46,
+  "e": 166.72,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "hear",
+  "s": 166.72,
+  "e": 166.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 166.94,
+  "e": 167.18,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "case.",
+  "s": 167.18,
+  "e": 167.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "But",
+  "s": 168.08,
+  "e": 168.46,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "we",
+  "s": 168.46,
+  "e": 168.66,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "won't",
+  "s": 168.66,
+  "e": 168.96,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "treat",
+  "s": 168.96,
+  "e": 169.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 169.3,
+  "e": 169.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court",
+  "s": 169.54,
+  "e": 169.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "as",
+  "s": 169.76,
+  "e": 170.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "jurisdictional",
+  "s": 170.12,
+  "e": 170.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "unless",
+  "s": 170.82,
+  "e": 171.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Congress",
+  "s": 171.54,
+  "e": 172.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "makes",
+  "s": 172.04,
+  "e": 172.52,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "quite",
+  "s": 172.52,
+  "e": 172.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "clear",
+  "s": 172.84,
+  "e": 173.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "that",
+  "s": 173.32,
+  "e": 173.64,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "it",
+  "s": 173.64,
+  "e": 173.78,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "is.",
+  "s": 173.78,
+  "e": 174.2,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "For",
+  "s": 174.98,
+  "e": 175.18,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "that",
+  "s": 175.18,
+  "e": 175.36,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 175.36,
+  "e": 175.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "happen",
+  "s": 175.58,
+  "e": 175.96,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Congress",
+  "s": 175.96,
+  "e": 176.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "has",
+  "s": 176.56,
+  "e": 176.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 176.82,
+  "e": 177.06,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "speak",
+  "s": 177.06,
+  "e": 177.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "in",
+  "s": 177.3,
+  "e": 177.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "terms",
+  "s": 177.54,
+  "e": 177.98,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 177.98,
+  "e": 178.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 178.7,
+  "e": 179.06,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court's",
+  "s": 179.06,
+  "e": 179.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "jurisdiction",
+  "s": 179.38,
+  "e": 180.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "or",
+  "s": 180.02,
+  "e": 180.36,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 180.36,
+  "e": 180.6,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court's",
+  "s": 180.6,
+  "e": 181.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "authority",
+  "s": 181.02,
+  "e": 181.5,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "or",
+  "s": 181.5,
+  "e": 181.9,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 181.9,
+  "e": 182.14,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court's",
+  "s": 182.14,
+  "e": 182.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "power.",
+  "s": 182.54,
+  "e": 182.88,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "A",
+  "s": 183.4,
+  "e": 183.92,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "simple",
+  "s": 183.92,
+  "e": 184.2,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "time",
+  "s": 184.2,
+  "e": 184.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "limit",
+  "s": 184.58,
+  "e": 185.0,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "telling",
+  "s": 185.0,
+  "e": 185.48,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 185.48,
+  "e": 185.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "litigant",
+  "s": 185.84,
+  "e": 186.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "he",
+  "s": 186.3,
+  "e": 186.5,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "has",
+  "s": 186.5,
+  "e": 186.74,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 186.74,
+  "e": 186.98,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "file",
+  "s": 186.98,
+  "e": 187.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "within",
+  "s": 187.32,
+  "e": 187.92,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 187.92,
+  "e": 188.14,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "set,",
+  "s": 188.14,
+  "e": 188.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "excuse",
+  "s": 188.5,
+  "e": 189.1,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "me,",
+  "s": 189.1,
+  "e": 189.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "within",
+  "s": 189.72,
+  "e": 189.88,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 189.88,
+  "e": 190.08,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "set",
+  "s": 190.08,
+  "e": 190.28,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "number",
+  "s": 190.28,
+  "e": 190.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 190.58,
+  "e": 190.78,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "days",
+  "s": 190.78,
+  "e": 191.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "does",
+  "s": 191.12,
+  "e": 191.48,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "not",
+  "s": 191.48,
+  "e": 191.78,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "do",
+  "s": 191.78,
+  "e": 192.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "that.",
+  "s": 192.04,
+  "e": 192.4,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "And",
+  "s": 193.12,
+  "e": 193.46,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "there",
+  "s": 193.46,
+  "e": 193.62,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "is",
+  "s": 193.62,
+  "e": 193.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "nothing",
+  "s": 193.84,
+  "e": 194.16,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "special",
+  "s": 194.16,
+  "e": 194.64,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "about",
+  "s": 194.64,
+  "e": 195.36,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "this",
+  "s": 195.36,
+  "e": 195.68,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "time",
+  "s": 195.68,
+  "e": 195.96,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "limit,",
+  "s": 195.96,
+  "e": 196.28,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 196.46,
+  "e": 196.56,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "one",
+  "s": 196.56,
+  "e": 196.8,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Harrow",
+  "s": 196.8,
+  "e": 197.16,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "missed.",
+  "s": 197.16,
+  "e": 197.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "It",
+  "s": 197.86,
+  "e": 198.22,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "does",
+  "s": 198.22,
+  "e": 198.4,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "not",
+  "s": 198.4,
+  "e": 198.72,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "speak",
+  "s": 198.72,
+  "e": 199.1,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 199.1,
+  "e": 199.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 199.32,
+  "e": 199.5,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "power",
+  "s": 199.5,
+  "e": 199.74,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 199.74,
+  "e": 199.94,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 199.94,
+  "e": 200.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court.",
+  "s": 200.12,
+  "e": 200.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "It",
+  "s": 200.56,
+  "e": 201.08,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "merely",
+  "s": 201.08,
+  "e": 201.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "tells",
+  "s": 201.42,
+  "e": 201.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 201.84,
+  "e": 202.08,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "litigant",
+  "s": 202.08,
+  "e": 202.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "when",
+  "s": 202.54,
+  "e": 202.92,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "he",
+  "s": 202.92,
+  "e": 203.1,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "has",
+  "s": 203.1,
+  "e": 203.32,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 203.32,
+  "e": 203.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "file.",
+  "s": 203.54,
+  "e": 203.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "The",
+  "s": 204.78,
+  "e": 205.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "government",
+  "s": 205.02,
+  "e": 205.28,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "has",
+  "s": 205.28,
+  "e": 205.68,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 205.68,
+  "e": 205.9,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "complicated",
+  "s": 205.9,
+  "e": 206.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "argument",
+  "s": 206.38,
+  "e": 206.9,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 206.9,
+  "e": 207.16,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 207.16,
+  "e": 207.34,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "contrary",
+  "s": 207.34,
+  "e": 207.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "involving",
+  "s": 207.86,
+  "e": 208.48,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 208.48,
+  "e": 208.88,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "cross",
+  "s": 208.88,
+  "e": 209.14,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "-reference",
+  "s": 209.14,
+  "e": 209.5,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 209.5,
+  "e": 209.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 209.86,
+  "e": 210.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "different",
+  "s": 210.04,
+  "e": 210.34,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "law",
+  "s": 210.34,
+  "e": 210.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "which",
+  "s": 210.7,
+  "e": 211.24,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "does",
+  "s": 211.24,
+  "e": 211.48,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "set",
+  "s": 211.48,
+  "e": 211.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "out",
+  "s": 211.76,
+  "e": 212.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 212.02,
+  "e": 212.24,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Federal",
+  "s": 212.24,
+  "e": 212.52,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Circuit's",
+  "s": 212.52,
+  "e": 213.1,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "jurisdiction.",
+  "s": 213.1,
+  "e": 213.64,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "In",
+  "s": 214.34,
+  "e": 214.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 214.58,
+  "e": 214.74,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "opinion",
+  "s": 214.74,
+  "e": 215.1,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "we",
+  "s": 215.1,
+  "e": 215.42,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "explain",
+  "s": 215.42,
+  "e": 215.9,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "why",
+  "s": 215.9,
+  "e": 216.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "that",
+  "s": 216.3,
+  "e": 216.58,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "argument",
+  "s": 216.58,
+  "e": 217.0,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "is",
+  "s": 217.0,
+  "e": 217.34,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "wrong.",
+  "s": 217.34,
+  "e": 217.66,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Suffice",
+  "s": 217.66,
+  "e": 218.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "it",
+  "s": 218.76,
+  "e": 218.9,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 218.9,
+  "e": 219.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "say",
+  "s": 219.02,
+  "e": 219.28,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "here",
+  "s": 219.28,
+  "e": 219.6,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "that",
+  "s": 219.6,
+  "e": 219.96,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "there",
+  "s": 219.96,
+  "e": 220.1,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "is",
+  "s": 220.1,
+  "e": 220.22,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 220.22,
+  "e": 220.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "high",
+  "s": 220.38,
+  "e": 220.62,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "bar",
+  "s": 220.62,
+  "e": 221.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 221.02,
+  "e": 221.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "finding",
+  "s": 221.38,
+  "e": 221.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "a",
+  "s": 221.76,
+  "e": 222.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "procedural",
+  "s": 222.04,
+  "e": 222.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "rule",
+  "s": 222.54,
+  "e": 222.92,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "jurisdictional",
+  "s": 222.92,
+  "e": 223.66,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "and",
+  "s": 223.66,
+  "e": 224.38,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 224.38,
+  "e": 224.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "government",
+  "s": 224.54,
+  "e": 224.86,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "does",
+  "s": 224.86,
+  "e": 225.22,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "not",
+  "s": 225.22,
+  "e": 225.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "come",
+  "s": 225.54,
+  "e": 225.84,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "close",
+  "s": 225.84,
+  "e": 226.2,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 226.2,
+  "e": 226.5,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "clearing",
+  "s": 226.5,
+  "e": 226.78,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "it.",
+  "s": 226.78,
+  "e": 227.12,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "So",
+  "s": 227.94,
+  "e": 228.06,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 228.06,
+  "e": 228.18,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Federal",
+  "s": 228.18,
+  "e": 228.44,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Circuit",
+  "s": 228.44,
+  "e": 228.82,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "has",
+  "s": 228.82,
+  "e": 229.22,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "more",
+  "s": 229.22,
+  "e": 229.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "authority",
+  "s": 229.54,
+  "e": 230.02,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "than",
+  "s": 230.02,
+  "e": 230.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "it",
+  "s": 230.3,
+  "e": 230.48,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "thought",
+  "s": 230.48,
+  "e": 230.74,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 230.74,
+  "e": 231.24,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "excuse",
+  "s": 231.24,
+  "e": 231.78,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "Harrow's",
+  "s": 231.78,
+  "e": 232.34,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "lateness",
+  "s": 232.34,
+  "e": 232.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "and",
+  "s": 232.7,
+  "e": 233.4,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "that",
+  "s": 233.4,
+  "e": 233.6,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court",
+  "s": 233.6,
+  "e": 233.9,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "should",
+  "s": 233.9,
+  "e": 234.22,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "now",
+  "s": 234.22,
+  "e": 234.44,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "address",
+  "s": 234.44,
+  "e": 234.9,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "whether",
+  "s": 234.9,
+  "e": 235.3,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "to",
+  "s": 235.3,
+  "e": 235.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "do",
+  "s": 235.54,
+  "e": 235.7,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "so.",
+  "s": 235.7,
+  "e": 236.06,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "The",
+  "s": 236.66,
+  "e": 236.78,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "opinion",
+  "s": 236.78,
+  "e": 237.1,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "of",
+  "s": 237.1,
+  "e": 237.34,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "the",
+  "s": 237.34,
+  "e": 237.54,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "court",
+  "s": 237.54,
+  "e": 237.76,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "is",
+  "s": 237.76,
+  "e": 238.04,
+  "speaker": "JUSTICE KAGAN"
+ },
+ {
+  "w": "unanimous.",
+  "s": 238.04,
+  "e": 238.54,
+  "speaker": "JUSTICE KAGAN"
+ }
+]

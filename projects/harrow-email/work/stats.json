@@ -1,0 +1,406 @@
+{
+ "pdf_url_arg": null,
+ "mp3_url_arg": null,
+ "terms": [],
+ "mentions": null,
+ "laugh_rows": [
+  {
+   "t": 922.28,
+   "next": 922.38,
+   "speaker": "MR. DAVIS",
+   "before": "for him. Oh, I don't fault -- I don't fault your client. No, no. Yes. I'm -- I'm -- I -- I'm just wondering why the government's making us do this. I don't know.",
+   "pause": 0.1,
+   "loud_s": 0.0,
+   "mean_over": null,
+   "peak_over": null,
+   "size": "under speech"
+  },
+  {
+   "t": 931.38,
+   "next": 932.4,
+   "speaker": "JUSTICE GORSUCH",
+   "before": "to be here today is an honor for me and an honor for him, and so -- but -- but having said -- having said that -- It's an honor for all of us.",
+   "pause": 1.02,
+   "loud_s": 0.9,
+   "mean_over": 29.9,
+   "peak_over": 36.2,
+   "size": "medium"
+  },
+  {
+   "t": 1502.94,
+   "next": 1503.22,
+   "speaker": "MS. BROWN",
+   "before": "after that, and there was an obligation -- -- it wasn't Mr. Harrow's fault by any stretch. He did have an obligation to keep his email address updated, but, certainly, the delay --",
+   "pause": 0.28,
+   "loud_s": 0.15,
+   "mean_over": 21.6,
+   "peak_over": 24.5,
+   "size": "under speech"
+  }
+ ],
+ "long_qs": null,
+ "long_n": 0,
+ "quote_rows": null,
+ "quotes": [],
+ "silence_db": -43.3,
+ "opening_start": 690.56,
+ "opening": [
+  [
+   690.56,
+   "JUSTICE JACKSON",
+   "if we said you're right, it's not jurisdictional and sent it back, would the Federal Circuit be bound to say: Well, it's mandatory anyway, and your client doesn't get any relief?"
+  ],
+  [
+   700.72,
+   "MR. DAVIS",
+   "Oh, thank you, Your Honor. So two -- two -- two -- so three -- three pieces, I would say. One, I -- I believe it is -- those two are bound up. I don't think the Federal Circuit had occasion to decide what would happen with equitable tolling if the -- if the filing deadline were non-jurisdictional because the --"
+  ],
+  [
+   716.46,
+   "JUSTICE JACKSON",
+   "I see."
+  ],
+  [
+   716.46,
+   "MR. DAVIS",
+   "-- equitable tolling issue is subsumed within the determination that the filing deadline is jurisdictional."
+  ],
+  [
+   721.4,
+   "JUSTICE JACKSON",
+   "I see."
+  ],
+  [
+   722.58,
+   "MR. DAVIS",
+   "Having said that, there is the issue of forfeiture, so our client still might get relief. And then there's also the issue of whether the government on remand might or might not choose to pursue this issue and might allow Mr. Harrow, who has proceeded for 11 years seeking $3,000 of compensation and interest, to just get his day in court in the Federal Circuit on the merits."
+  ],
+  [
+   747.32,
+   "JUSTICE GORSUCH",
+   "It -- it is extraordinary, the lengths to which this case has gone, seven years waiting and then the email and all that, but I -- I just have a question on background. Both sides agree that we have a clear statement rule with respect to whether a statute's jurisdictional or a mandatory claims processing rule. I'm just curious what -- what you think the justification for that clear statement rule is, what you're understanding of its background?"
+  ],
+  [
+   771.98,
+   "MR. DAVIS",
+   "Sure. I think there's a -- a couple of justifications as I understand it. One is that in the first instance, courts have at times used the word \"jurisdiction\" loosely when -- with implications that Congress probably never intended, and so it's a -- it's a rule of fidelity to congressional intent in that sense. I think there is a second justification that has now arisen which explains in part why lower court decisions are not enough, which is having this Court at least since 2006 having articulated the clear statement rule, Congress should be presumed to -- to legislate with that background in mind. And so it's sort of double fidelity to congressional intent."
+  ],
+  [
+   813.58,
+   "JUSTICE GORSUCH",
+   "Yeah, it's a little awkward, though, isn't it, because, I mean, you could say: Well, they -- there have been a lot of drive-by jurisdictional rulings, don't -- don't do that anymore, stop and -- and just faithfully interpret statutes. But this Court's gone further and -- and said clear statement rule."
+  ],
+  [
+   830.82,
+   "MR. DAVIS",
+   "Yes, Your Honor. I -- I actually -- I think either suffices in this instance because I do think the \"pursuant to\" language isn't strong enough, the explicit language of 7703(b)(1)(A) isn't -- isn't strong enough to infer congressional intent and the like. And -- and -- and so -- and Lindahl really is -- was a drive-by jurisdictional statement. I do agree that the articulation has been stronger than that or the rule has been stronger than that. And I think I would hope that that makes this a relatively easy case, but -- so there is a fork in the road, but I would say either path leads --"
+  ],
+  [
+   866.62,
+   "JUSTICE GORSUCH",
+   "Well, what is your understanding as to why the government has resisted your client's case so --"
+  ]
+ ],
+ "opinion": {
+  "case_url": "https://api.oyez.org/cases/2023/23-21",
+  "page_url": "https://www.oyez.org/cases/2023/23-21",
+  "found": true,
+  "count": 1,
+  "title": "Opinion Announcement - May 16, 2024",
+  "media_url": "https://api.oyez.org/case_media/opinion_announcement_audio/25723",
+  "mp3_url": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/2023/23-21/23-21_20240516-opinion.delivery.mp3",
+  "duration": 239.64,
+  "mp3_bytes": 4822496,
+  "asr_elapsed_s": 123.7,
+  "trimmed": 0,
+  "rewindowed": 0,
+  "gaps_filled": [],
+  "speaker_turns": 2,
+  "speakers_inferred": 0,
+  "oyez_agree": [
+   590,
+   607,
+   597
+  ],
+  "diffs": [
+   [
+    130.78,
+    "the state,",
+    "this date,"
+   ],
+   [
+    188.5,
+    "excuse me, within a set",
+    ""
+   ]
+  ],
+  "dropped": [],
+  "redone": [],
+  "words": 607,
+  "opening": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "Justice Kagan has the opinion of the court this morning in case 2321 Harrow versus Department of Defense."
+   ],
+   [
+    7.56,
+    "JUSTICE KAGAN",
+    "This case began when the Department of Defense furloughed a longtime employee named Stuart Harrow for six days. Harrow challenged the furlough before the Merit Systems Protection Board, an agency that exists to resolve federal employment disputes. For various reasons it took the board over five years to issue a decision, but at long last the board denied Harrow's claim. It said the furlough was regrettable but not unlawful. Under federal law Harrow could appeal that decision to the Court of Appeals for the Federal Circuit, but there's a time limit for seeking appellate review. Harrow was supposed to have filed a notice of appeal within 60 days of the board's decision. He didn't. He missed the deadline by a couple of months, but he told the court that he had a pretty good excuse. During the more than five years he waited for a board decision, his work email address changed and eventually his old address stopped forwarding to his new one. So when the board sent notice of its decision to the email address it had on file, which was the old one, Harrow never got the message. He learned about the decision only after the 60-day deadline had come and gone from a search he did of the board's website. The question in this case is how strict is that 60-day deadline? Is it a hard and fast rule or can a court excuse the rule for good reasons? The Federal Circuit thought it couldn't excuse the rule for any reason, no matter how good. The rule the court said was jurisdictional. That means a violation of the rule deprives a court of all power to hear a case. Today we reject that view. Hundreds of rules governing the litigation process are written in absolute terms. They say things like, a person shall file in this court, shall file by the state, shall file these particular documents. But those rules are usually not as strict as they seem. When Congress enacts them it does so against a long-standing principle that a court may excuse non-compliance for equitable reasons. So we generally treat even mandatory sounding requirements as allowing equitable exceptions. That is almost always true for time limits. It's true that some rules which we label jurisdictional cannot be forgiven because they deprive a court of all power to hear a case. But we won't treat a court as jurisdictional unless Congress makes quite clear that it is. For that to happen Congress has to speak in terms of a court's jurisdiction"
+   ]
+  ],
+  "full_text": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "Justice Kagan has the opinion of the court this morning in case 2321 Harrow versus Department of Defense."
+   ],
+   [
+    7.56,
+    "JUSTICE KAGAN",
+    "This case began when the Department of Defense furloughed a longtime employee named Stuart Harrow for six days. Harrow challenged the furlough before the Merit Systems Protection Board, an agency that exists to resolve federal employment disputes. For various reasons it took the board over five years to issue a decision, but at long last the board denied Harrow's claim. It said the furlough was regrettable but not unlawful. Under federal law Harrow could appeal that decision to the Court of Appeals for the Federal Circuit, but there's a time limit for seeking appellate review. Harrow was supposed to have filed a notice of appeal within 60 days of the board's decision. He didn't. He missed the deadline by a couple of months, but he told the court that he had a pretty good excuse. During the more than five years he waited for a board decision, his work email address changed and eventually his old address stopped forwarding to his new one. So when the board sent notice of its decision to the email address it had on file, which was the old one, Harrow never got the message. He learned about the decision only after the 60-day deadline had come and gone from a search he did of the board's website. The question in this case is how strict is that 60-day deadline? Is it a hard and fast rule or can a court excuse the rule for good reasons? The Federal Circuit thought it couldn't excuse the rule for any reason, no matter how good. The rule the court said was jurisdictional. That means a violation of the rule deprives a court of all power to hear a case. Today we reject that view. Hundreds of rules governing the litigation process are written in absolute terms. They say things like, a person shall file in this court, shall file by the state, shall file these particular documents. But those rules are usually not as strict as they seem. When Congress enacts them it does so against a long-standing principle that a court may excuse non-compliance for equitable reasons. So we generally treat even mandatory sounding requirements as allowing equitable exceptions. That is almost always true for time limits. It's true that some rules which we label jurisdictional cannot be forgiven because they deprive a court of all power to hear a case. But we won't treat a court as jurisdictional unless Congress makes quite clear that it is. For that to happen Congress has to speak in terms of a court's jurisdiction or a court's authority or a court's power. A simple time limit telling a litigant he has to file within a set, excuse me, within a set number of days does not do that. And there is nothing special about this time limit, the one Harrow missed. It does not speak to the power of the court. It merely tells a litigant when he has to file. The government has a complicated argument to the contrary involving a cross-reference to a different law which does set out the Federal Circuit's jurisdiction. In the opinion we explain why that argument is wrong. Suffice it to say here that there is a high bar to finding a procedural rule jurisdictional and the government does not come close to clearing it. So the Federal Circuit has more authority than it thought to excuse Harrow's lateness and that court should now address whether to do so. The opinion of the court is unanimous."
+   ]
+  ],
+  "sentences": [
+   [
+    0.0,
+    "CHIEF JUSTICE ROBERTS",
+    "Justice Kagan has the opinion of the court this morning in case 2321 Harrow versus Department of Defense."
+   ],
+   [
+    7.56,
+    "JUSTICE KAGAN",
+    "This case began when the Department of Defense furloughed a longtime employee named Stuart Harrow for six days."
+   ],
+   [
+    15.58,
+    "JUSTICE KAGAN",
+    "Harrow challenged the furlough before the Merit Systems Protection Board, an agency that exists to resolve federal employment disputes."
+   ],
+   [
+    24.8,
+    "JUSTICE KAGAN",
+    "For various reasons it took the board over five years to issue a decision, but at long last the board denied Harrow's claim."
+   ],
+   [
+    33.56,
+    "JUSTICE KAGAN",
+    "It said the furlough was regrettable but not unlawful."
+   ],
+   [
+    38.02,
+    "JUSTICE KAGAN",
+    "Under federal law Harrow could appeal that decision to the Court of Appeals for the Federal Circuit, but there's a time limit for seeking appellate review."
+   ],
+   [
+    46.9,
+    "JUSTICE KAGAN",
+    "Harrow was supposed to have filed a notice of appeal within 60 days of the board's decision."
+   ],
+   [
+    53.18,
+    "JUSTICE KAGAN",
+    "He didn't."
+   ],
+   [
+    54.34,
+    "JUSTICE KAGAN",
+    "He missed the deadline by a couple of months, but he told the court that he had a pretty good excuse."
+   ],
+   [
+    60.82,
+    "JUSTICE KAGAN",
+    "During the more than five years he waited for a board decision, his work email address changed and eventually his old address stopped forwarding to his new one."
+   ],
+   [
+    72.26,
+    "JUSTICE KAGAN",
+    "So when the board sent notice of its decision to the email address it had on file, which was the old one, Harrow never got the message."
+   ],
+   [
+    81.14,
+    "JUSTICE KAGAN",
+    "He learned about the decision only after the 60-day deadline had come and gone from a search he did of the board's website."
+   ],
+   [
+    89.44,
+    "JUSTICE KAGAN",
+    "The question in this case is how strict is that 60-day deadline?"
+   ],
+   [
+    94.76,
+    "JUSTICE KAGAN",
+    "Is it a hard and fast rule or can a court excuse the rule for good reasons?"
+   ],
+   [
+    102.32,
+    "JUSTICE KAGAN",
+    "The Federal Circuit thought it couldn't excuse the rule for any reason, no matter how good."
+   ],
+   [
+    107.98,
+    "JUSTICE KAGAN",
+    "The rule the court said was jurisdictional."
+   ],
+   [
+    110.98,
+    "JUSTICE KAGAN",
+    "That means a violation of the rule deprives a court of all power to hear a case."
+   ],
+   [
+    117.42,
+    "JUSTICE KAGAN",
+    "Today we reject that view."
+   ],
+   [
+    120.1,
+    "JUSTICE KAGAN",
+    "Hundreds of rules governing the litigation process are written in absolute terms."
+   ],
+   [
+    125.44,
+    "JUSTICE KAGAN",
+    "They say things like, a person shall file in this court, shall file by the state, shall file these particular documents."
+   ],
+   [
+    134.64,
+    "JUSTICE KAGAN",
+    "But those rules are usually not as strict as they seem."
+   ],
+   [
+    139.02,
+    "JUSTICE KAGAN",
+    "When Congress enacts them it does so against a long-standing principle that a court may excuse non-compliance for equitable reasons."
+   ],
+   [
+    148.06,
+    "JUSTICE KAGAN",
+    "So we generally treat even mandatory sounding requirements as allowing equitable exceptions."
+   ],
+   [
+    155.24,
+    "JUSTICE KAGAN",
+    "That is almost always true for time limits."
+   ],
+   [
+    159.48,
+    "JUSTICE KAGAN",
+    "It's true that some rules which we label jurisdictional cannot be forgiven because they deprive a court of all power to hear a case."
+   ],
+   [
+    168.08,
+    "JUSTICE KAGAN",
+    "But we won't treat a court as jurisdictional unless Congress makes quite clear that it is."
+   ],
+   [
+    174.98,
+    "JUSTICE KAGAN",
+    "For that to happen Congress has to speak in terms of a court's jurisdiction or a court's authority or a court's power."
+   ],
+   [
+    183.4,
+    "JUSTICE KAGAN",
+    "A simple time limit telling a litigant he has to file within a set, excuse me, within a set number of days does not do that."
+   ],
+   [
+    193.12,
+    "JUSTICE KAGAN",
+    "And there is nothing special about this time limit, the one Harrow missed."
+   ],
+   [
+    197.86,
+    "JUSTICE KAGAN",
+    "It does not speak to the power of the court."
+   ],
+   [
+    200.56,
+    "JUSTICE KAGAN",
+    "It merely tells a litigant when he has to file."
+   ],
+   [
+    204.78,
+    "JUSTICE KAGAN",
+    "The government has a complicated argument to the contrary involving a cross-reference to a different law which does set out the Federal Circuit's jurisdiction."
+   ],
+   [
+    214.34,
+    "JUSTICE KAGAN",
+    "In the opinion we explain why that argument is wrong."
+   ],
+   [
+    217.66,
+    "JUSTICE KAGAN",
+    "Suffice it to say here that there is a high bar to finding a procedural rule jurisdictional and the government does not come close to clearing it."
+   ],
+   [
+    227.94,
+    "JUSTICE KAGAN",
+    "So the Federal Circuit has more authority than it thought to excuse Harrow's lateness and that court should now address whether to do so."
+   ],
+   [
+    236.66,
+    "JUSTICE KAGAN",
+    "The opinion of the court is unanimous."
+   ]
+  ],
+  "lines": [
+   [
+    "CHIEF JUSTICE ROBERTS",
+    0.0,
+    6.58,
+    18
+   ],
+   [
+    "JUSTICE KAGAN",
+    7.56,
+    238.54,
+    584
+   ]
+  ],
+  "checks": {
+   "order_bad": 0,
+   "long_bad": []
+  },
+  "show_full": false,
+  "mention_terms": [],
+  "mentions": null
+ },
+ "case": "23-21",
+ "year": "2023",
+ "page_url": "https://www.supremecourt.gov/oral_arguments/audio/2023/23-21",
+ "mp3_url": "https://www.supremecourt.gov/media/audio/mp3files/23-21.mp3",
+ "pdf_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2023/23-21_7m4e.pdf",
+ "model": "medium.en",
+ "duration": 3039.672,
+ "asr_elapsed_s": 858.2,
+ "asr_words": 3195,
+ "official_words": 3185,
+ "matched": 3042,
+ "shared": 0,
+ "clamped": 0,
+ "trimmed": 2,
+ "rewindowed": 0,
+ "match_rate": 95.51020408163265,
+ "turns": 79,
+ "laugh_markers": 3,
+ "mp3_bytes": 24317613,
+ "pauses": 102,
+ "checks": {
+  "time_order": {
+   "ok": true,
+   "detail": "0 words start before the previous word; 0 words end before they start"
+  },
+  "max_duration": {
+   "ok": true,
+   "detail": "0 words longer than 3 s outside laugh positions",
+   "examples": [],
+   "numbers": []
+  },
+  "short_words": 95,
+  "match_rate": {
+   "ok": true,
+   "detail": "95.51% (threshold 85%)"
+  }
+ },
+ "generated": "2026-12-21"
+}
