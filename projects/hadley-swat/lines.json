@@ -1,0 +1,608 @@
+[
+ {
+  "speaker": "MS. MILLER",
+  "s": 0.0,
+  "e": 2.6,
+  "text": "person's categorical rule, at least as a"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 2.6,
+  "e": 11.96,
+  "text": "story. Ms. Miller, can I, you wrote a very good brief, and you're summarizing it, which is helpful. Can I ask you a question, though, about kind of what's embedded in what you're saying?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 12.04,
+  "e": 12.42,
+  "text": "Of course."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 14.06,
+  "e": 21.38,
+  "text": "If you had to capture in one or two sentences the rule that you would like us to announce, what would those one or two sentences be?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 22.12,
+  "e": 46.78,
+  "text": "When, as here, officers on the government's authority intentionally destroy an innocent person's property while trying to apprehend a fugitive, that set of facts invokes the per se takings rule, and that is because the government's action has ousted the property owner of her rights to possess, use, and dispose of the property the government destroyed."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 47.54,
+  "e": 54.32,
+  "text": "Then the government can avoid the compensation requirement by establishing entitlement to a historically grounded exception."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 55.16,
+  "e": 57.8,
+  "text": "Here, the government has not done so."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 58.94,
+  "e": 66.24,
+  "text": "Okay, and would there be a carve -out in a no -knock stash house warrant situation?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 67.64,
+  "e": 87.26,
+  "text": "No, there would not be a carve -out for that. Now, the government points to a common law privilege to forcibly enter a home to execute a warrant, and the argument is that because Ms. Hadley had no right to exclude the officers from her property to execute the warrant, she had no other property rights that they could have deprived her of."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 87.48,
+  "e": 105.3,
+  "text": "Right. Think outside of this case, though, for example, about a no -knock search warrant issued on a stash house, and a team shows up at 6 o 'clock in the morning, as we see in many, many cases here, and the search begins with the front door being knocked down."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 106.44,
+  "e": 112.12,
+  "text": "Takings claim as to complete destruction of the front door, 100%."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 112.12,
+  "e": 118.9,
+  "text": "Well, I'd want to know a few more things. First, was the officer refused entry to the front door?"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 119.42,
+  "e": 126.5,
+  "text": "They never asked because it was a stash house, and they were authorized to just knock the door down, so no -knock warrant."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 128.56,
+  "e": 133.12,
+  "text": "There may not be a taking for the door itself, but if the officers didn't..."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 133.12,
+  "e": 133.56,
+  "text": "And why not?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 135.96,
+  "e": 163.06,
+  "text": "Because if the owner of the house was part of this stash inside, then the owner is culpable. They're not an innocent owner, and innocence does matter for takings analysis. It goes back to the whole animating purpose of the Fifth Amendment. The whole point is to level out an imbalance of benefits and burdens favoring the public as against the individual property owner. If the property owner imposes a burden on society by having..."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 163.68,
+  "e": 168.44,
+  "text": "So, if we don't... So, innocence in what sense?"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 169.8,
+  "e": 170.74,
+  "text": "Ultimate innocence?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 171.9,
+  "e": 184.68,
+  "text": "Innocence in imposing a burden on society. So, if the owner has imposed a burden on society, then the government can offset that burden without invoking the takings clause, without triggering the compensation requirement."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 184.86,
+  "e": 196.42,
+  "text": "So, let me give you a different fact pattern. Suppose, for example, we have a child sex offense investigation that results in a search warrant authorizing computers and iPads and what have you. We see that all the time."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 197.26,
+  "e": 201.9,
+  "text": "And in the course of the execution of that search warrant, there's all kinds of damage to the property."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 204.1,
+  "e": 205.34,
+  "text": "Kitchen table's broken."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 206.56,
+  "e": 215.7,
+  "text": "Closet doors are smashed in, you know, et cetera, that way. How does this innocence factor fit into that kind of analysis?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 216.18,
+  "e": 225.64,
+  "text": "Well, if the owner of the property is the sex offender, then that person has already imposed that burden on society, and the damage is simply offsetting that burden."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 226.1,
+  "e": 235.12,
+  "text": "So, you're asking us... So, you're saying in this particular case, Ms. Hadley is truly, in every sense of the word, this is the wrong house."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 235.68,
+  "e": 236.2,
+  "text": "Precisely."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 238.76,
+  "e": 239.2,
+  "text": "Okay."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 239.9,
+  "e": 253.56,
+  "text": "But no takings claim in the situation where all they were after is laptop computers and you have the closet and the kitchen table and the cabinets are pulled off the wall and, you know, bedroom furniture is destroyed?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 253.84,
+  "e": 258.52,
+  "text": "Oh, no, there could be. There could be if they go well beyond, you know, what they needed to do and what they were"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 258.52,
+  "e": 260.36,
+  "text": "authorized to do. For takings on takings grounds?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 261.04,
+  "e": 269.48,
+  "text": "Yes, if they weren't authorized to do what they did, if they went well beyond what they were authorized to do, then there's no taking. There must be authorized action."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 272.7,
+  "e": 277.56,
+  "text": "Would your trust draw a distinction between when action is necessary and when it's inevitable?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 278.88,
+  "e": 281.86,
+  "text": "When an action is necessary versus inevitable?"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 282.44,
+  "e": 311.22,
+  "text": "So, if it's necessary to execute the warrant, take the no -knock warrant, it's necessary to breach the door, it might be necessary to do additional damage to the house, but not necessarily inevitable, right? You can imagine a number of reasonable ways to execute the warrant after the door is breached. Where do you draw the line there in terms of when compensation is due?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 311.84,
+  "e": 353.76,
+  "text": "Well, I'm not sure that necessity is going to dictate the answer here. If the property was destroyed pursuant to a public purpose, then the takings clause is invoked. There could be exceptions that still apply when the damage was necessary. Now, if the damage was inevitable, I don't think there's going to be a taking there. The first rationale in YMCA teaches that if there's inevitable destruction, and I believe Caltex also uses this reasoning. If the damage was inevitable, then it wasn't by the government. There's a causation. Causation is absent in that situation."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 355.42,
+  "e": 389.26,
+  "text": "But my friends point to the common law privilege to forcibly enter to execute the warrant, and they say that because Ms. Hadley had no right to exclude, she also had no property rights they could have taken away. But here, the government's action exceeded the common law privilege in three separate ways. First, the privilege was limited to door breaking, which is a term of art that has the same meaning as used in the crime of breaking and entering. And here, the officers didn't bust through the door to get inside or break the windows to climb through. They were inflicting damage to get someone to come out."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 390.06,
+  "e": 414.0,
+  "text": "Second, the privilege was limited by the knock and announce rule. Peace officers had to be effectively refused entry. Ms. Hadley and her son, who was home at the time, did not refuse the officer's entry. And third, the privilege to forcibly enter a third party's home to make an arrest was limited to situations where the arrestee was pursued to that house, and the arrestee here was not pursued to Ms. Hadley's house."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 414.04,
+  "e": 430.36,
+  "text": "What's the relationship, in your view, if any, between a Fourth Amendment analysis of the reasonableness of the search and a Fifth Amendment takings analysis? Is there any relationship between the two under the test you proposed?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 430.88,
+  "e": 437.6,
+  "text": "There is a relationship only for situations involving a deprivation of the right to exclude by itself."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 438.48,
+  "e": 439.98,
+  "text": "And that comes from Cedar Point."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 441.04,
+  "e": 446.52,
+  "text": "In Cedar Point, Cedar Point concerned only a right to exclude all by itself."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 447.76,
+  "e": 458.98,
+  "text": "But Cedar Point also has that language, and I'm looking right at it. The government searches that are consistent with the Fourth Amendment and state law cannot be said to take any property right from landowners."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 460.0,
+  "e": 470.64,
+  "text": "Exactly, and that's why the reasonableness of a search matters only for those situations. There does matter for situations where the right to exclude by itself has been included."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 470.64,
+  "e": 485.74,
+  "text": "Okay, so is there a fact pattern that exists in your mind where you would say there is no Fourth Amendment violation here in any way, shape, or form with respect to anything that happened during the course of the search, but there is a Fifth Amendment takings claim?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 485.92,
+  "e": 504.78,
+  "text": "Oh, that's what we have here, yes. So usually, if a property right other than simply the right to exclude has been deprived, then the Fourth Amendment is not going to insulate that activity. And the Fourth Amendment's work in the right to exclude context is simply establishing whether the right exists in the first place."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 505.52,
+  "e": 513.5,
+  "text": "You don't have a right to exclude an officer lawfully executing a warrant, but that says nothing about your rights to possess, use, and dispose of the property."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 514.32,
+  "e": 516.42,
+  "text": "The entire issue in Cedar Point..."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 516.42,
+  "e": 543.3,
+  "text": "Yeah, I mean, that seems odd to me then if we go back to our stash house example that the police are authorized in executing the search of the stash house to knock down the front door, and the front door is 100 % destroyed, as I expect is probably the case in a lot of these searches, that you might have a takings claim there where there's absolutely no Fourth Amendment violation. Indeed, it's authorized."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 544.6,
+  "e": 550.98,
+  "text": "I'm not sure that the door breaking is going to be covered because of the common law privilege to break the door."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 553.8,
+  "e": 562.9,
+  "text": "But apart from the door breaking, other damage isn't covered by the common law privilege, and the Fourth Amendment can't insulate it outside of the context of the situation."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 562.9,
+  "e": 569.74,
+  "text": "So, they're searching for kilos of heroin when they get to the bedroom and the closet's locked. They're knocking the closet door down, I can guarantee you."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 570.04,
+  "e": 579.7,
+  "text": "Oh, that's part of the common law door breaking privilege. You can break multiple doors to get inside where you need to get into. It's not just the outer door of a building. It's inner doors as well."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 580.18,
+  "e": 584.92,
+  "text": "So, can you go back? So, with all of these kind of qualifications in mind, what tests do you propose?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 586.96,
+  "e": 612.48,
+  "text": "Well, it's what I mentioned earlier. There's a lot of exceptions that you're recognizing in what you're saying. There are many exceptions, and that goes to show that our view is very measured and tied to the specific facts of the case. The Supreme Court has instructed that these takings cases are very fact specific. By contrast, the government's position is that law enforcement activity can never give rise to a taking. They're dealing in absolutes here."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 613.32,
+  "e": 616.02,
+  "text": "We have some questions for them too, don't worry."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 617.38,
+  "e": 638.24,
+  "text": "But there are exceptions. So, law enforcement, destructive law enforcement activity might be outside of the takings clause because the destructive act wasn't intentional, the destructive act wasn't authorized because the destruction was inevitable or because the owner was culpable. These are all exceptions that could apply. They don't apply here though."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 639.22,
+  "e": 645.14,
+  "text": "These may be exceptional circumstances, and we're here again on a 12b -6. We have no factual development."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 645.14,
+  "e": 669.68,
+  "text": "So, how does your test apply to the stash house? We'll stick with the stash house example. But say you tear down all the walls. Say there's a wire tap saying, yep, this is a stash house. They see drugs coming in, coming out. They have a source saying that there's drugs in there. But sometimes people get smart and remove drugs, so all the drugs are gone. They tear down all the walls. They find a bunch of hidden compartments."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 670.94,
+  "e": 672.22,
+  "text": "No contraband is found."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 672.72,
+  "e": 684.56,
+  "text": "Yeah, I don't think whether the contraband is found is going to play a part in the analysis. But I do think what matters is whether the owner of the house was part of this stash. Now, the government could far exceed, you know, what they"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 684.56,
+  "e": 694.22,
+  "text": "should do. And should you litigate that? Does it come after a criminal case is completed? How do you resolve that case with your test?"
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 694.68,
+  "e": 705.1,
+  "text": "Well, the owner will have to establish that they own the property. And then if a person is not innocent, that's something that the government can point to."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 706.32,
+  "e": 708.9,
+  "text": "I see I'm in my rebuttal time and would like to reserve."
+ },
+ {
+  "speaker": "MS. MILLER",
+  "s": 710.74,
+  "e": 711.34,
+  "text": "Thank you."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 711.42,
+  "e": 712.82,
+  "text": "Okay. Very well."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 714.04,
+  "e": 715.02,
+  "text": "Mr. Smith, good morning."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 721.98,
+  "e": 722.96,
+  "text": "May it please the Court."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 724.0,
+  "e": 727.5,
+  "text": "Joseph Smith for the City of South Bend, but I'm speaking for all the FLEs today."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 728.78,
+  "e": 735.32,
+  "text": "Damage caused by law enforcement in the course of their law enforcement duties has never been considered a taking under the Fifth Amendment."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 736.26,
+  "e": 755.7,
+  "text": "The plaintiff cannot cite a single case except a reverse district court decision that has ever held that damage caused by police officers in the course of their law enforcement duties is a taking that must be compensated for. And all of the case law that has addressed this question other than the one reverse district court case has been to the contrary."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 756.56,
+  "e": 770.34,
+  "text": "Blake, Slabaugh, Amerisource, Buchanan v. U .S., Johnson v. Manitowoc County, Lawmaster v. Ward, Lecby Johnson, Mckenna v. Portmans, Avery Petricheli. All of those cases addressed this issue and all of them found there was no taking under the Fifth Amendment."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 770.72,
+  "e": 780.6,
+  "text": "Let me ask you a hypothetical because the case as presented to us is asking us to reconsider this kind of, you know, much more broadly."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 780.96,
+  "e": 783.0,
+  "text": "Yes, in the context of this fact pattern."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 783.0,
+  "e": 790.72,
+  "text": "So let's suppose, for example, that here there, I don't remember this guy's name, Johnson something, they were looking for a fugitive, right?"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 793.3,
+  "e": 804.72,
+  "text": "The use of the tear gas, the tear gas canisters that were shot through the window and the use of these hand grenades unexpectedly started a fire."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 805.88,
+  "e": 810.16,
+  "text": "And Ms. Hadley's home burnt to the ground entirely."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 811.52,
+  "e": 815.76,
+  "text": "Now, everybody admits this is the wrong house, right?"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 816.88,
+  "e": 819.84,
+  "text": "And Ms. Hadley is now out a home."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 821.0,
+  "e": 821.8,
+  "text": "What then?"
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 822.34,
+  "e": 842.48,
+  "text": "That would be an issue for state tort law. If the police negligently started a fire that burned the house down, that would be an issue for a state tort law, not a takings issue. I think even under plaintiff's tests, it was not intended that they would burn the house down. There may be an argument about whether it was foreseeable, but police departments use these kinds of things all"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 842.48,
+  "e": 846.84,
+  "text": "the time. Any Fourth Amendment 1983 claim for money damages set aside qualified immunity?"
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 848.3,
+  "e": 875.02,
+  "text": "That would be an issue, yes. If the plaintiff who owns the house can always claim that the police acted unreasonable, that it was unreasonable for the police to use these tear gas grenades, flash bangs to break down the door, that option is always available. And we've had that framework for determining whether law enforcement action is lawful since the Constitution and the Bill of Rights were ratified."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 875.62,
+  "e": 888.4,
+  "text": "So if we have an authorized search of a home for income tax records in a tax fraud case, and the search happens and the home is almost destroyed, that would be a 1983 action for money damages?"
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 888.8,
+  "e": 918.06,
+  "text": "That would be a Fourth Amendment reasonableness issue, not a Fifth Amendment takings issue, and possibly a state tort law. But it would not be a taking because the nature of the action was a search. And the Supreme Court tells us we have to look at the nature of the action. Whether property was destroyed as a result of that action may be relevant to damages if the action was unreasonable under the Fourth Amendment."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 918.14,
+  "e": 924.02,
+  "text": "So your position is that, as I understand it, that we can't hypothesize any set of facts."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 924.76,
+  "e": 936.68,
+  "text": "So if we sent this question over to the law schools in town and said, sit around all day long and make up fact patterns, you can't come up with one where a search results in a taking."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 938.2,
+  "e": 947.34,
+  "text": "It's literally an empty set. It doesn't matter how deliberate, how egregious, how extreme, nothing could be hypothesized."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 947.98,
+  "e": 966.06,
+  "text": "Because we look at it under the Fourth Amendment, not the Fifth Amendment. The nature of the action is a search. The amount of the damage doesn't matter for whether or not it was a taking. It matters for whether the search was reasonable. But a search doesn't become a taking because it does a lot of damage."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 967.14,
+  "e": 988.02,
+  "text": "It's just not a taking. That's all the cases have said. Look at Zitterby -Petrucelli, where the plaintiff had hundreds of thousands of oysters that were grown in violation of state regulations. They were all seized and destroyed, 100 % loss of his stock. That was not a taking. It was a law enforcement action."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 989.82,
+  "e": 994.46,
+  "text": "What's the best Supreme Court precedent you can think of that rules this out categorically?"
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 995.82,
+  "e": 999.34,
+  "text": "I'm not asking for a categorical rule. I want to be clear about that."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1000.08,
+  "e": 1009.76,
+  "text": "Because even if it's a police power action, the precedent has been clear that a police power action can also be a taking."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1011.66,
+  "e": 1016.72,
+  "text": "Okay. If it's not categorical, give me the hypothetical that fits within the category that's allowed."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 1017.64,
+  "e": 1021.72,
+  "text": "I can give an example for law enforcement."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 1023.34,
+  "e": 1048.44,
+  "text": "Let's say the police came to Ms. Hadley's neighbor's house and said, there's a fugitive on the loose. We'd like to set up an office in your basement to look for him. And they do that without their permission. They basically set up an office in the neighbor's basement. That would be a taking because that would be using the neighbor's home as though it was an office for the police department."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 1049.34,
+  "e": 1062.5,
+  "text": "So that would be a police power action that would be considered a taking. Even though they're looking for a fugitive, they are using the neighbor's property as though it belonged to the government."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 1063.6,
+  "e": 1065.4,
+  "text": "I can give another example."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 1066.46,
+  "e": 1078.58,
+  "text": "If the police department was using the neighbor's field as extra parking because they didn't have enough parking, that would be a taking if they were doing it without the owner's permission."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 1079.64,
+  "e": 1086.86,
+  "text": "If the government needs more parking for the police department, it should condemn the neighbor's field and turn it into a parking lot, not just use it."
+ },
+ {
+  "speaker": "MR. SMITH",
+  "s": 1087.78,
+  "e": 1093.58,
+  "text": "But to me, those are examples of the police department not exercising police power."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1093.78,
+  "e": 1099.98,
+  "text": "I think you are advocating for a categorical approach to say, If the police department is using the neighbor's field as extra parking, it should condemn the neighbor's field and turn it into a parking lot. If the police department is using the neighbor's field as extra parking,"
+ }
+]
