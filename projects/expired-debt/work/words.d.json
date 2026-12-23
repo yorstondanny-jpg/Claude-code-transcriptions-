@@ -1,0 +1,8546 @@
+[
+ {
+  "w": "they",
+  "s": 2370.12,
+  "e": 2370.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "are",
+  "s": 2370.24,
+  "e": 2370.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "misstating",
+  "s": 2370.4,
+  "e": 2371.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2371.16,
+  "e": 2371.94,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "character",
+  "s": 2371.94,
+  "e": 2372.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "and",
+  "s": 2372.36,
+  "e": 2372.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2372.52,
+  "e": 2372.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "legal",
+  "s": 2372.66,
+  "e": 2372.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "status",
+  "s": 2372.8,
+  "e": 2373.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2373.14,
+  "e": 2373.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2373.34,
+  "e": 2373.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "debt.",
+  "s": 2373.48,
+  "e": 2373.62,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "May",
+  "s": 2373.82,
+  "e": 2373.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "I",
+  "s": 2373.82,
+  "e": 2373.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "ask",
+  "s": 2373.96,
+  "e": 2374.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "you",
+  "s": 2374.14,
+  "e": 2374.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2374.24,
+  "e": 2374.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "question",
+  "s": 2374.38,
+  "e": 2374.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 2374.68,
+  "e": 2374.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "I --",
+  "s": 2374.88,
+  "e": 2375.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "I",
+  "s": 2375.24,
+  "e": 2375.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "asked",
+  "s": 2375.24,
+  "e": 2375.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "your --",
+  "s": 2375.72,
+  "e": 2375.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "your",
+  "s": 2375.72,
+  "e": 2376.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "adversary.",
+  "s": 2376.56,
+  "e": 2377.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Why --",
+  "s": 2377.72,
+  "e": 2378.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "why",
+  "s": 2378.02,
+  "e": 2378.89,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "do",
+  "s": 2378.89,
+  "e": 2379.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "these",
+  "s": 2379.76,
+  "e": 2380.18,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "time-barred",
+  "s": 2380.18,
+  "e": 2381.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "claims",
+  "s": 2381.16,
+  "e": 2381.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "slip",
+  "s": 2381.68,
+  "e": 2382.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "through?",
+  "s": 2382.42,
+  "e": 2382.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "I",
+  "s": 2382.88,
+  "e": 2383.05,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "mean,",
+  "s": 2383.05,
+  "e": 2383.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that's",
+  "s": 2383.22,
+  "e": 2383.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 2383.56,
+  "e": 2383.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "big",
+  "s": 2383.86,
+  "e": 2384.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "part",
+  "s": 2384.26,
+  "e": 2384.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 2384.5,
+  "e": 2384.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "your",
+  "s": 2384.62,
+  "e": 2384.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "argument.",
+  "s": 2384.8,
+  "e": 2385.18,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Why",
+  "s": 2385.26,
+  "e": 2385.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "don't",
+  "s": 2385.54,
+  "e": 2386.6,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "trustees",
+  "s": 2386.6,
+  "e": 2387.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "and",
+  "s": 2387.12,
+  "e": 2387.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "attorneys",
+  "s": 2387.62,
+  "e": 2388.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "for",
+  "s": 2388.04,
+  "e": 2388.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2388.5,
+  "e": 2389.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "debtor",
+  "s": 2389.04,
+  "e": 2389.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "automatically",
+  "s": 2389.22,
+  "e": 2390.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "object",
+  "s": 2390.46,
+  "e": 2391.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 2391.68,
+  "e": 2392.06,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "any",
+  "s": 2392.06,
+  "e": 2392.3,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "claim",
+  "s": 2392.3,
+  "e": 2392.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 2392.76,
+  "e": 2393.08,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "is",
+  "s": 2393.08,
+  "e": 2393.4,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "beyond",
+  "s": 2393.4,
+  "e": 2393.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2393.9,
+  "e": 2394.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "number",
+  "s": 2394.24,
+  "e": 2394.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 2394.48,
+  "e": 2394.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "years",
+  "s": 2394.76,
+  "e": 2394.98,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "set",
+  "s": 2394.98,
+  "e": 2395.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "out",
+  "s": 2395.22,
+  "e": 2395.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 2395.42,
+  "e": 2395.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2395.54,
+  "e": 2395.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "statute",
+  "s": 2395.74,
+  "e": 2395.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 2395.96,
+  "e": 2396.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "limitations?",
+  "s": 2396.16,
+  "e": 2396.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "I",
+  "s": 2396.64,
+  "e": 2396.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "think",
+  "s": 2396.98,
+  "e": 2397.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "there",
+  "s": 2397.4,
+  "e": 2397.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "are",
+  "s": 2397.56,
+  "e": 2397.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "two",
+  "s": 2397.64,
+  "e": 2397.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "reasons",
+  "s": 2397.8,
+  "e": 2398.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2398.12,
+  "e": 2398.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "they",
+  "s": 2398.34,
+  "e": 2398.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "don't.",
+  "s": 2398.48,
+  "e": 2398.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "The",
+  "s": 2398.78,
+  "e": 2398.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "first",
+  "s": 2398.88,
+  "e": 2399.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2399.08,
+  "e": 2399.2,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2399.2,
+  "e": 2399.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2399.36,
+  "e": 2399.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "cost",
+  "s": 2399.52,
+  "e": 2399.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2399.78,
+  "e": 2399.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "objecting",
+  "s": 2399.98,
+  "e": 2400.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2400.56,
+  "e": 2400.82,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "sometimes",
+  "s": 2400.82,
+  "e": 2401.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "more",
+  "s": 2401.26,
+  "e": 2401.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "than",
+  "s": 2401.78,
+  "e": 2402.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2402.48,
+  "e": 2402.84,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "benefit",
+  "s": 2402.84,
+  "e": 2403.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2403.26,
+  "e": 2403.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "excluding",
+  "s": 2403.68,
+  "e": 2404.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2404.08,
+  "e": 2404.32,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claim.",
+  "s": 2404.32,
+  "e": 2404.54,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "These",
+  "s": 2404.7,
+  "e": 2404.84,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "are",
+  "s": 2404.84,
+  "e": 2405.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "nuisance-value",
+  "s": 2405.0,
+  "e": 2405.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claims.",
+  "s": 2405.64,
+  "e": 2406.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "They",
+  "s": 2406.58,
+  "e": 2406.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "often",
+  "s": 2406.72,
+  "e": 2407.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "will",
+  "s": 2407.12,
+  "e": 2407.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "acquiesce",
+  "s": 2407.52,
+  "e": 2408.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "in",
+  "s": 2408.16,
+  "e": 2408.32,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2408.32,
+  "e": 2408.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "legitimate",
+  "s": 2408.52,
+  "e": 2408.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "payout",
+  "s": 2408.92,
+  "e": 2409.32,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "simply",
+  "s": 2409.32,
+  "e": 2409.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2409.74,
+  "e": 2409.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "avoid",
+  "s": 2409.98,
+  "e": 2410.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2410.36,
+  "e": 2410.58,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "nuisance",
+  "s": 2410.58,
+  "e": 2410.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "value",
+  "s": 2410.88,
+  "e": 2411.22,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2411.22,
+  "e": 2411.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2411.38,
+  "e": 2411.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "objection,",
+  "s": 2411.46,
+  "e": 2411.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "which",
+  "s": 2412.32,
+  "e": 2412.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "I",
+  "s": 2412.56,
+  "e": 2412.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "think",
+  "s": 2412.7,
+  "e": 2412.84,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2412.84,
+  "e": 2412.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "unfair.",
+  "s": 2412.98,
+  "e": 2413.28,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Why",
+  "s": 2413.38,
+  "e": 2413.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "is",
+  "s": 2413.48,
+  "e": 2413.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "there",
+  "s": 2413.66,
+  "e": 2413.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 2413.82,
+  "e": 2413.94,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "big",
+  "s": 2413.94,
+  "e": 2414.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "cost",
+  "s": 2414.04,
+  "e": 2414.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in --",
+  "s": 2414.36,
+  "e": 2414.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 2414.54,
+  "e": 2414.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "filing",
+  "s": 2414.54,
+  "e": 2415.4,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "an",
+  "s": 2415.4,
+  "e": 2415.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "objection?",
+  "s": 2415.64,
+  "e": 2415.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "According",
+  "s": 2416.86,
+  "e": 2417.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to --",
+  "s": 2417.16,
+  "e": 2417.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2417.16,
+  "e": 2417.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2417.66,
+  "e": 2418.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "National",
+  "s": 2418.48,
+  "e": 2418.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Association",
+  "s": 2418.98,
+  "e": 2419.58,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2419.58,
+  "e": 2419.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Bankruptcy",
+  "s": 2419.78,
+  "e": 2420.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Attorneys,",
+  "s": 2420.12,
+  "e": 2420.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "it",
+  "s": 2420.68,
+  "e": 2421.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "often",
+  "s": 2421.0,
+  "e": 2421.3,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "takes",
+  "s": 2421.3,
+  "e": 2421.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "two",
+  "s": 2421.56,
+  "e": 2421.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2421.76,
+  "e": 2421.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "three",
+  "s": 2421.88,
+  "e": 2422.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "hours",
+  "s": 2422.04,
+  "e": 2422.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2422.42,
+  "e": 2422.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "do",
+  "s": 2422.76,
+  "e": 2422.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "all",
+  "s": 2422.88,
+  "e": 2423.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2423.04,
+  "e": 2423.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "paperwork,",
+  "s": 2423.24,
+  "e": 2423.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "serve",
+  "s": 2424.04,
+  "e": 2424.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2424.24,
+  "e": 2424.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "parties.",
+  "s": 2424.46,
+  "e": 2424.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "It",
+  "s": 2424.8,
+  "e": 2425.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "might",
+  "s": 2425.4,
+  "e": 2425.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "not",
+  "s": 2425.56,
+  "e": 2425.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "seem",
+  "s": 2425.76,
+  "e": 2425.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "like",
+  "s": 2425.92,
+  "e": 2426.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "very",
+  "s": 2426.1,
+  "e": 2426.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "much,",
+  "s": 2426.34,
+  "e": 2426.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "but",
+  "s": 2426.6,
+  "e": 2426.82,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that --",
+  "s": 2426.82,
+  "e": 2427.22,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2427.22,
+  "e": 2427.22,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "does",
+  "s": 2427.22,
+  "e": 2427.44,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "impose",
+  "s": 2427.44,
+  "e": 2427.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2427.76,
+  "e": 2427.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "cost",
+  "s": 2427.92,
+  "e": 2428.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "on",
+  "s": 2428.08,
+  "e": 2428.28,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2428.28,
+  "e": 2428.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "system.",
+  "s": 2428.42,
+  "e": 2428.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "The",
+  "s": 2429.3,
+  "e": 2429.54,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "other",
+  "s": 2429.54,
+  "e": 2429.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "reason",
+  "s": 2429.72,
+  "e": 2429.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2429.98,
+  "e": 2430.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2430.24,
+  "e": 2430.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "trustees --",
+  "s": 2430.56,
+  "e": 2430.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "I",
+  "s": 2430.68,
+  "e": 2430.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "can't",
+  "s": 2430.68,
+  "e": 2431.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "believe",
+  "s": 2431.14,
+  "e": 2431.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "you",
+  "s": 2431.36,
+  "e": 2431.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "couldn't",
+  "s": 2431.54,
+  "e": 2431.78,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "even",
+  "s": 2431.78,
+  "e": 2431.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "have --",
+  "s": 2431.96,
+  "e": 2431.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "you",
+  "s": 2431.96,
+  "e": 2431.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "could",
+  "s": 2431.96,
+  "e": 2431.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "have",
+  "s": 2431.96,
+  "e": 2432.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 2432.14,
+  "e": 2432.3,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "computer",
+  "s": 2432.3,
+  "e": 2433.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "program",
+  "s": 2433.02,
+  "e": 2433.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 2433.54,
+  "e": 2433.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "does",
+  "s": 2433.8,
+  "e": 2433.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "this",
+  "s": 2433.96,
+  "e": 2434.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "automatically.",
+  "s": 2434.2,
+  "e": 2434.78,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "I",
+  "s": 2435.06,
+  "e": 2435.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "can't",
+  "s": 2435.16,
+  "e": 2435.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "understand",
+  "s": 2435.44,
+  "e": 2435.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "why",
+  "s": 2435.76,
+  "e": 2436.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "it",
+  "s": 2436.0,
+  "e": 2436.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "would",
+  "s": 2436.12,
+  "e": 2436.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "be",
+  "s": 2436.24,
+  "e": 2436.4,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "very",
+  "s": 2436.4,
+  "e": 2436.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "difficult.",
+  "s": 2436.62,
+  "e": 2437.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Your",
+  "s": 2437.4,
+  "e": 2437.62,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Honor,",
+  "s": 2437.62,
+  "e": 2437.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "even",
+  "s": 2437.82,
+  "e": 2437.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "if",
+  "s": 2437.98,
+  "e": 2438.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "it",
+  "s": 2438.12,
+  "e": 2438.22,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "took",
+  "s": 2438.22,
+  "e": 2438.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "only",
+  "s": 2438.36,
+  "e": 2438.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "an",
+  "s": 2438.6,
+  "e": 2438.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "hour,",
+  "s": 2438.8,
+  "e": 2439.06,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "you're",
+  "s": 2439.3,
+  "e": 2439.5,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "talking",
+  "s": 2439.5,
+  "e": 2439.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "about",
+  "s": 2439.72,
+  "e": 2439.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "hundreds",
+  "s": 2439.92,
+  "e": 2440.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2440.16,
+  "e": 2440.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "thousands",
+  "s": 2440.4,
+  "e": 2440.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2440.7,
+  "e": 2440.94,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claims",
+  "s": 2440.94,
+  "e": 2441.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "filed",
+  "s": 2441.18,
+  "e": 2441.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "each",
+  "s": 2441.46,
+  "e": 2441.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "year,",
+  "s": 2441.7,
+  "e": 2441.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "which,",
+  "s": 2442.06,
+  "e": 2442.2,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "in",
+  "s": 2442.2,
+  "e": 2442.32,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2442.32,
+  "e": 2442.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "aggregate,",
+  "s": 2442.48,
+  "e": 2442.82,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "amounts",
+  "s": 2442.82,
+  "e": 2443.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2443.26,
+  "e": 2443.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "an",
+  "s": 2443.46,
+  "e": 2443.62,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "awful",
+  "s": 2443.62,
+  "e": 2443.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "lot",
+  "s": 2443.8,
+  "e": 2443.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2443.98,
+  "e": 2444.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "time.",
+  "s": 2444.14,
+  "e": 2444.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "The",
+  "s": 2444.86,
+  "e": 2445.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "other",
+  "s": 2445.18,
+  "e": 2445.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "reason",
+  "s": 2445.34,
+  "e": 2445.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2445.6,
+  "e": 2445.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2445.8,
+  "e": 2445.86,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "trustees --",
+  "s": 2445.86,
+  "e": 2445.86,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "But",
+  "s": 2445.86,
+  "e": 2445.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "how",
+  "s": 2445.88,
+  "e": 2446.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "many",
+  "s": 2446.02,
+  "e": 2446.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 2446.16,
+  "e": 2446.3,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "these",
+  "s": 2446.3,
+  "e": 2446.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "would",
+  "s": 2446.46,
+  "e": 2446.6,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "there",
+  "s": 2446.6,
+  "e": 2446.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "be",
+  "s": 2446.74,
+  "e": 2446.98,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "in",
+  "s": 2446.98,
+  "e": 2447.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2447.16,
+  "e": 2447.32,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "typical",
+  "s": 2447.32,
+  "e": 2447.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Chapter",
+  "s": 2447.74,
+  "e": 2448.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "13?",
+  "s": 2448.56,
+  "e": 2448.98,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "What --",
+  "s": 2450.48,
+  "e": 2450.9,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "what",
+  "s": 2450.9,
+  "e": 2450.9,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "we've",
+  "s": 2450.9,
+  "e": 2451.32,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "seen",
+  "s": 2451.32,
+  "e": 2451.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "in",
+  "s": 2451.56,
+  "e": 2451.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "at",
+  "s": 2451.88,
+  "e": 2452.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "least",
+  "s": 2452.08,
+  "e": 2452.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2452.16,
+  "e": 2452.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "cases",
+  "s": 2452.38,
+  "e": 2452.58,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2452.58,
+  "e": 2452.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "have",
+  "s": 2452.76,
+  "e": 2452.86,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "had",
+  "s": 2452.86,
+  "e": 2452.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2452.96,
+  "e": 2453.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "chance",
+  "s": 2453.14,
+  "e": 2453.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2453.26,
+  "e": 2453.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "go",
+  "s": 2453.42,
+  "e": 2453.54,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "past",
+  "s": 2453.54,
+  "e": 2453.84,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2453.84,
+  "e": 2454.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "pleading",
+  "s": 2454.08,
+  "e": 2454.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "stage",
+  "s": 2454.26,
+  "e": 2454.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2454.74,
+  "e": 2455.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2455.34,
+  "e": 2455.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2455.64,
+  "e": 2456.06,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "trustee,",
+  "s": 2456.06,
+  "e": 2456.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "for",
+  "s": 2456.44,
+  "e": 2456.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "example,",
+  "s": 2456.68,
+  "e": 2457.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2457.04,
+  "e": 2457.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Middle",
+  "s": 2457.24,
+  "e": 2457.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "District",
+  "s": 2457.4,
+  "e": 2457.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2457.7,
+  "e": 2457.9,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Alabama",
+  "s": 2457.9,
+  "e": 2458.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "processes",
+  "s": 2458.5,
+  "e": 2458.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "between",
+  "s": 2458.92,
+  "e": 2459.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "6",
+  "s": 2459.38,
+  "e": 2459.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "and",
+  "s": 2459.7,
+  "e": 2459.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "7,000",
+  "s": 2459.8,
+  "e": 2460.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claims",
+  "s": 2460.34,
+  "e": 2460.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2460.64,
+  "e": 2460.84,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "month.",
+  "s": 2460.84,
+  "e": 2461.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "So",
+  "s": 2461.2,
+  "e": 2461.62,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2461.62,
+  "e": 2461.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "review",
+  "s": 2461.74,
+  "e": 2462.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2462.0,
+  "e": 2462.2,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claims,",
+  "s": 2462.2,
+  "e": 2462.5,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "they",
+  "s": 2462.64,
+  "e": 2462.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "have",
+  "s": 2462.72,
+  "e": 2462.84,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2462.84,
+  "e": 2462.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "review",
+  "s": 2462.96,
+  "e": 2463.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2463.14,
+  "e": 2463.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claim",
+  "s": 2463.38,
+  "e": 2463.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "every",
+  "s": 2463.46,
+  "e": 2463.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "two",
+  "s": 2463.8,
+  "e": 2464.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "minutes",
+  "s": 2464.04,
+  "e": 2464.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "for",
+  "s": 2464.34,
+  "e": 2464.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "365",
+  "s": 2464.6,
+  "e": 2465.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "days",
+  "s": 2465.26,
+  "e": 2465.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2465.72,
+  "e": 2465.82,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "year --",
+  "s": 2465.82,
+  "e": 2465.82,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "But",
+  "s": 2465.82,
+  "e": 2465.82,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "what",
+  "s": 2465.82,
+  "e": 2465.88,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "kind",
+  "s": 2465.88,
+  "e": 2466.26,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "of",
+  "s": 2466.26,
+  "e": 2466.4,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "claims",
+  "s": 2466.4,
+  "e": 2466.64,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "are",
+  "s": 2466.64,
+  "e": 2466.76,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "you",
+  "s": 2466.76,
+  "e": 2466.86,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "talking",
+  "s": 2466.86,
+  "e": 2467.16,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "about?",
+  "s": 2467.16,
+  "e": 2467.54,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "These --",
+  "s": 2467.54,
+  "e": 2467.86,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "these",
+  "s": 2467.86,
+  "e": 2468.32,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "kinds",
+  "s": 2468.32,
+  "e": 2468.56,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "of",
+  "s": 2468.56,
+  "e": 2468.78,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "claims?",
+  "s": 2468.78,
+  "e": 2469.04,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Well,",
+  "s": 2469.28,
+  "e": 2469.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claims",
+  "s": 2469.44,
+  "e": 2469.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "filed",
+  "s": 2469.7,
+  "e": 2469.94,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "in",
+  "s": 2469.94,
+  "e": 2470.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2470.1,
+  "e": 2470.22,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "bankruptcy.",
+  "s": 2470.22,
+  "e": 2470.58,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "But",
+  "s": 2470.76,
+  "e": 2470.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the --",
+  "s": 2470.92,
+  "e": 2470.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2470.92,
+  "e": 2471.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "point",
+  "s": 2471.36,
+  "e": 2471.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2471.64,
+  "e": 2471.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Congress",
+  "s": 2471.88,
+  "e": 2472.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "wanted",
+  "s": 2472.24,
+  "e": 2472.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2472.52,
+  "e": 2472.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "limit",
+  "s": 2472.74,
+  "e": 2472.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2472.98,
+  "e": 2473.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "bankruptcy",
+  "s": 2473.18,
+  "e": 2473.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "process",
+  "s": 2473.52,
+  "e": 2474.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2474.0,
+  "e": 2474.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "legitimate",
+  "s": 2474.36,
+  "e": 2474.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claims.",
+  "s": 2474.46,
+  "e": 2474.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "So",
+  "s": 2474.46,
+  "e": 2474.58,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "then",
+  "s": 2474.58,
+  "e": 2474.985,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "it's",
+  "s": 2474.985,
+  "e": 2475.39,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "logistically,",
+  "s": 2475.39,
+  "e": 2475.795,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "it's",
+  "s": 2475.795,
+  "e": 2476.2,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "every",
+  "s": 2476.2,
+  "e": 2476.7,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "claim",
+  "s": 2476.7,
+  "e": 2477.04,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "that",
+  "s": 2477.04,
+  "e": 2477.26,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "they --",
+  "s": 2477.26,
+  "e": 2477.44,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "they",
+  "s": 2477.44,
+  "e": 2477.44,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "look",
+  "s": 2477.44,
+  "e": 2477.9,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "at?",
+  "s": 2477.9,
+  "e": 2478.14,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "That --",
+  "s": 2478.14,
+  "e": 2478.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "those",
+  "s": 2478.34,
+  "e": 2478.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "are",
+  "s": 2478.78,
+  "e": 2479.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2479.14,
+  "e": 2479.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claims",
+  "s": 2479.26,
+  "e": 2479.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2479.48,
+  "e": 2479.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "they",
+  "s": 2479.6,
+  "e": 2479.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "have",
+  "s": 2479.74,
+  "e": 2479.84,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2479.84,
+  "e": 2480.02,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "sort",
+  "s": 2480.02,
+  "e": 2480.22,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "through.",
+  "s": 2480.22,
+  "e": 2480.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "And",
+  "s": 2480.64,
+  "e": 2480.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "I",
+  "s": 2480.74,
+  "e": 2480.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "don't --",
+  "s": 2480.92,
+  "e": 2481.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "I --",
+  "s": 2481.04,
+  "e": 2481.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "That",
+  "s": 2481.04,
+  "e": 2481.38,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "doesn't",
+  "s": 2481.38,
+  "e": 2481.64,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "tell",
+  "s": 2481.64,
+  "e": 2481.84,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "us",
+  "s": 2481.84,
+  "e": 2482.0,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "very",
+  "s": 2482.0,
+  "e": 2482.16,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "much",
+  "s": 2482.16,
+  "e": 2482.38,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "about",
+  "s": 2482.38,
+  "e": 2482.64,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "how",
+  "s": 2482.64,
+  "e": 2482.78,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "many",
+  "s": 2482.78,
+  "e": 2482.96,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "of",
+  "s": 2482.96,
+  "e": 2483.12,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "these",
+  "s": 2483.12,
+  "e": 2483.28,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "claims",
+  "s": 2483.28,
+  "e": 2483.58,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "there",
+  "s": 2483.58,
+  "e": 2483.8,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "are.",
+  "s": 2483.8,
+  "e": 2484.06,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Well,",
+  "s": 2484.62,
+  "e": 2484.62,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "sometimes",
+  "s": 2485.06,
+  "e": 2485.54,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "we",
+  "s": 2485.54,
+  "e": 2485.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "don't",
+  "s": 2485.78,
+  "e": 2485.9,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "know",
+  "s": 2485.9,
+  "e": 2486.02,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "how",
+  "s": 2486.02,
+  "e": 2486.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "many",
+  "s": 2486.14,
+  "e": 2486.3,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claims",
+  "s": 2486.3,
+  "e": 2486.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2486.68,
+  "e": 2487.02,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "these",
+  "s": 2487.02,
+  "e": 2487.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "nature",
+  "s": 2487.26,
+  "e": 2487.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "there",
+  "s": 2487.6,
+  "e": 2487.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "are",
+  "s": 2487.8,
+  "e": 2488.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "because",
+  "s": 2488.0,
+  "e": 2488.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "sometimes",
+  "s": 2488.34,
+  "e": 2489.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "they",
+  "s": 2489.0,
+  "e": 2489.22,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "slip",
+  "s": 2489.22,
+  "e": 2489.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "through",
+  "s": 2489.42,
+  "e": 2489.62,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "and",
+  "s": 2489.62,
+  "e": 2489.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "no",
+  "s": 2489.74,
+  "e": 2489.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "one",
+  "s": 2489.88,
+  "e": 2490.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "notices",
+  "s": 2490.0,
+  "e": 2490.32,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "them.",
+  "s": 2490.32,
+  "e": 2490.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "And",
+  "s": 2491.08,
+  "e": 2491.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2491.6,
+  "e": 2491.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "other",
+  "s": 2491.74,
+  "e": 2491.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "reason",
+  "s": 2491.88,
+  "e": 2492.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2492.16,
+  "e": 2492.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2492.38,
+  "e": 2492.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "trustees",
+  "s": 2492.56,
+  "e": 2492.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "don't",
+  "s": 2492.8,
+  "e": 2493.06,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "always",
+  "s": 2493.06,
+  "e": 2493.3,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "object,",
+  "s": 2493.3,
+  "e": 2493.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Justice",
+  "s": 2494.48,
+  "e": 2494.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Alito,",
+  "s": 2494.48,
+  "e": 2494.82,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "and",
+  "s": 2494.88,
+  "e": 2495.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "they've",
+  "s": 2495.34,
+  "e": 2495.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "told",
+  "s": 2495.56,
+  "e": 2495.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "us",
+  "s": 2495.68,
+  "e": 2495.9,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "this --",
+  "s": 2495.9,
+  "e": 2496.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the --",
+  "s": 2496.46,
+  "e": 2496.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2496.7,
+  "e": 2496.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Chapter",
+  "s": 2496.7,
+  "e": 2497.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "13",
+  "s": 2497.0,
+  "e": 2497.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "trustees",
+  "s": 2497.38,
+  "e": 2497.86,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "at",
+  "s": 2497.86,
+  "e": 2498.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "page",
+  "s": 2498.1,
+  "e": 2498.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "15",
+  "s": 2498.24,
+  "e": 2498.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2498.6,
+  "e": 2498.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "their",
+  "s": 2498.76,
+  "e": 2498.9,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "brief,",
+  "s": 2498.9,
+  "e": 2499.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "there --",
+  "s": 2499.16,
+  "e": 2499.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "there's",
+  "s": 2499.68,
+  "e": 2500.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "an",
+  "s": 2500.12,
+  "e": 2500.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "information",
+  "s": 2500.26,
+  "e": 2500.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "asymmetry.",
+  "s": 2500.72,
+  "e": 2501.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Trustees",
+  "s": 2502.04,
+  "e": 2502.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "assume",
+  "s": 2502.46,
+  "e": 2503.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2503.0,
+  "e": 2503.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "creditors",
+  "s": 2503.34,
+  "e": 2503.62,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "act",
+  "s": 2503.62,
+  "e": 2503.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "in",
+  "s": 2503.96,
+  "e": 2504.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "good",
+  "s": 2504.14,
+  "e": 2504.28,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "faith.",
+  "s": 2504.28,
+  "e": 2504.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "So",
+  "s": 2504.7,
+  "e": 2505.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "they",
+  "s": 2505.1,
+  "e": 2505.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "assume",
+  "s": 2505.26,
+  "e": 2505.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "if",
+  "s": 2505.78,
+  "e": 2506.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "there's",
+  "s": 2506.08,
+  "e": 2506.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2506.24,
+  "e": 2506.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "facially",
+  "s": 2506.42,
+  "e": 2506.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "time-barred",
+  "s": 2506.72,
+  "e": 2507.3,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claim,",
+  "s": 2507.3,
+  "e": 2507.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "it's",
+  "s": 2507.7,
+  "e": 2508.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "possible",
+  "s": 2508.18,
+  "e": 2508.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2509.0,
+  "e": 2509.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "creditor",
+  "s": 2509.1,
+  "e": 2509.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2509.38,
+  "e": 2509.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "aware",
+  "s": 2509.52,
+  "e": 2509.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2509.72,
+  "e": 2509.9,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "some",
+  "s": 2509.9,
+  "e": 2510.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "basis",
+  "s": 2510.1,
+  "e": 2510.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "for",
+  "s": 2510.38,
+  "e": 2510.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "tolling.",
+  "s": 2510.7,
+  "e": 2511.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "And",
+  "s": 2511.2,
+  "e": 2511.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2511.68,
+  "e": 2512.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "trustee",
+  "s": 2512.0,
+  "e": 2512.28,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "doesn't",
+  "s": 2512.28,
+  "e": 2512.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "know",
+  "s": 2512.56,
+  "e": 2512.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "what",
+  "s": 2512.78,
+  "e": 2512.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2512.96,
+  "e": 2513.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "creditor",
+  "s": 2513.16,
+  "e": 2513.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2513.36,
+  "e": 2513.58,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "thinking,",
+  "s": 2513.58,
+  "e": 2513.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "and",
+  "s": 2514.0,
+  "e": 2514.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "so",
+  "s": 2514.48,
+  "e": 2514.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "they",
+  "s": 2514.64,
+  "e": 2514.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "might",
+  "s": 2514.78,
+  "e": 2514.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "not",
+  "s": 2514.96,
+  "e": 2515.2,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "object,",
+  "s": 2515.2,
+  "e": 2515.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "which",
+  "s": 2515.72,
+  "e": 2515.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2515.92,
+  "e": 2516.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2516.04,
+  "e": 2516.2,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "way",
+  "s": 2516.2,
+  "e": 2516.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2516.36,
+  "e": 2516.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "these",
+  "s": 2516.56,
+  "e": 2516.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claims",
+  "s": 2516.74,
+  "e": 2516.94,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "are,",
+  "s": 2516.94,
+  "e": 2517.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "in",
+  "s": 2517.1,
+  "e": 2517.22,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "fact,",
+  "s": 2517.22,
+  "e": 2517.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "misleading,",
+  "s": 2517.46,
+  "e": 2517.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "even",
+  "s": 2517.96,
+  "e": 2518.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2518.4,
+  "e": 2518.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "sophisticated",
+  "s": 2518.6,
+  "e": 2519.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "trustees.",
+  "s": 2519.1,
+  "e": 2519.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "So",
+  "s": 2519.94,
+  "e": 2520.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2520.38,
+  "e": 2520.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "real",
+  "s": 2520.64,
+  "e": 2520.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "point",
+  "s": 2520.8,
+  "e": 2521.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2521.16,
+  "e": 2521.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2521.42,
+  "e": 2521.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Midland",
+  "s": 2521.74,
+  "e": 2522.06,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "wouldn't",
+  "s": 2522.06,
+  "e": 2522.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "file",
+  "s": 2522.38,
+  "e": 2522.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "these",
+  "s": 2522.66,
+  "e": 2522.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claims",
+  "s": 2522.92,
+  "e": 2523.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "if",
+  "s": 2523.24,
+  "e": 2523.44,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2523.44,
+  "e": 2523.58,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "system",
+  "s": 2523.58,
+  "e": 2523.82,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "actually",
+  "s": 2523.82,
+  "e": 2524.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "functioned",
+  "s": 2524.34,
+  "e": 2524.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2524.88,
+  "e": 2524.94,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "way",
+  "s": 2524.94,
+  "e": 2525.02,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2525.02,
+  "e": 2525.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Congress",
+  "s": 2525.26,
+  "e": 2525.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "intended.",
+  "s": 2525.48,
+  "e": 2525.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "If --",
+  "s": 2526.3,
+  "e": 2526.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "if",
+  "s": 2526.66,
+  "e": 2526.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "it",
+  "s": 2526.66,
+  "e": 2527.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "did",
+  "s": 2527.04,
+  "e": 2527.22,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "function",
+  "s": 2527.22,
+  "e": 2527.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "and",
+  "s": 2527.66,
+  "e": 2527.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "everyone",
+  "s": 2527.96,
+  "e": 2528.22,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "objected",
+  "s": 2528.22,
+  "e": 2528.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2528.7,
+  "e": 2528.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "way",
+  "s": 2528.92,
+  "e": 2529.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "they",
+  "s": 2529.04,
+  "e": 2529.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "were",
+  "s": 2529.16,
+  "e": 2529.3,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "supposed",
+  "s": 2529.3,
+  "e": 2529.5,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to,",
+  "s": 2529.5,
+  "e": 2529.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "these",
+  "s": 2529.84,
+  "e": 2529.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claims",
+  "s": 2529.98,
+  "e": 2530.2,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "would",
+  "s": 2530.2,
+  "e": 2530.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "always",
+  "s": 2530.4,
+  "e": 2530.84,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "lose.",
+  "s": 2530.84,
+  "e": 2531.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "I",
+  "s": 2531.36,
+  "e": 2531.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "find",
+  "s": 2531.38,
+  "e": 2531.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "this",
+  "s": 2531.66,
+  "e": 2531.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "is",
+  "s": 2531.82,
+  "e": 2531.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 2531.82,
+  "e": 2531.98,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "very",
+  "s": 2531.98,
+  "e": 2532.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "difficult",
+  "s": 2532.16,
+  "e": 2532.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "case",
+  "s": 2532.5,
+  "e": 2532.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "because",
+  "s": 2532.76,
+  "e": 2533.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "if --",
+  "s": 2533.04,
+  "e": 2533.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "if",
+  "s": 2533.04,
+  "e": 2533.32,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "your",
+  "s": 2533.32,
+  "e": 2534.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "description",
+  "s": 2534.16,
+  "e": 2534.7,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 2534.7,
+  "e": 2535.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Midland's",
+  "s": 2535.14,
+  "e": 2535.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "business",
+  "s": 2535.64,
+  "e": 2535.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "model",
+  "s": 2535.96,
+  "e": 2536.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "is",
+  "s": 2536.36,
+  "e": 2536.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "correct,",
+  "s": 2536.68,
+  "e": 2537.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "it",
+  "s": 2537.12,
+  "e": 2537.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "doesn't",
+  "s": 2537.24,
+  "e": 2537.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "seem",
+  "s": 2537.46,
+  "e": 2537.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 2537.68,
+  "e": 2537.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "me",
+  "s": 2537.82,
+  "e": 2537.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 2537.92,
+  "e": 2538.08,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "it",
+  "s": 2538.08,
+  "e": 2538.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "has",
+  "s": 2538.2,
+  "e": 2538.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "much,",
+  "s": 2538.82,
+  "e": 2539.7,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "if",
+  "s": 2539.8,
+  "e": 2539.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "any,",
+  "s": 2539.88,
+  "e": 2540.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "social",
+  "s": 2540.2,
+  "e": 2540.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "utility.",
+  "s": 2540.46,
+  "e": 2540.98,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "On",
+  "s": 2541.06,
+  "e": 2541.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2541.2,
+  "e": 2541.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "other",
+  "s": 2541.34,
+  "e": 2541.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "hand,",
+  "s": 2541.5,
+  "e": 2541.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "I",
+  "s": 2541.76,
+  "e": 2541.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "have",
+  "s": 2541.86,
+  "e": 2542.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "real",
+  "s": 2542.06,
+  "e": 2542.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 2542.2,
+  "e": 2542.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "problem",
+  "s": 2542.2,
+  "e": 2542.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "with",
+  "s": 2542.66,
+  "e": 2543.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "your --",
+  "s": 2543.42,
+  "e": 2543.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "with",
+  "s": 2544.1,
+  "e": 2544.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "fitting",
+  "s": 2544.16,
+  "e": 2544.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "your",
+  "s": 2544.44,
+  "e": 2544.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "argument",
+  "s": 2544.74,
+  "e": 2545.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "into",
+  "s": 2545.14,
+  "e": 2545.52,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2545.52,
+  "e": 2545.78,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "concept",
+  "s": 2545.78,
+  "e": 2546.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 2546.1,
+  "e": 2546.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "an",
+  "s": 2546.34,
+  "e": 2546.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "affirmative",
+  "s": 2546.46,
+  "e": 2546.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "defense.",
+  "s": 2546.86,
+  "e": 2547.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "I",
+  "s": 2547.46,
+  "e": 2547.56,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "thought",
+  "s": 2547.56,
+  "e": 2547.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "an",
+  "s": 2547.72,
+  "e": 2547.9,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "affirmative",
+  "s": 2547.9,
+  "e": 2548.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "defense",
+  "s": 2548.22,
+  "e": 2548.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "was",
+  "s": 2548.64,
+  "e": 2548.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 2548.88,
+  "e": 2549.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "rule",
+  "s": 2549.1,
+  "e": 2549.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 2549.24,
+  "e": 2549.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "law",
+  "s": 2549.48,
+  "e": 2549.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 2549.74,
+  "e": 2550.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "may",
+  "s": 2550.24,
+  "e": 2550.44,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "allow",
+  "s": 2550.44,
+  "e": 2550.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2550.76,
+  "e": 2551.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "defendant",
+  "s": 2551.0,
+  "e": 2551.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 2551.42,
+  "e": 2552.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "prevail",
+  "s": 2552.24,
+  "e": 2553.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "if",
+  "s": 2553.26,
+  "e": 2554.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2554.28,
+  "e": 2554.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "defendant",
+  "s": 2554.88,
+  "e": 2555.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "asserts",
+  "s": 2555.48,
+  "e": 2556.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2556.72,
+  "e": 2557.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "defense.",
+  "s": 2557.22,
+  "e": 2557.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "But",
+  "s": 2558.74,
+  "e": 2559.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "you",
+  "s": 2559.22,
+  "e": 2559.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "want",
+  "s": 2559.38,
+  "e": 2559.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 2559.62,
+  "e": 2559.76,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "switch --",
+  "s": 2559.76,
+  "e": 2560.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "you're",
+  "s": 2560.14,
+  "e": 2560.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "switching",
+  "s": 2560.36,
+  "e": 2560.7,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 2560.7,
+  "e": 2560.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "over",
+  "s": 2560.96,
+  "e": 2561.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "to",
+  "s": 2561.26,
+  "e": 2561.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2561.48,
+  "e": 2561.74,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "side",
+  "s": 2561.74,
+  "e": 2561.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 2561.92,
+  "e": 2562.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2562.12,
+  "e": 2562.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "plaintiff",
+  "s": 2562.28,
+  "e": 2562.64,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "or",
+  "s": 2562.64,
+  "e": 2562.98,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2562.98,
+  "e": 2563.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "person",
+  "s": 2563.16,
+  "e": 2563.46,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "filing",
+  "s": 2563.46,
+  "e": 2563.88,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2563.88,
+  "e": 2564.1,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "claim.",
+  "s": 2564.1,
+  "e": 2564.3,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "It",
+  "s": 2564.3,
+  "e": 2564.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "seems",
+  "s": 2564.48,
+  "e": 2564.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "inconsistent",
+  "s": 2564.92,
+  "e": 2565.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "with",
+  "s": 2565.58,
+  "e": 2566.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2566.22,
+  "e": 2566.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "whole",
+  "s": 2566.36,
+  "e": 2566.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "idea",
+  "s": 2566.66,
+  "e": 2567.12,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 2567.12,
+  "e": 2567.38,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "an",
+  "s": 2567.38,
+  "e": 2567.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "affirmative",
+  "s": 2567.54,
+  "e": 2567.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "defense.",
+  "s": 2567.92,
+  "e": 2568.32,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "The",
+  "s": 2568.48,
+  "e": 2568.54,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "idea",
+  "s": 2568.54,
+  "e": 2568.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 2568.82,
+  "e": 2568.96,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "an",
+  "s": 2568.96,
+  "e": 2569.08,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "affirmative",
+  "s": 2569.08,
+  "e": 2569.42,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "defense --",
+  "s": 2569.42,
+  "e": 2569.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "let's",
+  "s": 2570.5,
+  "e": 2570.6,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "take",
+  "s": 2570.6,
+  "e": 2570.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "statute",
+  "s": 2570.8,
+  "e": 2571.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 2571.14,
+  "e": 2571.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "limitations.",
+  "s": 2571.34,
+  "e": 2571.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "The",
+  "s": 2571.96,
+  "e": 2572.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "idea",
+  "s": 2572.14,
+  "e": 2572.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "is",
+  "s": 2572.48,
+  "e": 2572.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 2572.84,
+  "e": 2573.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2573.2,
+  "e": 2573.7,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "defendant",
+  "s": 2573.7,
+  "e": 2574.06,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "may",
+  "s": 2574.06,
+  "e": 2575.24,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "escape",
+  "s": 2575.24,
+  "e": 2576.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "liability",
+  "s": 2576.26,
+  "e": 2577.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "based",
+  "s": 2577.5,
+  "e": 2577.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "on",
+  "s": 2577.84,
+  "e": 2578.08,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2578.08,
+  "e": 2578.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "statute",
+  "s": 2578.26,
+  "e": 2578.52,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "of",
+  "s": 2578.52,
+  "e": 2578.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "limitations,",
+  "s": 2578.72,
+  "e": 2579.36,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "but",
+  "s": 2579.36,
+  "e": 2579.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "only",
+  "s": 2579.86,
+  "e": 2580.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "if",
+  "s": 2580.2,
+  "e": 2580.58,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 2580.58,
+  "e": 2580.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "defendant",
+  "s": 2580.8,
+  "e": 2581.14,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "asserts",
+  "s": 2581.14,
+  "e": 2581.6,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2581.6,
+  "e": 2581.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "defense",
+  "s": 2581.86,
+  "e": 2582.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "and,",
+  "s": 2582.26,
+  "e": 2583.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "if",
+  "s": 2583.04,
+  "e": 2583.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "necessary,",
+  "s": 2583.22,
+  "e": 2583.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "proves",
+  "s": 2583.68,
+  "e": 2584.02,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "it.",
+  "s": 2584.02,
+  "e": 2584.32,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "And",
+  "s": 2584.36,
+  "e": 2584.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "if",
+  "s": 2584.68,
+  "e": 2584.82,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 2584.82,
+  "e": 2584.98,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "defendant",
+  "s": 2584.98,
+  "e": 2585.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "doesn't",
+  "s": 2585.28,
+  "e": 2585.66,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "do",
+  "s": 2585.66,
+  "e": 2585.84,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that,",
+  "s": 2585.84,
+  "e": 2586.04,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "then",
+  "s": 2586.04,
+  "e": 2586.22,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "the",
+  "s": 2586.22,
+  "e": 2586.4,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "law",
+  "s": 2586.4,
+  "e": 2586.5,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "is",
+  "s": 2586.5,
+  "e": 2586.7,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "perfectly",
+  "s": 2586.7,
+  "e": 2587.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "content",
+  "s": 2587.16,
+  "e": 2587.92,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "with",
+  "s": 2587.92,
+  "e": 2588.28,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "having",
+  "s": 2588.28,
+  "e": 2588.7,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 2588.7,
+  "e": 2589.72,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "recovery",
+  "s": 2589.72,
+  "e": 2590.26,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "on",
+  "s": 2590.26,
+  "e": 2590.62,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "a",
+  "s": 2590.62,
+  "e": 2590.8,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "claim",
+  "s": 2590.8,
+  "e": 2591.0,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "that",
+  "s": 2591.0,
+  "e": 2591.16,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "would",
+  "s": 2591.16,
+  "e": 2591.34,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "have",
+  "s": 2591.34,
+  "e": 2591.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "otherwise",
+  "s": 2591.48,
+  "e": 2591.86,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "been",
+  "s": 2591.86,
+  "e": 2592.2,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "time",
+  "s": 2592.2,
+  "e": 2592.48,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "barred.",
+  "s": 2592.48,
+  "e": 2592.68,
+  "speaker": "JUSTICE ALITO"
+ },
+ {
+  "w": "Well,",
+  "s": 2592.68,
+  "e": 2593.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "I --",
+  "s": 2593.42,
+  "e": 2593.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "I",
+  "s": 2593.76,
+  "e": 2593.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "think",
+  "s": 2593.76,
+  "e": 2594.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that,",
+  "s": 2594.0,
+  "e": 2594.2,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "again,",
+  "s": 2594.22,
+  "e": 2594.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "we're --",
+  "s": 2594.4,
+  "e": 2594.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "we're",
+  "s": 2594.48,
+  "e": 2594.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "not",
+  "s": 2594.74,
+  "e": 2594.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "talking",
+  "s": 2594.88,
+  "e": 2595.22,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "about",
+  "s": 2595.22,
+  "e": 2595.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "affirmative",
+  "s": 2595.68,
+  "e": 2596.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "defenses",
+  "s": 2596.42,
+  "e": 2596.86,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2596.86,
+  "e": 2597.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "aren't",
+  "s": 2597.1,
+  "e": 2597.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "obvious",
+  "s": 2597.26,
+  "e": 2597.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "on",
+  "s": 2597.64,
+  "e": 2597.84,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2597.84,
+  "e": 2597.94,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "face",
+  "s": 2597.94,
+  "e": 2598.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2598.08,
+  "e": 2598.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the --",
+  "s": 2598.24,
+  "e": 2598.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2598.88,
+  "e": 2598.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2598.88,
+  "e": 2598.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claim.",
+  "s": 2598.88,
+  "e": 2599.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Under",
+  "s": 2599.5,
+  "e": 2599.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Rule",
+  "s": 2599.98,
+  "e": 2600.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "9011 --",
+  "s": 2600.16,
+  "e": 2600.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "and --",
+  "s": 2600.72,
+  "e": 2601.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "and",
+  "s": 2601.0,
+  "e": 2601.3,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "just",
+  "s": 2601.3,
+  "e": 2601.44,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "thinking",
+  "s": 2601.44,
+  "e": 2601.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "about",
+  "s": 2601.68,
+  "e": 2601.86,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2601.86,
+  "e": 2601.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "way",
+  "s": 2601.98,
+  "e": 2602.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2602.12,
+  "e": 2602.3,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "creditor",
+  "s": 2602.3,
+  "e": 2602.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "would",
+  "s": 2602.42,
+  "e": 2602.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "normally",
+  "s": 2602.66,
+  "e": 2602.9,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "approach",
+  "s": 2602.9,
+  "e": 2603.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "this,",
+  "s": 2603.26,
+  "e": 2603.5,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "if",
+  "s": 2603.78,
+  "e": 2603.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "they",
+  "s": 2603.98,
+  "e": 2604.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "look",
+  "s": 2604.14,
+  "e": 2604.32,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "and",
+  "s": 2604.32,
+  "e": 2604.44,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "they",
+  "s": 2604.44,
+  "e": 2604.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "realize",
+  "s": 2604.6,
+  "e": 2604.94,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "there's",
+  "s": 2604.94,
+  "e": 2605.44,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2605.44,
+  "e": 2605.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "facially",
+  "s": 2605.66,
+  "e": 2606.02,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "obvious",
+  "s": 2606.02,
+  "e": 2606.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "time",
+  "s": 2606.48,
+  "e": 2606.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "bar --",
+  "s": 2606.76,
+  "e": 2606.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "this",
+  "s": 2607.08,
+  "e": 2607.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "case",
+  "s": 2607.34,
+  "e": 2607.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2607.52,
+  "e": 2607.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2607.68,
+  "e": 2607.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "great",
+  "s": 2607.8,
+  "e": 2607.94,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "example.",
+  "s": 2607.94,
+  "e": 2608.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "The",
+  "s": 2608.68,
+  "e": 2608.87,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "debt's",
+  "s": 2608.87,
+  "e": 2609.06,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "over",
+  "s": 2609.06,
+  "e": 2609.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2609.26,
+  "e": 2609.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "decade",
+  "s": 2609.46,
+  "e": 2609.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "old.",
+  "s": 2609.68,
+  "e": 2610.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "They",
+  "s": 2610.74,
+  "e": 2611.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "missed",
+  "s": 2611.1,
+  "e": 2611.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2611.34,
+  "e": 2611.58,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "limitations",
+  "s": 2611.58,
+  "e": 2612.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "period",
+  "s": 2612.04,
+  "e": 2612.54,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "by",
+  "s": 2612.54,
+  "e": 2612.82,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "almost",
+  "s": 2612.82,
+  "e": 2613.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "five",
+  "s": 2613.12,
+  "e": 2613.44,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "years",
+  "s": 2613.44,
+  "e": 2613.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "on",
+  "s": 2613.76,
+  "e": 2614.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2614.08,
+  "e": 2614.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "six-year",
+  "s": 2614.26,
+  "e": 2614.58,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "limitation",
+  "s": 2614.58,
+  "e": 2615.06,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "period.",
+  "s": 2615.06,
+  "e": 2615.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "They",
+  "s": 2615.46,
+  "e": 2615.54,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "almost",
+  "s": 2615.54,
+  "e": 2615.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "doubled",
+  "s": 2615.8,
+  "e": 2616.32,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the --",
+  "s": 2616.32,
+  "e": 2616.32,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2616.32,
+  "e": 2617.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "length",
+  "s": 2617.04,
+  "e": 2617.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2617.4,
+  "e": 2617.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "time",
+  "s": 2617.6,
+  "e": 2617.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "they",
+  "s": 2617.8,
+  "e": 2617.94,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "had",
+  "s": 2617.94,
+  "e": 2618.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2618.1,
+  "e": 2618.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "file.",
+  "s": 2618.14,
+  "e": 2618.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "In",
+  "s": 2618.14,
+  "e": 2618.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "this",
+  "s": 2618.14,
+  "e": 2618.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "case,",
+  "s": 2618.44,
+  "e": 2618.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 2618.66,
+  "e": 2618.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "it --",
+  "s": 2618.76,
+  "e": 2618.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 2618.86,
+  "e": 2619.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "there",
+  "s": 2619.5,
+  "e": 2619.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "something",
+  "s": 2619.62,
+  "e": 2620.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 2620.0,
+  "e": 2620.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 2620.2,
+  "e": 2620.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "record?",
+  "s": 2620.3,
+  "e": 2620.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "I",
+  "s": 2621.1,
+  "e": 2621.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "mean,",
+  "s": 2621.5,
+  "e": 2621.64,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "it's",
+  "s": 2621.66,
+  "e": 2621.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "rather",
+  "s": 2621.76,
+  "e": 2622.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "surprising",
+  "s": 2622.0,
+  "e": 2622.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 2622.68,
+  "e": 2622.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "me",
+  "s": 2622.92,
+  "e": 2623.02,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 2623.02,
+  "e": 2623.18,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "there",
+  "s": 2623.18,
+  "e": 2623.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 2623.28,
+  "e": 2623.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 2623.42,
+  "e": 2623.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "company",
+  "s": 2623.66,
+  "e": 2624.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 2624.0,
+  "e": 2624.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "their",
+  "s": 2624.56,
+  "e": 2624.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "business",
+  "s": 2624.72,
+  "e": 2625.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "model,",
+  "s": 2625.16,
+  "e": 2625.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "you",
+  "s": 2625.54,
+  "e": 2625.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "say,",
+  "s": 2625.74,
+  "e": 2626.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 2626.04,
+  "e": 2626.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "to",
+  "s": 2626.24,
+  "e": 2626.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "go",
+  "s": 2626.4,
+  "e": 2626.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "around",
+  "s": 2626.56,
+  "e": 2626.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "buying",
+  "s": 2626.94,
+  "e": 2627.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "up",
+  "s": 2627.56,
+  "e": 2627.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "debts",
+  "s": 2627.88,
+  "e": 2628.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 2628.2,
+  "e": 2628.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "can't",
+  "s": 2628.5,
+  "e": 2628.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "be",
+  "s": 2628.92,
+  "e": 2629.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "enforced",
+  "s": 2629.04,
+  "e": 2629.5,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 2629.5,
+  "e": 2629.68,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "are",
+  "s": 2629.68,
+  "e": 2629.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "worthless,",
+  "s": 2629.88,
+  "e": 2630.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 2630.24,
+  "e": 2630.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "then",
+  "s": 2630.72,
+  "e": 2630.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "filing",
+  "s": 2630.92,
+  "e": 2631.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "cases",
+  "s": 2631.38,
+  "e": 2631.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "hoping",
+  "s": 2631.88,
+  "e": 2632.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 2632.3,
+  "e": 2632.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "no",
+  "s": 2632.52,
+  "e": 2632.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "one",
+  "s": 2632.66,
+  "e": 2632.82,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "will",
+  "s": 2632.82,
+  "e": 2633.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "notice.",
+  "s": 2633.0,
+  "e": 2633.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Is",
+  "s": 2633.92,
+  "e": 2634.32,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 2634.32,
+  "e": 2634.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "shown",
+  "s": 2634.72,
+  "e": 2635.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 2635.52,
+  "e": 2635.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 2635.7,
+  "e": 2635.84,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "record?",
+  "s": 2635.84,
+  "e": 2636.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "I",
+  "s": 2636.64,
+  "e": 2636.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "mean,",
+  "s": 2636.66,
+  "e": 2637.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "is",
+  "s": 2637.0,
+  "e": 2637.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "somebody --",
+  "s": 2637.14,
+  "e": 2637.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they",
+  "s": 2637.52,
+  "e": 2637.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "admit",
+  "s": 2637.62,
+  "e": 2637.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that's",
+  "s": 2637.94,
+  "e": 2638.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "their",
+  "s": 2638.28,
+  "e": 2638.42,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "business",
+  "s": 2638.42,
+  "e": 2638.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "model?",
+  "s": 2638.76,
+  "e": 2639.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Where",
+  "s": 2640.32,
+  "e": 2640.72,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "does",
+  "s": 2640.72,
+  "e": 2640.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "this",
+  "s": 2640.88,
+  "e": 2641.06,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "come",
+  "s": 2641.06,
+  "e": 2641.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "from?",
+  "s": 2641.24,
+  "e": 2641.54,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Your",
+  "s": 2642.16,
+  "e": 2642.2,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Honor,",
+  "s": 2642.2,
+  "e": 2642.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "I",
+  "s": 2642.48,
+  "e": 2642.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "think",
+  "s": 2642.52,
+  "e": 2642.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "it",
+  "s": 2642.68,
+  "e": 2642.82,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "comes",
+  "s": 2642.82,
+  "e": 2643.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "from --",
+  "s": 2643.0,
+  "e": 2643.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "first,",
+  "s": 2643.18,
+  "e": 2643.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "this",
+  "s": 2643.44,
+  "e": 2643.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "was",
+  "s": 2643.52,
+  "e": 2643.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "dismissed",
+  "s": 2643.66,
+  "e": 2643.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "on",
+  "s": 2643.96,
+  "e": 2644.2,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2644.2,
+  "e": 2644.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "pleadings,",
+  "s": 2644.36,
+  "e": 2644.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "so",
+  "s": 2644.66,
+  "e": 2644.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "we",
+  "s": 2644.78,
+  "e": 2644.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "can",
+  "s": 2644.88,
+  "e": 2645.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "develop",
+  "s": 2645.04,
+  "e": 2645.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "it",
+  "s": 2645.36,
+  "e": 2645.54,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "in",
+  "s": 2645.54,
+  "e": 2645.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2645.64,
+  "e": 2645.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "case.",
+  "s": 2645.76,
+  "e": 2645.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "But",
+  "s": 2645.92,
+  "e": 2646.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "it",
+  "s": 2646.1,
+  "e": 2646.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "comes",
+  "s": 2646.18,
+  "e": 2646.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "from",
+  "s": 2646.34,
+  "e": 2646.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2646.52,
+  "e": 2646.62,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "FTC",
+  "s": 2646.62,
+  "e": 2646.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "report",
+  "s": 2646.98,
+  "e": 2647.44,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2647.44,
+  "e": 2648.02,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "analyzed",
+  "s": 2648.02,
+  "e": 2648.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2648.46,
+  "e": 2648.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "data",
+  "s": 2648.78,
+  "e": 2649.02,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2649.02,
+  "e": 2649.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "debt",
+  "s": 2649.24,
+  "e": 2649.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "collectors",
+  "s": 2649.34,
+  "e": 2649.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "and --",
+  "s": 2649.68,
+  "e": 2650.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "The",
+  "s": 2650.14,
+  "e": 2650.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "FTC",
+  "s": 2650.16,
+  "e": 2650.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "says",
+  "s": 2650.58,
+  "e": 2650.88,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that's",
+  "s": 2650.88,
+  "e": 2651.14,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "what",
+  "s": 2651.14,
+  "e": 2651.28,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they",
+  "s": 2651.28,
+  "e": 2651.44,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "did.",
+  "s": 2651.44,
+  "e": 2651.62,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "It",
+  "s": 2651.82,
+  "e": 2651.82,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "says",
+  "s": 2651.82,
+  "e": 2652.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "they",
+  "s": 2652.0,
+  "e": 2652.2,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "buy",
+  "s": 2652.2,
+  "e": 2652.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "debts",
+  "s": 2652.38,
+  "e": 2652.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "for",
+  "s": 2652.64,
+  "e": 2652.82,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "pennies",
+  "s": 2652.82,
+  "e": 2653.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "on",
+  "s": 2653.16,
+  "e": 2653.32,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2653.32,
+  "e": 2653.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "dollar.",
+  "s": 2653.46,
+  "e": 2653.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "The",
+  "s": 2653.9,
+  "e": 2654.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "amount",
+  "s": 2654.04,
+  "e": 2654.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2654.24,
+  "e": 2654.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2654.38,
+  "e": 2654.5,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "debt --",
+  "s": 2654.5,
+  "e": 2654.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Why",
+  "s": 2654.94,
+  "e": 2655.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "didn't",
+  "s": 2655.04,
+  "e": 2655.26,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 2655.26,
+  "e": 2655.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "FTC",
+  "s": 2655.4,
+  "e": 2655.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "then",
+  "s": 2655.74,
+  "e": 2655.94,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "bring",
+  "s": 2655.94,
+  "e": 2656.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "an",
+  "s": 2656.12,
+  "e": 2656.3,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "action",
+  "s": 2656.3,
+  "e": 2656.6,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "against",
+  "s": 2656.6,
+  "e": 2656.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "them",
+  "s": 2656.92,
+  "e": 2657.12,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "if",
+  "s": 2657.12,
+  "e": 2657.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that's",
+  "s": 2657.24,
+  "e": 2657.46,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "what",
+  "s": 2657.46,
+  "e": 2657.58,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "they're",
+  "s": 2657.58,
+  "e": 2657.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "doing?",
+  "s": 2657.78,
+  "e": 2657.9,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Well,",
+  "s": 2657.92,
+  "e": 2658.02,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2658.02,
+  "e": 2658.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "government",
+  "s": 2658.14,
+  "e": 2658.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "sometimes",
+  "s": 2658.4,
+  "e": 2658.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "does.",
+  "s": 2658.78,
+  "e": 2659.22,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "We",
+  "s": 2659.68,
+  "e": 2659.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "then",
+  "s": 2659.86,
+  "e": 2659.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "have",
+  "s": 2659.86,
+  "e": 2660.0,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 2660.0,
+  "e": 2660.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "FTC",
+  "s": 2660.1,
+  "e": 2660.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "that",
+  "s": 2660.52,
+  "e": 2660.78,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "could",
+  "s": 2660.78,
+  "e": 2660.98,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "do",
+  "s": 2660.98,
+  "e": 2661.16,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "such",
+  "s": 2661.16,
+  "e": 2661.38,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "a",
+  "s": 2661.38,
+  "e": 2661.56,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "thing.",
+  "s": 2661.56,
+  "e": 2661.74,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "We",
+  "s": 2661.98,
+  "e": 2662.2,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "have",
+  "s": 2662.2,
+  "e": 2662.36,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 2662.36,
+  "e": 2662.52,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "sanctions",
+  "s": 2662.52,
+  "e": 2662.86,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "in",
+  "s": 2662.86,
+  "e": 2663.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "the",
+  "s": 2663.1,
+  "e": 2663.24,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Bankruptcy",
+  "s": 2663.24,
+  "e": 2663.66,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Code,",
+  "s": 2663.66,
+  "e": 2664.1,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "and",
+  "s": 2664.54,
+  "e": 2664.76,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "now",
+  "s": 2664.76,
+  "e": 2664.92,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "you",
+  "s": 2664.92,
+  "e": 2665.04,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "want",
+  "s": 2665.04,
+  "e": 2665.22,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "this,",
+  "s": 2665.22,
+  "e": 2665.4,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "too?",
+  "s": 2665.62,
+  "e": 2665.7,
+  "speaker": "JUSTICE BREYER"
+ },
+ {
+  "w": "Congress",
+  "s": 2666.08,
+  "e": 2666.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "wanted",
+  "s": 2666.48,
+  "e": 2666.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "this,",
+  "s": 2666.76,
+  "e": 2667.02,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "too.",
+  "s": 2667.26,
+  "e": 2667.3,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "The",
+  "s": 2667.52,
+  "e": 2667.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "entire",
+  "s": 2667.78,
+  "e": 2668.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "purpose",
+  "s": 2668.08,
+  "e": 2668.44,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2668.44,
+  "e": 2668.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2668.64,
+  "e": 2668.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "FDCPA",
+  "s": 2668.78,
+  "e": 2669.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2669.52,
+  "e": 2669.9,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2669.9,
+  "e": 2670.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "use",
+  "s": 2670.1,
+  "e": 2670.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2670.38,
+  "e": 2670.62,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "private",
+  "s": 2670.62,
+  "e": 2670.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "attorney",
+  "s": 2670.8,
+  "e": 2671.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "general",
+  "s": 2671.16,
+  "e": 2671.5,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "function",
+  "s": 2671.5,
+  "e": 2671.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2671.92,
+  "e": 2672.3,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "police",
+  "s": 2672.3,
+  "e": 2672.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "professional",
+  "s": 2672.74,
+  "e": 2673.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "debt",
+  "s": 2673.52,
+  "e": 2673.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "collector",
+  "s": 2673.76,
+  "e": 2674.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "misconduct.",
+  "s": 2674.12,
+  "e": 2674.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Counsel,",
+  "s": 2674.36,
+  "e": 2674.6,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "I",
+  "s": 2674.6,
+  "e": 2675.04,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "have",
+  "s": 2675.04,
+  "e": 2675.26,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "been",
+  "s": 2675.26,
+  "e": 2675.46,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "able",
+  "s": 2675.46,
+  "e": 2675.84,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "to",
+  "s": 2675.84,
+  "e": 2676.46,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "find",
+  "s": 2676.46,
+  "e": 2676.88,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "only",
+  "s": 2676.88,
+  "e": 2677.38,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "one",
+  "s": 2677.38,
+  "e": 2677.84,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "judge",
+  "s": 2677.84,
+  "e": 2678.24,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "who",
+  "s": 2678.24,
+  "e": 2679.56,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "has",
+  "s": 2679.56,
+  "e": 2679.74,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "been",
+  "s": 2679.74,
+  "e": 2680.0,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "able",
+  "s": 2680.0,
+  "e": 2680.24,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "to",
+  "s": 2680.24,
+  "e": 2680.42,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "get",
+  "s": 2680.42,
+  "e": 2680.54,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "around",
+  "s": 2680.54,
+  "e": 2681.0,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "911's",
+  "s": 2681.0,
+  "e": 2682.5,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "limitation.",
+  "s": 2682.5,
+  "e": 2682.76,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "911",
+  "s": 2683.46,
+  "e": 2683.88,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "is",
+  "s": 2683.88,
+  "e": 2684.12,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "the",
+  "s": 2684.12,
+  "e": 2684.32,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "sanctioning",
+  "s": 2684.32,
+  "e": 2684.86,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "power,",
+  "s": 2684.86,
+  "e": 2685.1,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "right?",
+  "s": 2685.1,
+  "e": 2685.4,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "That's",
+  "s": 2685.6,
+  "e": 2685.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "correct.",
+  "s": 2685.74,
+  "e": 2686.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "You",
+  "s": 2686.38,
+  "e": 2686.64,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "have",
+  "s": 2686.64,
+  "e": 2686.96,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "to,",
+  "s": 2686.96,
+  "e": 2687.2,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "like",
+  "s": 2687.32,
+  "e": 2687.46,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "Rule",
+  "s": 2687.46,
+  "e": 2687.66,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "11,",
+  "s": 2687.66,
+  "e": 2688.06,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "give",
+  "s": 2688.42,
+  "e": 2688.62,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "notice",
+  "s": 2688.62,
+  "e": 2689.04,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "to",
+  "s": 2689.04,
+  "e": 2689.28,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "the",
+  "s": 2689.28,
+  "e": 2689.42,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "other",
+  "s": 2689.42,
+  "e": 2689.58,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "side",
+  "s": 2689.58,
+  "e": 2690.02,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "that",
+  "s": 2690.02,
+  "e": 2690.26,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "they're",
+  "s": 2690.26,
+  "e": 2690.5,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "violating,",
+  "s": 2690.5,
+  "e": 2690.88,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "right?",
+  "s": 2691.08,
+  "e": 2691.3,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "That's",
+  "s": 2691.4,
+  "e": 2691.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "correct.",
+  "s": 2691.78,
+  "e": 2692.06,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "And",
+  "s": 2692.46,
+  "e": 2692.98,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "if",
+  "s": 2692.98,
+  "e": 2693.42,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "they",
+  "s": 2693.42,
+  "e": 2693.72,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "withdraw",
+  "s": 2693.72,
+  "e": 2694.22,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "the",
+  "s": 2694.22,
+  "e": 2694.48,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "claim",
+  "s": 2694.48,
+  "e": 2694.76,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "at",
+  "s": 2694.76,
+  "e": 2694.96,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "that",
+  "s": 2694.96,
+  "e": 2695.16,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "point,",
+  "s": 2695.16,
+  "e": 2695.48,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "there's",
+  "s": 2695.66,
+  "e": 2695.84,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "no",
+  "s": 2695.84,
+  "e": 2695.98,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "sanctions,",
+  "s": 2695.98,
+  "e": 2696.4,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "right?",
+  "s": 2696.54,
+  "e": 2696.78,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "That --",
+  "s": 2696.78,
+  "e": 2697.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that's",
+  "s": 2697.12,
+  "e": 2697.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "right.",
+  "s": 2697.64,
+  "e": 2697.86,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Unless --",
+  "s": 2698.28,
+  "e": 2698.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "There's",
+  "s": 2698.8,
+  "e": 2699.18,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "only",
+  "s": 2699.18,
+  "e": 2699.38,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "one",
+  "s": 2699.38,
+  "e": 2699.72,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "judge",
+  "s": 2699.72,
+  "e": 2699.92,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "I",
+  "s": 2699.92,
+  "e": 2700.1,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "found",
+  "s": 2700.1,
+  "e": 2700.56,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "in",
+  "s": 2700.56,
+  "e": 2700.92,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "the",
+  "s": 2700.92,
+  "e": 2701.06,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "bankruptcy",
+  "s": 2701.06,
+  "e": 2701.44,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "context",
+  "s": 2701.44,
+  "e": 2702.14,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "who",
+  "s": 2702.14,
+  "e": 2702.34,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "has",
+  "s": 2702.34,
+  "e": 2702.52,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "used",
+  "s": 2702.52,
+  "e": 2702.94,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "his",
+  "s": 2702.94,
+  "e": 2703.72,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "inherent",
+  "s": 2703.72,
+  "e": 2704.34,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "powers.",
+  "s": 2704.34,
+  "e": 2704.88,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "But",
+  "s": 2706.12,
+  "e": 2706.36,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "that's",
+  "s": 2706.36,
+  "e": 2707.44,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "a",
+  "s": 2707.44,
+  "e": 2707.86,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "rare",
+  "s": 2707.86,
+  "e": 2708.18,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "action",
+  "s": 2708.18,
+  "e": 2708.86,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "where",
+  "s": 2708.86,
+  "e": 2709.16,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "a",
+  "s": 2709.16,
+  "e": 2709.36,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "judge",
+  "s": 2709.36,
+  "e": 2709.52,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "resorts",
+  "s": 2709.52,
+  "e": 2709.92,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "to",
+  "s": 2709.92,
+  "e": 2710.2,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "inherent",
+  "s": 2710.2,
+  "e": 2710.46,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "powers.",
+  "s": 2710.46,
+  "e": 2710.96,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "That's",
+  "s": 2711.24,
+  "e": 2711.54,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "exactly --",
+  "s": 2711.54,
+  "e": 2711.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "This",
+  "s": 2711.88,
+  "e": 2711.9,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "model --",
+  "s": 2711.9,
+  "e": 2712.26,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "this",
+  "s": 2712.44,
+  "e": 2712.6,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "model",
+  "s": 2712.6,
+  "e": 2713.12,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "is",
+  "s": 2713.12,
+  "e": 2713.5,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "beautiful.",
+  "s": 2713.5,
+  "e": 2714.0,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "You",
+  "s": 2714.68,
+  "e": 2715.02,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "file",
+  "s": 2715.02,
+  "e": 2715.44,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "a",
+  "s": 2715.44,
+  "e": 2715.7,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "claim",
+  "s": 2715.7,
+  "e": 2715.88,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "you",
+  "s": 2715.88,
+  "e": 2716.08,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "know",
+  "s": 2716.08,
+  "e": 2716.4,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "is",
+  "s": 2716.4,
+  "e": 2717.06,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "old.",
+  "s": 2717.06,
+  "e": 2717.48,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "If",
+  "s": 2717.92,
+  "e": 2718.54,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "you",
+  "s": 2718.54,
+  "e": 2718.68,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "get",
+  "s": 2718.68,
+  "e": 2718.88,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "paid,",
+  "s": 2718.88,
+  "e": 2719.28,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "wonderful.",
+  "s": 2719.44,
+  "e": 2719.86,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "If",
+  "s": 2720.08,
+  "e": 2720.68,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "somebody",
+  "s": 2720.68,
+  "e": 2721.1,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "objects,",
+  "s": 2721.1,
+  "e": 2721.52,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "you",
+  "s": 2721.78,
+  "e": 2721.88,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "withdraw",
+  "s": 2721.88,
+  "e": 2722.26,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "it.",
+  "s": 2722.26,
+  "e": 2722.54,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "There's",
+  "s": 2722.56,
+  "e": 2722.88,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "no",
+  "s": 2722.88,
+  "e": 2723.04,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "sanction",
+  "s": 2723.04,
+  "e": 2723.48,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "that's",
+  "s": 2723.48,
+  "e": 2723.82,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "possible.",
+  "s": 2723.82,
+  "e": 2724.26,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "That's",
+  "s": 2724.58,
+  "e": 2725.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "correct.",
+  "s": 2725.0,
+  "e": 2725.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "And",
+  "s": 2725.94,
+  "e": 2726.12,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "it",
+  "s": 2726.12,
+  "e": 2727.54,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "just",
+  "s": 2727.54,
+  "e": 2727.8,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "keeps",
+  "s": 2727.8,
+  "e": 2728.08,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "on",
+  "s": 2728.08,
+  "e": 2728.34,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "going.",
+  "s": 2728.34,
+  "e": 2728.6,
+  "speaker": "JUSTICE SOTOMAYOR"
+ },
+ {
+  "w": "It --",
+  "s": 2728.94,
+  "e": 2729.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "it",
+  "s": 2729.04,
+  "e": 2729.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "does.",
+  "s": 2729.04,
+  "e": 2729.5,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "And",
+  "s": 2729.62,
+  "e": 2729.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that's",
+  "s": 2729.7,
+  "e": 2729.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "exactly",
+  "s": 2729.92,
+  "e": 2730.3,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "why",
+  "s": 2730.3,
+  "e": 2730.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "you",
+  "s": 2730.52,
+  "e": 2730.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "need",
+  "s": 2730.68,
+  "e": 2730.84,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2730.84,
+  "e": 2730.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "FDCPA",
+  "s": 2730.98,
+  "e": 2731.66,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "as",
+  "s": 2731.66,
+  "e": 2731.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2731.8,
+  "e": 2731.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "backstop",
+  "s": 2731.96,
+  "e": 2732.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "and",
+  "s": 2732.48,
+  "e": 2732.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "why",
+  "s": 2732.92,
+  "e": 2733.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Congress",
+  "s": 2733.08,
+  "e": 2733.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "designed",
+  "s": 2733.4,
+  "e": 2733.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "it",
+  "s": 2733.74,
+  "e": 2733.94,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "as",
+  "s": 2733.94,
+  "e": 2734.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "an",
+  "s": 2734.1,
+  "e": 2734.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "overlay",
+  "s": 2734.36,
+  "e": 2734.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2734.76,
+  "e": 2735.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "existing",
+  "s": 2735.08,
+  "e": 2735.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "remedies",
+  "s": 2735.56,
+  "e": 2735.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "calibrated",
+  "s": 2735.96,
+  "e": 2736.44,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "for",
+  "s": 2736.44,
+  "e": 2736.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "general",
+  "s": 2736.74,
+  "e": 2737.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "creditors.",
+  "s": 2737.0,
+  "e": 2737.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "And",
+  "s": 2737.62,
+  "e": 2738.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "we",
+  "s": 2738.12,
+  "e": 2738.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "know",
+  "s": 2738.26,
+  "e": 2738.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that",
+  "s": 2738.42,
+  "e": 2738.62,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Midland",
+  "s": 2738.62,
+  "e": 2738.84,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "in",
+  "s": 2738.88,
+  "e": 2739.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "fact",
+  "s": 2739.04,
+  "e": 2739.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "does",
+  "s": 2739.34,
+  "e": 2739.54,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "do",
+  "s": 2739.54,
+  "e": 2739.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "exactly",
+  "s": 2739.74,
+  "e": 2740.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "what",
+  "s": 2740.24,
+  "e": 2740.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "you've",
+  "s": 2740.42,
+  "e": 2740.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "described.",
+  "s": 2740.68,
+  "e": 2741.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "They",
+  "s": 2741.3,
+  "e": 2741.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "file",
+  "s": 2741.7,
+  "e": 2741.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2741.96,
+  "e": 2742.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "time-barred",
+  "s": 2742.18,
+  "e": 2742.5,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claim.",
+  "s": 2742.5,
+  "e": 2742.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "They're",
+  "s": 2742.9,
+  "e": 2743.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "caught.",
+  "s": 2743.18,
+  "e": 2743.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Someone",
+  "s": 2743.64,
+  "e": 2743.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "moves",
+  "s": 2743.88,
+  "e": 2744.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "for",
+  "s": 2744.1,
+  "e": 2744.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "sanctions.",
+  "s": 2744.24,
+  "e": 2744.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "They",
+  "s": 2744.86,
+  "e": 2745.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "withdraw",
+  "s": 2745.0,
+  "e": 2745.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2745.24,
+  "e": 2745.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claim.",
+  "s": 2745.46,
+  "e": 2745.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "And",
+  "s": 2745.98,
+  "e": 2746.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "it --",
+  "s": 2746.48,
+  "e": 2746.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "it's",
+  "s": 2746.48,
+  "e": 2746.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2746.98,
+  "e": 2747.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "great",
+  "s": 2747.1,
+  "e": 2747.36,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "system,",
+  "s": 2747.36,
+  "e": 2747.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "but",
+  "s": 2747.8,
+  "e": 2748.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "it's",
+  "s": 2748.1,
+  "e": 2748.28,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "not",
+  "s": 2748.28,
+  "e": 2748.44,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "exactly",
+  "s": 2748.44,
+  "e": 2748.82,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "what",
+  "s": 2748.82,
+  "e": 2749.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Congress",
+  "s": 2749.08,
+  "e": 2749.32,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "intended",
+  "s": 2749.32,
+  "e": 2749.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "in",
+  "s": 2749.72,
+  "e": 2749.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2749.92,
+  "e": 2750.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Code.",
+  "s": 2750.08,
+  "e": 2750.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "And",
+  "s": 2750.6,
+  "e": 2750.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "just",
+  "s": 2750.78,
+  "e": 2750.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2750.92,
+  "e": 2751.02,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "respond,",
+  "s": 2751.02,
+  "e": 2751.28,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "there",
+  "s": 2751.48,
+  "e": 2751.84,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2751.84,
+  "e": 2752.08,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "no",
+  "s": 2752.08,
+  "e": 2752.3,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "benefit",
+  "s": 2752.3,
+  "e": 2752.74,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2752.74,
+  "e": 2753.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "including",
+  "s": 2753.04,
+  "e": 2753.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "these",
+  "s": 2753.46,
+  "e": 2753.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "time-barred",
+  "s": 2753.72,
+  "e": 2754.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "claims",
+  "s": 2754.18,
+  "e": 2754.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "in",
+  "s": 2754.46,
+  "e": 2754.82,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2754.82,
+  "e": 2754.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Code,",
+  "s": 2754.98,
+  "e": 2755.2,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "as",
+  "s": 2755.48,
+  "e": 2755.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Chief",
+  "s": 2755.98,
+  "e": 2756.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Judge",
+  "s": 2756.42,
+  "e": 2756.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Wood",
+  "s": 2756.7,
+  "e": 2756.86,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "explained",
+  "s": 2756.86,
+  "e": 2757.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "in",
+  "s": 2757.4,
+  "e": 2757.86,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "her",
+  "s": 2757.86,
+  "e": 2758.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Seventh",
+  "s": 2758.04,
+  "e": 2758.3,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Circuit",
+  "s": 2758.3,
+  "e": 2758.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "dissent.",
+  "s": 2758.68,
+  "e": 2759.28,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "The",
+  "s": 2759.68,
+  "e": 2760.02,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "time",
+  "s": 2760.02,
+  "e": 2760.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "bar",
+  "s": 2760.26,
+  "e": 2760.44,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2760.44,
+  "e": 2760.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "virtually",
+  "s": 2760.7,
+  "e": 2761.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "exactly",
+  "s": 2761.24,
+  "e": 2761.6,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2761.6,
+  "e": 2761.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "same",
+  "s": 2761.92,
+  "e": 2762.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "as",
+  "s": 2762.1,
+  "e": 2762.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2762.26,
+  "e": 2762.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "discharge",
+  "s": 2762.4,
+  "e": 2762.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "injunction",
+  "s": 2762.8,
+  "e": 2763.32,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "in",
+  "s": 2763.32,
+  "e": 2763.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2763.68,
+  "e": 2763.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "broadest",
+  "s": 2763.88,
+  "e": 2764.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "majority",
+  "s": 2764.18,
+  "e": 2764.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "of",
+  "s": 2764.48,
+  "e": 2764.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "cases.",
+  "s": 2764.7,
+  "e": 2765.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Debtors",
+  "s": 2765.64,
+  "e": 2765.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "often",
+  "s": 2765.8,
+  "e": 2766.2,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "don't",
+  "s": 2766.2,
+  "e": 2766.56,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "list",
+  "s": 2766.56,
+  "e": 2767.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "time-barred",
+  "s": 2767.0,
+  "e": 2767.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "debts",
+  "s": 2767.64,
+  "e": 2767.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "on",
+  "s": 2767.8,
+  "e": 2767.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "their",
+  "s": 2767.98,
+  "e": 2768.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "schedules",
+  "s": 2768.12,
+  "e": 2768.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "because",
+  "s": 2768.46,
+  "e": 2768.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "they",
+  "s": 2768.8,
+  "e": 2768.94,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "don't",
+  "s": 2768.94,
+  "e": 2769.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "care",
+  "s": 2769.12,
+  "e": 2769.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "about",
+  "s": 2769.34,
+  "e": 2769.54,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "them.",
+  "s": 2769.54,
+  "e": 2769.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "No",
+  "s": 2770.16,
+  "e": 2770.34,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "one",
+  "s": 2770.34,
+  "e": 2770.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "declares",
+  "s": 2770.48,
+  "e": 2770.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "bankruptcy",
+  "s": 2770.78,
+  "e": 2771.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2771.26,
+  "e": 2771.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "escape",
+  "s": 2771.46,
+  "e": 2771.86,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "a",
+  "s": 2771.86,
+  "e": 2772.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "stale",
+  "s": 2772.14,
+  "e": 2772.5,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "debt.",
+  "s": 2772.5,
+  "e": 2772.78,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "They",
+  "s": 2772.94,
+  "e": 2773.26,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "declare",
+  "s": 2773.26,
+  "e": 2773.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "bankruptcy",
+  "s": 2773.52,
+  "e": 2773.98,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2773.98,
+  "e": 2774.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "escape",
+  "s": 2774.18,
+  "e": 2774.46,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "enforceable",
+  "s": 2774.46,
+  "e": 2775.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "obligations.",
+  "s": 2775.14,
+  "e": 2775.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "It's",
+  "s": 2776.12,
+  "e": 2776.26,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "a",
+  "s": 2776.26,
+  "e": 2776.48,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "little",
+  "s": 2776.48,
+  "e": 2776.66,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "hard",
+  "s": 2776.66,
+  "e": 2776.96,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "for --",
+  "s": 2776.96,
+  "e": 2777.38,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "to",
+  "s": 2778.16,
+  "e": 2778.32,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "imagine",
+  "s": 2778.32,
+  "e": 2778.7,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "how",
+  "s": 2778.7,
+  "e": 2778.98,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "to",
+  "s": 2778.98,
+  "e": 2779.1,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "write",
+  "s": 2779.1,
+  "e": 2779.24,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "a",
+  "s": 2779.24,
+  "e": 2779.4,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "opinion",
+  "s": 2779.4,
+  "e": 2779.7,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "to",
+  "s": 2779.7,
+  "e": 2779.92,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "say",
+  "s": 2779.92,
+  "e": 2780.1,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "that",
+  "s": 2780.1,
+  "e": 2781.06,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "the",
+  "s": 2781.06,
+  "e": 2781.26,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "law",
+  "s": 2781.26,
+  "e": 2781.54,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "is",
+  "s": 2781.54,
+  "e": 2781.84,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "a",
+  "s": 2781.84,
+  "e": 2782.08,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "trap",
+  "s": 2782.08,
+  "e": 2782.28,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "for",
+  "s": 2782.28,
+  "e": 2782.6,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "the",
+  "s": 2782.6,
+  "e": 2782.8,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "unwary.",
+  "s": 2782.8,
+  "e": 2783.28,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "But",
+  "s": 2784.28,
+  "e": 2784.56,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "that's --",
+  "s": 2784.56,
+  "e": 2784.56,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "that's",
+  "s": 2784.56,
+  "e": 2785.1,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "in",
+  "s": 2785.1,
+  "e": 2785.22,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "effect",
+  "s": 2785.22,
+  "e": 2785.5,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "what",
+  "s": 2785.5,
+  "e": 2785.68,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "you",
+  "s": 2785.68,
+  "e": 2785.82,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "want",
+  "s": 2785.82,
+  "e": 2786.0,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "us",
+  "s": 2786.0,
+  "e": 2786.14,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "to",
+  "s": 2786.14,
+  "e": 2786.26,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "say.",
+  "s": 2786.26,
+  "e": 2786.5,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "Oh,",
+  "s": 2786.72,
+  "e": 2786.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "not",
+  "s": 2787.02,
+  "e": 2787.4,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "at",
+  "s": 2787.4,
+  "e": 2787.58,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "all,",
+  "s": 2787.58,
+  "e": 2787.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Your",
+  "s": 2787.92,
+  "e": 2787.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Honor.",
+  "s": 2787.96,
+  "e": 2788.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Our",
+  "s": 2788.48,
+  "e": 2788.96,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "law",
+  "s": 2788.96,
+  "e": 2789.12,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2789.12,
+  "e": 2789.24,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "actually --",
+  "s": 2789.24,
+  "e": 2789.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "our",
+  "s": 2789.72,
+  "e": 2789.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "rule",
+  "s": 2789.92,
+  "e": 2790.16,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "is",
+  "s": 2790.16,
+  "e": 2790.32,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "exactly",
+  "s": 2790.32,
+  "e": 2790.68,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2790.68,
+  "e": 2790.92,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "opposite.",
+  "s": 2790.92,
+  "e": 2791.04,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "The",
+  "s": 2791.04,
+  "e": 2791.56,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "uncounseled",
+  "s": 2791.56,
+  "e": 2792.42,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "person",
+  "s": 2792.42,
+  "e": 2792.7,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "gets",
+  "s": 2792.7,
+  "e": 2793.0,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "a",
+  "s": 2793.0,
+  "e": 2793.36,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "notice",
+  "s": 2793.36,
+  "e": 2793.6,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "of --",
+  "s": 2793.6,
+  "e": 2793.6,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "of",
+  "s": 2793.6,
+  "e": 2794.36,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "demand",
+  "s": 2794.36,
+  "e": 2795.72,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "for",
+  "s": 2795.72,
+  "e": 2795.96,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "payment.",
+  "s": 2795.96,
+  "e": 2796.24,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "The",
+  "s": 2796.9,
+  "e": 2797.12,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "uncounseled",
+  "s": 2797.12,
+  "e": 2797.72,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "person",
+  "s": 2797.72,
+  "e": 2797.92,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "doesn't",
+  "s": 2797.92,
+  "e": 2798.18,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "know",
+  "s": 2798.18,
+  "e": 2798.42,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "about",
+  "s": 2798.42,
+  "e": 2798.66,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "a",
+  "s": 2798.66,
+  "e": 2798.88,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "statute",
+  "s": 2798.88,
+  "e": 2799.1,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "of",
+  "s": 2799.1,
+  "e": 2799.32,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "limitations.",
+  "s": 2799.32,
+  "e": 2799.82,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "So",
+  "s": 2800.2,
+  "e": 2800.74,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "it's",
+  "s": 2800.74,
+  "e": 2800.9,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "a",
+  "s": 2800.9,
+  "e": 2801.1,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "trap",
+  "s": 2801.1,
+  "e": 2801.22,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "for",
+  "s": 2801.22,
+  "e": 2801.46,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "the",
+  "s": 2801.46,
+  "e": 2801.62,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "unwary.",
+  "s": 2801.62,
+  "e": 2801.84,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "But",
+  "s": 2801.96,
+  "e": 2802.12,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "the",
+  "s": 2802.12,
+  "e": 2802.28,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "law",
+  "s": 2802.28,
+  "e": 2802.46,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "makes",
+  "s": 2802.46,
+  "e": 2802.84,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "that",
+  "s": 2802.84,
+  "e": 2803.1,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "trap.",
+  "s": 2803.1,
+  "e": 2803.4,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "That's",
+  "s": 2803.52,
+  "e": 2803.82,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "my",
+  "s": 2803.82,
+  "e": 2803.96,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "problem.",
+  "s": 2803.96,
+  "e": 2804.36,
+  "speaker": "JUSTICE KENNEDY"
+ },
+ {
+  "w": "Well,",
+  "s": 2805.18,
+  "e": 2805.18,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2805.32,
+  "e": 2805.7,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "FDCPA",
+  "s": 2805.7,
+  "e": 2806.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "exists",
+  "s": 2806.48,
+  "e": 2806.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2806.76,
+  "e": 2807.0,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "protect",
+  "s": 2807.0,
+  "e": 2807.48,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2807.48,
+  "e": 2807.94,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "uncounseled",
+  "s": 2807.94,
+  "e": 2808.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "person",
+  "s": 2808.72,
+  "e": 2809.1,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "to",
+  "s": 2809.1,
+  "e": 2809.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "avoid --",
+  "s": 2809.42,
+  "e": 2809.84,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "I'm",
+  "s": 2810.26,
+  "e": 2810.64,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "sorry.",
+  "s": 2810.64,
+  "e": 2810.86,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "You",
+  "s": 2811.74,
+  "e": 2811.88,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "can",
+  "s": 2811.88,
+  "e": 2811.88,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "finish",
+  "s": 2811.88,
+  "e": 2812.18,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "your",
+  "s": 2812.18,
+  "e": 2812.42,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "sentence.",
+  "s": 2812.42,
+  "e": 2812.66,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "-- to",
+  "s": 2813.12,
+  "e": 2813.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "avoid",
+  "s": 2813.42,
+  "e": 2813.76,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2813.76,
+  "e": 2813.94,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "trap",
+  "s": 2813.94,
+  "e": 2814.14,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "for",
+  "s": 2814.14,
+  "e": 2814.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2814.38,
+  "e": 2814.52,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "unwary.",
+  "s": 2814.52,
+  "e": 2814.88,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "That --",
+  "s": 2814.88,
+  "e": 2815.06,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "that's",
+  "s": 2815.06,
+  "e": 2815.42,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "why",
+  "s": 2815.42,
+  "e": 2815.58,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "the",
+  "s": 2815.58,
+  "e": 2815.72,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "FDCPA",
+  "s": 2815.72,
+  "e": 2816.38,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "exists.",
+  "s": 2816.38,
+  "e": 2816.8,
+  "speaker": "MR. GEYSER"
+ },
+ {
+  "w": "Thank",
+  "s": 2817.36,
+  "e": 2817.9,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "you,",
+  "s": 2817.9,
+  "e": 2818.0,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Counsel.",
+  "s": 2818.3,
+  "e": 2818.3,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Ms.",
+  "s": 2826.18,
+  "e": 2826.5,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Harrington?",
+  "s": 2826.94,
+  "e": 2827.26,
+  "speaker": "CHIEF JUSTICE ROBERTS"
+ },
+ {
+  "w": "Thank",
+  "s": 2827.58,
+  "e": 2827.74,
+  "speaker": "MS. HARRINGTON"
+ },
+ {
+  "w": "you,",
+  "s": 2827.74,
+  "e": 2827.86,
+  "speaker": "MS. HARRINGTON"
+ },
+ {
+  "w": "Mr.",
+  "s": 2827.98,
+  "e": 2828.06,
+  "speaker": "MS. HARRINGTON"
+ },
+ {
+  "w": "Chief",
+  "s": 2828.12,
+  "e": 2828.24,
+  "speaker": "MS. HARRINGTON"
+ },
+ {
+  "w": "Justice,",
+  "s": 2828.24,
+  "e": 2828.42,
+  "speaker": "MS. HARRINGTON"
+ },
+ {
+  "w": "and",
+  "s": 2828.58,
+  "e": 2828.64,
+  "speaker": "MS. HARRINGTON"
+ },
+ {
+  "w": "may",
+  "s": 2828.64,
+  "e": 2828.78,
+  "speaker": "MS. HARRINGTON"
+ },
+ {
+  "w": "it",
+  "s": 2828.78,
+  "e": 2828.94,
+  "speaker": "MS. HARRINGTON"
+ },
+ {
+  "w": "please",
+  "s": 2828.94,
+  "e": 2829.12,
+  "speaker": "MS. HARRINGTON"
+ },
+ {
+  "w": "the",
+  "s": 2829.12,
+  "e": 2829.3,
+  "speaker": "MS. HARRINGTON"
+ },
+ {
+  "w": "Court:",
+  "s": 2829.3,
+  "e": 2829.56,
+  "speaker": "MS. HARRINGTON"
+ }
+]
