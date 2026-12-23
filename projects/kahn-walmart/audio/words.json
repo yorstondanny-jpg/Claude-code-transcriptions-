@@ -1,0 +1,10598 @@
+[
+{
+"w": "And",
+"s": 270.0,
+"e": 271.02,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "so,",
+"s": 271.02,
+"e": 271.84,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "one",
+"s": 272.18,
+"e": 272.26,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "of",
+"s": 272.26,
+"e": 272.56,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "the",
+"s": 272.56,
+"e": 272.68,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "requirements",
+"s": 272.68,
+"e": 273.16,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "is",
+"s": 273.16,
+"e": 273.64,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "that",
+"s": 273.64,
+"e": 273.88,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "the",
+"s": 273.88,
+"e": 274.04,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "jurisdictional",
+"s": 274.04,
+"e": 274.38,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "amount",
+"s": 274.38,
+"e": 274.76,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "has",
+"s": 274.76,
+"e": 275.36,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "to",
+"s": 275.36,
+"e": 275.7,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "exceed",
+"s": 275.7,
+"e": 276.26,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "$5",
+"s": 276.26,
+"e": 276.58,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "million.",
+"s": 276.58,
+"e": 276.84,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "As",
+"s": 278.26,
+"e": 278.6,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "I",
+"s": 278.6,
+"e": 278.88,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "read",
+"s": 278.88,
+"e": 279.28,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "the",
+"s": 279.28,
+"e": 279.9,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "complaint,",
+"s": 279.9,
+"e": 280.38,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "at",
+"s": 280.44,
+"e": 280.56,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "least",
+"s": 280.56,
+"e": 280.7,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "for",
+"s": 280.7,
+"e": 281.26,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "your",
+"s": 281.26,
+"e": 281.76,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "class,",
+"s": 281.76,
+"e": 282.2,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "your",
+"s": 282.52,
+"e": 282.66,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "putative",
+"s": 282.66,
+"e": 282.96,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "class",
+"s": 282.96,
+"e": 283.18,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "representative,",
+"s": 283.18,
+"e": 283.68,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "Mr.",
+"s": 283.8,
+"e": 284.0,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "Kahn.",
+"s": 284.12,
+"e": 284.32,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "I",
+"s": 284.7,
+"e": 284.88,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "believe",
+"s": 284.88,
+"e": 285.04,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "he",
+"s": 285.04,
+"e": 285.22,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "was",
+"s": 285.22,
+"e": 285.42,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "overcharged",
+"s": 285.42,
+"e": 286.12,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "in",
+"s": 286.12,
+"e": 286.72,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "total",
+"s": 286.72,
+"e": 286.98,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "about",
+"s": 286.98,
+"e": 287.3,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "$1.89.",
+"s": 287.3,
+"e": 288.72,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "With",
+"s": 290.52,
+"e": 290.86,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "regard",
+"s": 290.86,
+"e": 291.1,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "to",
+"s": 291.1,
+"e": 291.38,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "numerosity,",
+"s": 291.38,
+"e": 292.02,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "your",
+"s": 292.18,
+"e": 292.3,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "complaint",
+"s": 292.3,
+"e": 292.64,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "alleges",
+"s": 292.64,
+"e": 293.44,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "that",
+"s": 293.44,
+"e": 294.04,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "there's",
+"s": 294.04,
+"e": 295.1,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "hundreds",
+"s": 295.1,
+"e": 295.36,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "of",
+"s": 295.36,
+"e": 295.62,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "thousands",
+"s": 295.62,
+"e": 295.96,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "of",
+"s": 295.96,
+"e": 296.48,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "customers,",
+"s": 296.48,
+"e": 296.9,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "right?",
+"s": 297.44,
+"e": 297.44,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "Well,",
+"s": 297.44,
+"e": 298.08,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "hundreds",
+"s": 298.16,
+"e": 298.36,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "of",
+"s": 298.36,
+"e": 298.64,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "thousands",
+"s": 298.64,
+"e": 299.02,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "times",
+"s": 299.02,
+"e": 299.74,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "1.86",
+"s": 299.74,
+"e": 302.08,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "doesn't",
+"s": 302.08,
+"e": 302.4,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "really",
+"s": 302.4,
+"e": 302.66,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "get",
+"s": 302.66,
+"e": 302.84,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "you",
+"s": 302.84,
+"e": 303.04,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "to",
+"s": 303.04,
+"e": 303.2,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "the",
+"s": 303.2,
+"e": 303.42,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "$5",
+"s": 303.42,
+"e": 303.6,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "million",
+"s": 303.6,
+"e": 303.92,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "mark.",
+"s": 303.92,
+"e": 304.46,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "And",
+"s": 304.64,
+"e": 304.64,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "so",
+"s": 304.64,
+"e": 304.74,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "I'm",
+"s": 304.74,
+"e": 304.88,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "wondering,",
+"s": 304.88,
+"e": 305.12,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "again,",
+"s": 305.6,
+"e": 305.98,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "kind",
+"s": 306.14,
+"e": 306.24,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "of",
+"s": 306.24,
+"e": 306.36,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "what",
+"s": 306.36,
+"e": 306.48,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "the",
+"s": 306.48,
+"e": 306.64,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "basis",
+"s": 306.64,
+"e": 307.02,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "for",
+"s": 307.02,
+"e": 307.4,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "the",
+"s": 307.4,
+"e": 307.62,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "good",
+"s": 307.62,
+"e": 307.88,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "faith",
+"s": 307.88,
+"e": 308.14,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "allegation",
+"s": 308.14,
+"e": 308.76,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "is",
+"s": 308.76,
+"e": 309.14,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "that",
+"s": 309.14,
+"e": 309.46,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "you",
+"s": 309.46,
+"e": 309.96,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "have",
+"s": 309.96,
+"e": 310.5,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "an",
+"s": 310.5,
+"e": 311.54,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "amount",
+"s": 311.54,
+"e": 311.72,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "in",
+"s": 311.72,
+"e": 311.92,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "controversy",
+"s": 311.92,
+"e": 312.24,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "over",
+"s": 312.24,
+"e": 312.5,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "$5",
+"s": 312.5,
+"e": 312.8,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "million.",
+"s": 312.8,
+"e": 312.98,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "Thank",
+"s": 313.52,
+"e": 313.82,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "you",
+"s": 313.82,
+"e": 313.94,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "so",
+"s": 313.94,
+"e": 314.14,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "much",
+"s": 314.14,
+"e": 314.26,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "for",
+"s": 314.26,
+"e": 314.42,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "asking.",
+"s": 314.42,
+"e": 314.7,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "If",
+"s": 316.7,
+"e": 317.22,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "only",
+"s": 317.22,
+"e": 317.62,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "2",
+"s": 317.62,
+"e": 318.04,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "%",
+"s": 318.04,
+"e": 318.46,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "of",
+"s": 318.46,
+"e": 319.44,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Walmart's",
+"s": 319.44,
+"e": 320.06,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "products",
+"s": 320.06,
+"e": 320.5,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "are",
+"s": 320.5,
+"e": 320.76,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "overpriced,",
+"s": 320.76,
+"e": 321.22,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "which",
+"s": 321.38,
+"e": 321.64,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "is",
+"s": 321.64,
+"e": 321.8,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "something",
+"s": 321.8,
+"e": 322.06,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "that",
+"s": 322.06,
+"e": 322.28,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "my",
+"s": 322.28,
+"e": 322.48,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "friends",
+"s": 322.48,
+"e": 322.74,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "at",
+"s": 322.74,
+"e": 322.94,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Walmart",
+"s": 322.94,
+"e": 323.24,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "think",
+"s": 323.24,
+"e": 323.52,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "is",
+"s": 323.52,
+"e": 323.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "acceptable,",
+"s": 323.78,
+"e": 324.46,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "only",
+"s": 324.52,
+"e": 324.72,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "2",
+"s": 324.72,
+"e": 324.92,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "%",
+"s": 324.92,
+"e": 325.14,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "of",
+"s": 325.14,
+"e": 325.22,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "our",
+"s": 325.22,
+"e": 325.36,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "products",
+"s": 325.36,
+"e": 325.64,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "are",
+"s": 325.64,
+"e": 325.82,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "overpriced.",
+"s": 325.82,
+"e": 326.32,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "And",
+"s": 326.32,
+"e": 327.06,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "if",
+"s": 327.06,
+"e": 327.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "they're",
+"s": 327.16,
+"e": 327.4,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "only",
+"s": 327.4,
+"e": 327.7,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "overpriced",
+"s": 327.7,
+"e": 328.18,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "by",
+"s": 328.18,
+"e": 328.46,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "five",
+"s": 328.46,
+"e": 328.74,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "percent,",
+"s": 328.74,
+"e": 329.22,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "which",
+"s": 329.98,
+"e": 330.2,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "is",
+"s": 330.2,
+"e": 330.34,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 330.34,
+"e": 330.58,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "very,",
+"s": 330.58,
+"e": 330.86,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "very",
+"s": 331.02,
+"e": 331.1,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "modest,",
+"s": 331.1,
+"e": 331.7,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "modest",
+"s": 332.02,
+"e": 332.6,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "overprice,",
+"s": 332.6,
+"e": 333.26,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "because",
+"s": 333.36,
+"e": 333.48,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "typically",
+"s": 333.48,
+"e": 333.82,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "this",
+"s": 333.82,
+"e": 334.04,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "happens",
+"s": 334.04,
+"e": 334.3,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "when",
+"s": 334.3,
+"e": 334.5,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 334.5,
+"e": 334.64,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "prices",
+"s": 334.64,
+"e": 334.88,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "get",
+"s": 334.88,
+"e": 335.12,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "raised,",
+"s": 335.12,
+"e": 335.68,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "and",
+"s": 336.26,
+"e": 336.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 336.38,
+"e": 336.54,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "prices",
+"s": 336.54,
+"e": 337.04,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "get",
+"s": 337.04,
+"e": 337.2,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "raised",
+"s": 337.2,
+"e": 337.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "five",
+"s": 337.38,
+"e": 337.6,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "percent,",
+"s": 337.6,
+"e": 337.88,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "ten",
+"s": 338.0,
+"e": 338.12,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "percent,",
+"s": 338.12,
+"e": 338.4,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "fifteen",
+"s": 338.54,
+"e": 338.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "percent.",
+"s": 338.78,
+"e": 339.12,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "The",
+"s": 339.9,
+"e": 340.14,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "math",
+"s": 340.14,
+"e": 340.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "works",
+"s": 340.38,
+"e": 340.64,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "out",
+"s": 340.64,
+"e": 340.88,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "with",
+"s": 340.88,
+"e": 341.02,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 341.02,
+"e": 341.14,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "company",
+"s": 341.14,
+"e": 341.4,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "that",
+"s": 341.4,
+"e": 341.52,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "does",
+"s": 341.52,
+"e": 341.68,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "$400",
+"s": 341.68,
+"e": 342.08,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "billion",
+"s": 342.08,
+"e": 342.44,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "of",
+"s": 342.44,
+"e": 342.94,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "sales",
+"s": 342.94,
+"e": 343.3,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "per",
+"s": 343.3,
+"e": 343.58,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "year",
+"s": 343.58,
+"e": 343.88,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "to",
+"s": 343.88,
+"e": 344.36,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "be",
+"s": 344.36,
+"e": 344.54,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 344.54,
+"e": 344.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "windfall",
+"s": 344.78,
+"e": 345.32,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "to",
+"s": 345.32,
+"e": 345.66,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Walmart",
+"s": 345.66,
+"e": 346.1,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "of",
+"s": 346.1,
+"e": 346.66,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "$400",
+"s": 346.66,
+"e": 347.76,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "million",
+"s": 347.76,
+"e": 348.64,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "per",
+"s": 348.64,
+"e": 349.6,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "year",
+"s": 349.6,
+"e": 350.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "taken",
+"s": 350.16,
+"e": 350.84,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "from",
+"s": 350.84,
+"e": 351.12,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "consumers",
+"s": 351.12,
+"e": 351.68,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "and",
+"s": 351.68,
+"e": 352.34,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "given",
+"s": 352.34,
+"e": 352.56,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "to",
+"s": 352.56,
+"e": 352.82,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Walmart",
+"s": 352.82,
+"e": 353.22,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "just",
+"s": 353.22,
+"e": 353.68,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "on",
+"s": 353.68,
+"e": 353.9,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "overpricing.",
+"s": 353.9,
+"e": 354.46,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "And",
+"s": 354.46,
+"e": 355.14,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "our",
+"s": 355.14,
+"e": 355.88,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "experience",
+"s": 355.88,
+"e": 356.34,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "is",
+"s": 356.34,
+"e": 356.6,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "2",
+"s": 356.6,
+"e": 356.88,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "%",
+"s": 356.88,
+"e": 357.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "is",
+"s": 357.16,
+"e": 357.36,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 357.36,
+"e": 357.52,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "low",
+"s": 357.52,
+"e": 357.66,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "number",
+"s": 357.66,
+"e": 358.06,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "and",
+"s": 358.06,
+"e": 359.12,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "5",
+"s": 359.12,
+"e": 359.42,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "%",
+"s": 359.42,
+"e": 359.76,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "is",
+"s": 359.76,
+"e": 359.9,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 359.9,
+"e": 360.06,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "low",
+"s": 360.06,
+"e": 360.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "number.",
+"s": 360.16,
+"e": 360.52,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "But",
+"s": 360.98,
+"e": 361.1,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "as",
+"s": 361.1,
+"e": 361.86,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "far",
+"s": 361.86,
+"e": 362.02,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "as",
+"s": 362.02,
+"e": 362.24,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "reaching",
+"s": 362.24,
+"e": 362.54,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 362.54,
+"e": 363.12,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "jurisdictional",
+"s": 363.12,
+"e": 363.74,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "threshold,",
+"s": 363.74,
+"e": 364.28,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "this",
+"s": 365.34,
+"e": 365.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "we",
+"s": 365.78,
+"e": 366.0,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "think",
+"s": 366.0,
+"e": 366.24,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "is",
+"s": 366.24,
+"e": 366.96,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "quite,",
+"s": 366.96,
+"e": 368.32,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "quite",
+"s": 368.32,
+"e": 368.68,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "easily",
+"s": 368.68,
+"e": 369.02,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "done.",
+"s": 369.02,
+"e": 369.34,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "And,",
+"s": 369.48,
+"e": 369.7,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "of",
+"s": 369.74,
+"e": 369.86,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "course,",
+"s": 369.86,
+"e": 369.98,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "that",
+"s": 370.02,
+"e": 370.18,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "would",
+"s": 370.18,
+"e": 370.28,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "be",
+"s": 370.28,
+"e": 370.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 370.38,
+"e": 370.52,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "class",
+"s": 370.52,
+"e": 370.66,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "certification",
+"s": 370.66,
+"e": 371.2,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "issue",
+"s": 371.2,
+"e": 371.48,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "and",
+"s": 371.48,
+"e": 371.64,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 371.64,
+"e": 371.74,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "jurisdiction",
+"s": 371.74,
+"e": 372.12,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "issue.",
+"s": 372.12,
+"e": 372.42,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "But",
+"s": 372.58,
+"e": 373.06,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 373.06,
+"e": 373.82,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "math",
+"s": 373.82,
+"e": 374.04,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "works",
+"s": 374.04,
+"e": 374.28,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "out",
+"s": 374.28,
+"e": 374.52,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "like",
+"s": 374.52,
+"e": 374.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "that.",
+"s": 374.78,
+"e": 375.12,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "And",
+"s": 375.26,
+"e": 375.6,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "I've",
+"s": 375.6,
+"e": 375.9,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "used",
+"s": 375.9,
+"e": 376.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "very",
+"s": 376.16,
+"e": 376.48,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "conservative",
+"s": 376.48,
+"e": 376.98,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "numbers",
+"s": 376.98,
+"e": 377.32,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "in",
+"s": 377.32,
+"e": 377.5,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "that",
+"s": 377.5,
+"e": 377.62,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "example.",
+"s": 377.62,
+"e": 378.04,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "It",
+"s": 378.76,
+"e": 378.84,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "took",
+"s": 378.84,
+"e": 378.98,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "me",
+"s": 378.98,
+"e": 379.12,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 379.12,
+"e": 379.28,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "while",
+"s": 379.28,
+"e": 379.3,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "to",
+"s": 379.3,
+"e": 379.58,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "do",
+"s": 379.58,
+"e": 379.96,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 379.96,
+"e": 380.1,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "math,",
+"s": 380.1,
+"e": 380.28,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "too,",
+"s": 380.36,
+"e": 380.52,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "because",
+"s": 380.52,
+"e": 380.66,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "my",
+"s": 380.66,
+"e": 380.84,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "calculator",
+"s": 380.84,
+"e": 381.24,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "doesn't",
+"s": 381.24,
+"e": 381.54,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "have",
+"s": 381.54,
+"e": 381.72,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "enough",
+"s": 381.72,
+"e": 381.92,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "zeros",
+"s": 381.92,
+"e": 382.3,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "for",
+"s": 382.3,
+"e": 382.62,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Walmart",
+"s": 382.62,
+"e": 382.92,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "sales.",
+"s": 382.92,
+"e": 383.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "But",
+"s": 384.05,
+"e": 384.14,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "you",
+"s": 384.14,
+"e": 384.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "rip",
+"s": 384.38,
+"e": 384.6,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "off",
+"s": 384.6,
+"e": 384.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "consumers",
+"s": 384.78,
+"e": 385.2,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 385.2,
+"e": 385.44,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "dollar",
+"s": 385.44,
+"e": 385.66,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "at",
+"s": 385.66,
+"e": 385.82,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 385.82,
+"e": 385.94,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "time,",
+"s": 385.94,
+"e": 386.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 386.3,
+"e": 386.34,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "dollar",
+"s": 386.34,
+"e": 386.56,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "at",
+"s": 386.56,
+"e": 386.74,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 386.74,
+"e": 386.94,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "time,",
+"s": 386.94,
+"e": 387.06,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 387.12,
+"e": 387.24,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "dollar",
+"s": 387.24,
+"e": 387.44,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "at",
+"s": 387.44,
+"e": 387.64,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 387.64,
+"e": 387.82,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "time,",
+"s": 387.82,
+"e": 388.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "and",
+"s": 388.62,
+"e": 388.74,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "you're",
+"s": 388.74,
+"e": 388.98,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Walmart,",
+"s": 388.98,
+"e": 389.4,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "you",
+"s": 392.3,
+"e": 392.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "get",
+"s": 392.38,
+"e": 392.58,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "there",
+"s": 392.58,
+"e": 392.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "real",
+"s": 392.78,
+"e": 392.96,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "fast.",
+"s": 392.96,
+"e": 393.46,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "These",
+"s": 394.62,
+"e": 394.8,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "are",
+"s": 394.8,
+"e": 394.96,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "classic",
+"s": 394.96,
+"e": 395.3,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "it",
+"s": 395.3,
+"e": 395.44,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "for",
+"s": 395.44,
+"e": 395.6,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "violations,",
+"s": 395.6,
+"e": 396.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "we",
+"s": 396.6,
+"e": 396.68,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "believe.",
+"s": 396.68,
+"e": 397.1,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Walmart's",
+"s": 397.86,
+"e": 398.24,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "been",
+"s": 398.24,
+"e": 398.34,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "repeatedly",
+"s": 398.34,
+"e": 398.88,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "fined",
+"s": 398.88,
+"e": 399.24,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "for",
+"s": 399.24,
+"e": 399.44,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "this",
+"s": 399.44,
+"e": 399.56,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "and",
+"s": 399.56,
+"e": 399.74,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "it",
+"s": 399.74,
+"e": 399.86,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "does",
+"s": 399.86,
+"e": 399.98,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "But",
+"s": 477.16,
+"e": 477.56,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 477.56,
+"e": 477.96,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "question",
+"s": 477.96,
+"e": 478.88,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "is",
+"s": 478.88,
+"e": 479.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "whether",
+"s": 479.16,
+"e": 479.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "you",
+"s": 479.38,
+"e": 479.56,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "have",
+"s": 479.56,
+"e": 479.76,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "to",
+"s": 479.76,
+"e": 479.96,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "prove",
+"s": 479.96,
+"e": 480.18,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "that",
+"s": 480.18,
+"e": 480.5,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "under",
+"s": 480.5,
+"e": 481.34,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 481.34,
+"e": 481.54,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "ICFA.",
+"s": 481.54,
+"e": 482.26,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "We",
+"s": 482.38,
+"e": 482.52,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "have",
+"s": 482.52,
+"e": 482.68,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "to",
+"s": 482.68,
+"e": 482.88,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "prove",
+"s": 482.88,
+"e": 483.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "that",
+"s": 483.16,
+"e": 483.36,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "they",
+"s": 483.36,
+"e": 483.52,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "intend",
+"s": 483.52,
+"e": 483.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "for",
+"s": 483.78,
+"e": 483.98,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "us",
+"s": 483.98,
+"e": 484.08,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "to",
+"s": 484.08,
+"e": 484.26,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "rely",
+"s": 484.26,
+"e": 484.46,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "on",
+"s": 484.46,
+"e": 484.66,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 484.66,
+"e": 484.82,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "prices",
+"s": 484.82,
+"e": 485.12,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "and",
+"s": 485.12,
+"e": 485.64,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "look",
+"s": 485.64,
+"e": 485.64,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "at",
+"s": 485.64,
+"e": 486.4,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 486.4,
+"e": 486.5,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "totality",
+"s": 486.5,
+"e": 486.94,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "of",
+"s": 486.94,
+"e": 487.1,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 487.1,
+"e": 487.26,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "circumstances.",
+"s": 487.26,
+"e": 487.66,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "We've",
+"s": 487.94,
+"e": 488.08,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "alleged",
+"s": 488.08,
+"e": 488.48,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "that",
+"s": 488.48,
+"e": 489.1,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "they",
+"s": 489.1,
+"e": 489.32,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "intend",
+"s": 489.32,
+"e": 489.74,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "for",
+"s": 489.74,
+"e": 489.92,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "us",
+"s": 489.92,
+"e": 490.02,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "to",
+"s": 490.02,
+"e": 490.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "rely",
+"s": 490.16,
+"e": 490.3,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "on",
+"s": 490.3,
+"e": 490.46,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "prices,",
+"s": 490.46,
+"e": 490.72,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "otherwise",
+"s": 490.84,
+"e": 491.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "why",
+"s": 491.16,
+"e": 491.48,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "would",
+"s": 491.48,
+"e": 491.6,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "they",
+"s": 491.6,
+"e": 491.7,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "put",
+"s": 491.7,
+"e": 491.86,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 491.86,
+"e": 492.04,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "prices",
+"s": 492.04,
+"e": 492.26,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "on",
+"s": 492.26,
+"e": 492.46,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 492.46,
+"e": 492.54,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "shelf?",
+"s": 492.54,
+"e": 492.82,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Why",
+"s": 493.2,
+"e": 493.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "would",
+"s": 493.38,
+"e": 493.52,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "it",
+"s": 493.52,
+"e": 493.6,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "be",
+"s": 493.6,
+"e": 493.7,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "required",
+"s": 493.7,
+"e": 494.12,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "by",
+"s": 494.12,
+"e": 494.34,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "law?",
+"s": 494.34,
+"e": 494.64,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Why",
+"s": 495.28,
+"e": 495.42,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "don't",
+"s": 495.42,
+"e": 495.58,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "they",
+"s": 495.58,
+"e": 495.74,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "just",
+"s": 495.74,
+"e": 495.96,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "say,",
+"s": 495.96,
+"e": 496.2,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "pick",
+"s": 496.52,
+"e": 496.6,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "up",
+"s": 496.6,
+"e": 496.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "an",
+"s": 496.78,
+"e": 496.92,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "item",
+"s": 496.92,
+"e": 497.14,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "and",
+"s": 497.14,
+"e": 497.28,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "when",
+"s": 497.28,
+"e": 497.4,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "you",
+"s": 497.4,
+"e": 497.58,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "check",
+"s": 497.58,
+"e": 497.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "out,",
+"s": 497.78,
+"e": 497.98,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "you'll",
+"s": 498.06,
+"e": 498.2,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "find",
+"s": 498.2,
+"e": 498.4,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "out.",
+"s": 498.4,
+"e": 498.62,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "So",
+"s": 498.7,
+"e": 498.82,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "how",
+"s": 498.82,
+"e": 498.96,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "is",
+"s": 498.96,
+"e": 499.18,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "this",
+"s": 499.18,
+"e": 499.36,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "different?",
+"s": 499.36,
+"e": 499.68,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "About",
+"s": 994.0,
+"e": 994.18,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "three",
+"s": 994.18,
+"e": 994.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "minutes",
+"s": 994.38,
+"e": 994.56,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "left,",
+"s": 994.56,
+"e": 994.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "but",
+"s": 994.78,
+"e": 994.96,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "I",
+"s": 994.96,
+"e": 995.06,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "ask",
+"s": 995.06,
+"e": 995.28,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Your",
+"s": 995.28,
+"e": 995.44,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Honors",
+"s": 995.44,
+"e": 995.56,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "to",
+"s": 995.56,
+"e": 995.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "consider",
+"s": 995.78,
+"e": 996.02,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 996.02,
+"e": 996.22,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "following",
+"s": 996.22,
+"e": 996.56,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "example,",
+"s": 996.56,
+"e": 997.44,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "which",
+"s": 997.44,
+"e": 997.66,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "I",
+"s": 997.66,
+"e": 997.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "believe",
+"s": 997.78,
+"e": 997.96,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "is",
+"s": 997.96,
+"e": 998.1,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "in",
+"s": 998.1,
+"e": 998.22,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "our",
+"s": 998.22,
+"e": 998.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "brief.",
+"s": 998.38,
+"e": 998.6,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "You're",
+"s": 998.96,
+"e": 999.34,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "driving",
+"s": 999.34,
+"e": 999.56,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "down",
+"s": 999.56,
+"e": 999.74,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 999.74,
+"e": 999.9,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "highway",
+"s": 999.9,
+"e": 1000.18,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "and",
+"s": 1000.18,
+"e": 1000.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "you",
+"s": 1000.38,
+"e": 1000.52,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "see",
+"s": 1000.52,
+"e": 1000.62,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "an",
+"s": 1000.62,
+"e": 1000.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "advertisement",
+"s": 1000.78,
+"e": 1001.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "at",
+"s": 1001.16,
+"e": 1001.36,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 1001.36,
+"e": 1001.54,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Shell",
+"s": 1001.54,
+"e": 1001.64,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "station,",
+"s": 1001.64,
+"e": 1002.12,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "it",
+"s": 1002.44,
+"e": 1002.56,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "says",
+"s": 1002.56,
+"e": 1002.66,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "$3.09",
+"s": 1002.66,
+"e": 1003.26,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 1003.26,
+"e": 1003.5,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "gallon.",
+"s": 1003.5,
+"e": 1003.68,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "You",
+"s": 1004.08,
+"e": 1004.22,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "drive",
+"s": 1004.22,
+"e": 1004.5,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "in",
+"s": 1004.5,
+"e": 1004.72,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "there,",
+"s": 1004.72,
+"e": 1004.98,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "you",
+"s": 1005.54,
+"e": 1005.8,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "fill",
+"s": 1005.8,
+"e": 1005.98,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "up",
+"s": 1005.98,
+"e": 1006.1,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "your",
+"s": 1006.1,
+"e": 1006.24,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "car,",
+"s": 1006.24,
+"e": 1006.48,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "you",
+"s": 1006.62,
+"e": 1006.74,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "go",
+"s": 1006.74,
+"e": 1006.88,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "home,",
+"s": 1006.88,
+"e": 1007.08,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "you",
+"s": 1007.16,
+"e": 1007.22,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "look",
+"s": 1007.22,
+"e": 1007.34,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "at",
+"s": 1007.34,
+"e": 1007.46,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 1007.46,
+"e": 1007.54,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "receipt",
+"s": 1007.54,
+"e": 1007.76,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "from",
+"s": 1007.76,
+"e": 1007.94,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 1007.94,
+"e": 1008.06,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "glove",
+"s": 1008.06,
+"e": 1008.18,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "compartment,",
+"s": 1008.18,
+"e": 1008.64,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "and",
+"s": 1008.86,
+"e": 1008.98,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "it",
+"s": 1008.98,
+"e": 1009.06,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "says",
+"s": 1009.06,
+"e": 1009.1,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "$3.29",
+"s": 1009.1,
+"e": 1009.8,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "a",
+"s": 1009.8,
+"e": 1010.02,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "gallon.",
+"s": 1010.02,
+"e": 1010.3,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "That",
+"s": 1012.5,
+"e": 1012.88,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "is",
+"s": 1012.88,
+"e": 1013.26,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "deceptive.",
+"s": 1013.26,
+"e": 1013.94,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "And",
+"s": 1016.32,
+"e": 1016.56,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1016.56,
+"e": 1016.68,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "ask",
+"s": 1016.68,
+"e": 1016.74,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "about",
+"s": 1016.74,
+"e": 1016.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1016.9,
+"e": 1017.02,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "point",
+"s": 1017.02,
+"e": 1017.16,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "of",
+"s": 1017.16,
+"e": 1017.3,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "sale,",
+"s": 1017.3,
+"e": 1017.56,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "maybe",
+"s": 1017.68,
+"e": 1017.92,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1017.92,
+"e": 1018.12,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "$3.29",
+"s": 1018.12,
+"e": 1018.62,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "was",
+"s": 1018.62,
+"e": 1018.84,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "on",
+"s": 1018.84,
+"e": 1018.98,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1018.98,
+"e": 1019.1,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "fine",
+"s": 1019.1,
+"e": 1019.28,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "print.",
+"s": 1019.28,
+"e": 1019.58,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "It's",
+"s": 1019.58,
+"e": 1020.2,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "deceptive",
+"s": 1020.2,
+"e": 1020.62,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "even",
+"s": 1020.62,
+"e": 1021.0,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "if",
+"s": 1021.0,
+"e": 1021.26,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I",
+"s": 1021.26,
+"e": 1021.62,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "notice",
+"s": 1021.62,
+"e": 1022.02,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1022.02,
+"e": 1022.28,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "price",
+"s": 1022.28,
+"e": 1022.62,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "as",
+"s": 1022.62,
+"e": 1022.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I'm",
+"s": 1022.9,
+"e": 1023.12,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "pumping,",
+"s": 1023.12,
+"e": 1023.4,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "right,",
+"s": 1023.68,
+"e": 1023.76,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "because",
+"s": 1024.3,
+"e": 1024.6,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I've",
+"s": 1024.6,
+"e": 1024.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "taken",
+"s": 1024.9,
+"e": 1025.18,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1025.88,
+"e": 1026.18,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "time",
+"s": 1026.18,
+"e": 1026.46,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1026.46,
+"e": 1026.66,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "pull",
+"s": 1026.66,
+"e": 1026.84,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "off",
+"s": 1026.84,
+"e": 1027.08,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1027.08,
+"e": 1027.24,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "highway",
+"s": 1027.24,
+"e": 1027.7,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "and",
+"s": 1027.7,
+"e": 1029.22,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I",
+"s": 1029.22,
+"e": 1029.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "don't",
+"s": 1029.9,
+"e": 1030.28,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "want",
+"s": 1030.28,
+"e": 1030.42,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1030.42,
+"e": 1030.52,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "look",
+"s": 1030.52,
+"e": 1030.68,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "around",
+"s": 1030.68,
+"e": 1031.04,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "for",
+"s": 1031.04,
+"e": 1031.28,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "another",
+"s": 1031.28,
+"e": 1031.52,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "gas",
+"s": 1031.52,
+"e": 1031.76,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "station.",
+"s": 1031.76,
+"e": 1032.16,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "That",
+"s": 1032.6,
+"e": 1032.6,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "is",
+"s": 1032.6,
+"e": 1033.8,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "when",
+"s": 1033.8,
+"e": 1034.0,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "we're",
+"s": 1034.0,
+"e": 1034.16,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "talking",
+"s": 1034.16,
+"e": 1034.42,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "here",
+"s": 1034.42,
+"e": 1034.74,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "about",
+"s": 1034.74,
+"e": 1035.34,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "sunk",
+"s": 1035.34,
+"e": 1035.8,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "costs,",
+"s": 1035.8,
+"e": 1036.34,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "search",
+"s": 1036.58,
+"e": 1036.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "costs,",
+"s": 1036.9,
+"e": 1037.5,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "and",
+"s": 1037.5,
+"e": 1038.34,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "so",
+"s": 1038.34,
+"e": 1038.58,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "on",
+"s": 1038.58,
+"e": 1038.98,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "from",
+"s": 1038.98,
+"e": 1039.48,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "what",
+"s": 1039.48,
+"e": 1040.54,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "behavioral",
+"s": 1040.54,
+"e": 1041.38,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "economics",
+"s": 1041.38,
+"e": 1041.94,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "tells",
+"s": 1041.94,
+"e": 1042.28,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "us",
+"s": 1042.28,
+"e": 1042.44,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "about.",
+"s": 1042.44,
+"e": 1042.46,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Absolutely.",
+"s": 1042.46,
+"e": 1042.98,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Absolutely.",
+"s": 1043.58,
+"e": 1044.02,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "And",
+"s": 1044.24,
+"e": 1044.3,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "this",
+"s": 1044.3,
+"e": 1044.48,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Court",
+"s": 1044.48,
+"e": 1044.74,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "has",
+"s": 1044.74,
+"e": 1045.36,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "said",
+"s": 1045.36,
+"e": 1045.6,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "consumers",
+"s": 1045.6,
+"e": 1045.98,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "shouldn't",
+"s": 1045.98,
+"e": 1046.28,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "have",
+"s": 1046.28,
+"e": 1046.4,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "to",
+"s": 1046.4,
+"e": 1046.64,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "do",
+"s": 1046.64,
+"e": 1047.12,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "these",
+"s": 1047.12,
+"e": 1047.36,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "things.",
+"s": 1047.36,
+"e": 1047.72,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "And",
+"s": 1047.72,
+"e": 1048.08,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Walmart",
+"s": 1048.08,
+"e": 1048.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "doesn't",
+"s": 1048.38,
+"e": 1048.74,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "have",
+"s": 1048.74,
+"e": 1048.84,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "to",
+"s": 1048.84,
+"e": 1049.04,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "do",
+"s": 1049.04,
+"e": 1049.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "it.",
+"s": 1049.16,
+"e": 1049.4,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Differences",
+"s": 1130.0,
+"e": 1130.22,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "in",
+"s": 1130.22,
+"e": 1130.4,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "their",
+"s": 1130.4,
+"e": 1130.56,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "favor,",
+"s": 1130.56,
+"e": 1130.86,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "we",
+"s": 1131.3,
+"e": 1131.7,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "think",
+"s": 1131.7,
+"e": 1131.94,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "they",
+"s": 1131.94,
+"e": 1132.12,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "might",
+"s": 1132.12,
+"e": 1132.28,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "be",
+"s": 1132.28,
+"e": 1132.5,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "able",
+"s": 1132.5,
+"e": 1132.74,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "to",
+"s": 1132.74,
+"e": 1133.02,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "state",
+"s": 1133.02,
+"e": 1133.18,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "a",
+"s": 1133.18,
+"e": 1133.38,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "claim",
+"s": 1133.38,
+"e": 1133.64,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "in",
+"s": 1133.64,
+"e": 1134.16,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "some",
+"s": 1134.16,
+"e": 1134.32,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "plausible",
+"s": 1134.32,
+"e": 1134.86,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "manner.",
+"s": 1134.86,
+"e": 1135.3,
+"speaker": "JUDGE LEE"
+},
+{
+"w": "Very",
+"s": 1135.58,
+"e": 1135.78,
+"speaker": "MR. BLUME"
+},
+{
+"w": "true,",
+"s": 1135.78,
+"e": 1136.02,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Your",
+"s": 1136.18,
+"e": 1136.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Honor.",
+"s": 1136.18,
+"e": 1136.32,
+"speaker": "MR. BLUME"
+},
+{
+"w": "And",
+"s": 1136.64,
+"e": 1136.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "if",
+"s": 1136.72,
+"e": 1136.84,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1136.84,
+"e": 1136.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "could,",
+"s": 1136.94,
+"e": 1137.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "and",
+"s": 1137.24,
+"e": 1137.32,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I'll",
+"s": 1137.32,
+"e": 1137.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "go",
+"s": 1137.54,
+"e": 1137.66,
+"speaker": "MR. BLUME"
+},
+{
+"w": "back,",
+"s": 1137.66,
+"e": 1137.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "answer",
+"s": 1138.24,
+"e": 1138.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1138.48,
+"e": 1138.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "question,",
+"s": 1138.68,
+"e": 1139.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "and",
+"s": 1139.12,
+"e": 1139.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "simultaneously",
+"s": 1139.3,
+"e": 1139.88,
+"speaker": "MR. BLUME"
+},
+{
+"w": "answer",
+"s": 1139.88,
+"e": 1140.8,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1140.8,
+"e": 1141.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "question",
+"s": 1141.0,
+"e": 1141.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1141.3,
+"e": 1141.6,
+"speaker": "MR. BLUME"
+},
+{
+"w": "you",
+"s": 1141.6,
+"e": 1141.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "proffered",
+"s": 1141.82,
+"e": 1142.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1142.56,
+"e": 1143.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Mr.",
+"s": 1143.1,
+"e": 1143.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Bernstein.",
+"s": 1143.86,
+"e": 1144.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Let's",
+"s": 1144.52,
+"e": 1144.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "look",
+"s": 1144.94,
+"e": 1145.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "at",
+"s": 1145.08,
+"e": 1145.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1145.24,
+"e": 1145.4,
+"speaker": "MR. BLUME"
+},
+{
+"w": "facts",
+"s": 1145.4,
+"e": 1145.86,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1145.86,
+"e": 1146.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "are",
+"s": 1146.18,
+"e": 1146.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "specifically",
+"s": 1146.3,
+"e": 1146.8,
+"speaker": "MR. BLUME"
+},
+{
+"w": "alleged",
+"s": 1146.8,
+"e": 1147.16,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1147.16,
+"e": 1147.4,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1147.4,
+"e": 1147.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "complaint.",
+"s": 1147.5,
+"e": 1147.84,
+"speaker": "MR. BLUME"
+},
+{
+"w": "What",
+"s": 1148.7,
+"e": 1148.86,
+"speaker": "MR. BLUME"
+},
+{
+"w": "we",
+"s": 1148.86,
+"e": 1149.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "have",
+"s": 1149.08,
+"e": 1149.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "here",
+"s": 1149.36,
+"e": 1149.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1149.7,
+"e": 1150.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "this",
+"s": 1150.5,
+"e": 1150.84,
+"speaker": "MR. BLUME"
+},
+{
+"w": "individual,",
+"s": 1150.84,
+"e": 1151.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1151.64,
+"e": 1151.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "think",
+"s": 1151.76,
+"e": 1151.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "it's",
+"s": 1151.92,
+"e": 1152.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "clear,",
+"s": 1152.44,
+"e": 1152.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "it's",
+"s": 1153.0,
+"e": 1153.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "certainly",
+"s": 1153.14,
+"e": 1153.42,
+"speaker": "MR. BLUME"
+},
+{
+"w": "reasonable",
+"s": 1153.42,
+"e": 1154.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1154.04,
+"e": 1154.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "infer,",
+"s": 1154.28,
+"e": 1154.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1154.9,
+"e": 1155.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "when",
+"s": 1155.18,
+"e": 1155.32,
+"speaker": "MR. BLUME"
+},
+{
+"w": "he",
+"s": 1155.32,
+"e": 1155.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "went",
+"s": 1155.44,
+"e": 1155.62,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1155.62,
+"e": 1155.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Walmart",
+"s": 1155.82,
+"e": 1156.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "on",
+"s": 1156.14,
+"e": 1156.62,
+"speaker": "MR. BLUME"
+},
+{
+"w": "August",
+"s": 1156.62,
+"e": 1157.02,
+"speaker": "MR. BLUME"
+},
+{
+"w": "2nd.",
+"s": 1157.02,
+"e": 1157.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "He",
+"s": 1157.5,
+"e": 1157.62,
+"speaker": "MR. BLUME"
+},
+{
+"w": "wasn't",
+"s": 1157.62,
+"e": 1157.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "shopping",
+"s": 1157.94,
+"e": 1158.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "for",
+"s": 1158.44,
+"e": 1158.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "muffins",
+"s": 1158.96,
+"e": 1159.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "or",
+"s": 1159.56,
+"e": 1159.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "donuts.",
+"s": 1159.96,
+"e": 1160.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "He",
+"s": 1160.72,
+"e": 1160.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "was",
+"s": 1160.72,
+"e": 1160.88,
+"speaker": "MR. BLUME"
+},
+{
+"w": "shopping",
+"s": 1160.88,
+"e": 1161.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "for",
+"s": 1161.14,
+"e": 1161.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1161.38,
+"e": 1161.52,
+"speaker": "MR. BLUME"
+},
+{
+"w": "lawsuit.",
+"s": 1161.52,
+"e": 1161.84,
+"speaker": "MR. BLUME"
+},
+{
+"w": "That",
+"s": 1162.24,
+"e": 1162.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1162.3,
+"e": 1162.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "fairly",
+"s": 1162.74,
+"e": 1163.32,
+"speaker": "MR. BLUME"
+},
+{
+"w": "clear,",
+"s": 1163.32,
+"e": 1163.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1163.98,
+"e": 1163.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "think.",
+"s": 1163.98,
+"e": 1164.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "It's",
+"s": 1164.88,
+"e": 1165.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "not",
+"s": 1165.36,
+"e": 1165.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1165.48,
+"e": 1165.66,
+"speaker": "MR. BLUME"
+},
+{
+"w": "leap",
+"s": 1165.66,
+"e": 1165.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "of",
+"s": 1165.76,
+"e": 1165.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "faith",
+"s": 1165.94,
+"e": 1166.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1166.12,
+"e": 1166.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "reach",
+"s": 1166.68,
+"e": 1166.88,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1166.88,
+"e": 1167.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "conclusion.",
+"s": 1167.12,
+"e": 1167.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "He",
+"s": 1167.82,
+"e": 1167.9,
+"speaker": "MR. BLUME"
+},
+{
+"w": "was",
+"s": 1167.9,
+"e": 1168.02,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1168.02,
+"e": 1168.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "tester.",
+"s": 1168.22,
+"e": 1168.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "He",
+"s": 1168.92,
+"e": 1169.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "was",
+"s": 1169.12,
+"e": 1169.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1169.28,
+"e": 1169.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "tester,",
+"s": 1169.48,
+"e": 1169.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Your",
+"s": 1169.88,
+"e": 1169.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Honor,",
+"s": 1169.94,
+"e": 1170.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "and",
+"s": 1170.36,
+"e": 1170.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "so",
+"s": 1170.48,
+"e": 1170.64,
+"speaker": "MR. BLUME"
+},
+{
+"w": "much",
+"s": 1170.64,
+"e": 1170.84,
+"speaker": "MR. BLUME"
+},
+{
+"w": "so",
+"s": 1170.84,
+"e": 1171.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1171.12,
+"e": 1171.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "immediately",
+"s": 1171.34,
+"e": 1171.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "before,",
+"s": 1171.72,
+"e": 1172.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "immediately",
+"s": 1172.32,
+"e": 1172.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "after",
+"s": 1172.58,
+"e": 1173.02,
+"speaker": "MR. BLUME"
+},
+{
+"w": "he",
+"s": 1173.02,
+"e": 1173.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "left",
+"s": 1173.18,
+"e": 1173.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Walmart,",
+"s": 1173.36,
+"e": 1173.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "he",
+"s": 1173.9,
+"e": 1174.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "walked",
+"s": 1174.0,
+"e": 1174.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "down",
+"s": 1174.3,
+"e": 1174.64,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1174.64,
+"e": 1174.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "street",
+"s": 1174.82,
+"e": 1175.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "literally",
+"s": 1175.1,
+"e": 1175.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "on",
+"s": 1175.58,
+"e": 1175.84,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Tuohy",
+"s": 1175.84,
+"e": 1176.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Avenue",
+"s": 1176.08,
+"e": 1176.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1176.34,
+"e": 1176.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Target",
+"s": 1176.58,
+"e": 1176.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "and",
+"s": 1176.92,
+"e": 1177.46,
+"speaker": "MR. BLUME"
+},
+{
+"w": "did",
+"s": 1177.46,
+"e": 1177.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1177.58,
+"e": 1177.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "same",
+"s": 1177.74,
+"e": 1177.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "thing",
+"s": 1177.94,
+"e": 1178.2,
+"speaker": "MR. BLUME"
+},
+{
+"w": "and",
+"s": 1178.2,
+"e": 1178.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "filed",
+"s": 1178.38,
+"e": 1178.62,
+"speaker": "MR. BLUME"
+},
+{
+"w": "an",
+"s": 1178.62,
+"e": 1178.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "identical",
+"s": 1178.92,
+"e": 1179.4,
+"speaker": "MR. BLUME"
+},
+{
+"w": "lawsuit",
+"s": 1179.4,
+"e": 1179.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "against",
+"s": 1179.92,
+"e": 1180.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Target.",
+"s": 1180.3,
+"e": 1180.66,
+"speaker": "MR. BLUME"
+},
+{
+"w": "So",
+"s": 1181.08,
+"e": 1181.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "he",
+"s": 1181.24,
+"e": 1181.46,
+"speaker": "MR. BLUME"
+},
+{
+"w": "was",
+"s": 1181.46,
+"e": 1181.66,
+"speaker": "MR. BLUME"
+},
+{
+"w": "seeking",
+"s": 1181.66,
+"e": 1182.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "discrepancies",
+"s": 1182.28,
+"e": 1184.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "here.",
+"s": 1184.08,
+"e": 1184.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "He",
+"s": 1184.52,
+"e": 1184.64,
+"speaker": "MR. BLUME"
+},
+{
+"w": "was",
+"s": 1184.64,
+"e": 1184.8,
+"speaker": "MR. BLUME"
+},
+{
+"w": "seeking",
+"s": 1184.8,
+"e": 1185.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "mistakes.",
+"s": 1185.12,
+"e": 1185.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1185.6,
+"e": 1185.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "don't",
+"s": 1185.72,
+"e": 1185.84,
+"speaker": "MR. BLUME"
+},
+{
+"w": "think",
+"s": 1185.84,
+"e": 1186.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1186.04,
+"e": 1186.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "can",
+"s": 1186.22,
+"e": 1186.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "be",
+"s": 1186.38,
+"e": 1186.62,
+"speaker": "MR. BLUME"
+},
+{
+"w": "credibly",
+"s": 1186.62,
+"e": 1187.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "disputed.",
+"s": 1187.18,
+"e": 1187.78,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Now,",
+"s": 1188.26,
+"e": 1188.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "with",
+"s": 1188.36,
+"e": 1188.64,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1188.64,
+"e": 1188.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "as",
+"s": 1188.92,
+"e": 1189.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1189.12,
+"e": 1189.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "factual",
+"s": 1189.28,
+"e": 1189.66,
+"speaker": "MR. BLUME"
+},
+{
+"w": "backdrop,",
+"s": 1189.66,
+"e": 1190.26,
+"speaker": "MR. BLUME"
+},
+{
+"w": "what",
+"s": 1190.66,
+"e": 1190.86,
+"speaker": "MR. BLUME"
+},
+{
+"w": "did",
+"s": 1190.86,
+"e": 1190.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "he",
+"s": 1190.98,
+"e": 1191.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "find?",
+"s": 1191.12,
+"e": 1191.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "He",
+"s": 1192.4,
+"e": 1192.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "allegedly",
+"s": 1192.54,
+"e": 1192.9,
+"speaker": "MR. BLUME"
+},
+{
+"w": "found",
+"s": 1192.9,
+"e": 1193.32,
+"speaker": "MR. BLUME"
+},
+{
+"w": "six",
+"s": 1193.32,
+"e": 1193.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "items.",
+"s": 1193.68,
+"e": 1194.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Your",
+"s": 1194.82,
+"e": 1194.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Honors,",
+"s": 1194.94,
+"e": 1195.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1195.44,
+"e": 1195.62,
+"speaker": "MR. BLUME"
+},
+{
+"w": "don't",
+"s": 1195.62,
+"e": 1195.86,
+"speaker": "MR. BLUME"
+},
+{
+"w": "know",
+"s": 1195.86,
+"e": 1196.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "if",
+"s": 1196.18,
+"e": 1196.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "any",
+"s": 1196.44,
+"e": 1196.62,
+"speaker": "MR. BLUME"
+},
+{
+"w": "of",
+"s": 1196.62,
+"e": 1196.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "you",
+"s": 1196.74,
+"e": 1196.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "have",
+"s": 1196.82,
+"e": 1196.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "been",
+"s": 1196.96,
+"e": 1197.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1197.04,
+"e": 1197.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1197.22,
+"e": 1197.42,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Walmart.",
+"s": 1197.42,
+"e": 1197.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I'm",
+"s": 1197.9,
+"e": 1198.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "guessing",
+"s": 1198.08,
+"e": 1198.26,
+"speaker": "MR. BLUME"
+},
+{
+"w": "you",
+"s": 1198.26,
+"e": 1198.42,
+"speaker": "MR. BLUME"
+},
+{
+"w": "probably",
+"s": 1198.42,
+"e": 1198.66,
+"speaker": "MR. BLUME"
+},
+{
+"w": "have",
+"s": 1198.66,
+"e": 1198.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "at",
+"s": 1198.94,
+"e": 1199.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "some",
+"s": 1199.12,
+"e": 1199.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "point,",
+"s": 1199.28,
+"e": 1199.6,
+"speaker": "MR. BLUME"
+},
+{
+"w": "but",
+"s": 1199.62,
+"e": 1199.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1199.82,
+"e": 1200.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "think",
+"s": 1200.0,
+"e": 1200.26,
+"speaker": "MR. BLUME"
+},
+{
+"w": "it's",
+"s": 1200.26,
+"e": 1200.88,
+"speaker": "MR. BLUME"
+},
+{
+"w": "safe",
+"s": 1200.88,
+"e": 1201.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1201.04,
+"e": 1201.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "assume",
+"s": 1201.3,
+"e": 1201.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1201.74,
+"e": 1202.6,
+"speaker": "MR. BLUME"
+},
+{
+"w": "there",
+"s": 1202.6,
+"e": 1203.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "are",
+"s": 1203.18,
+"e": 1203.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "hundreds,",
+"s": 1203.56,
+"e": 1203.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "at",
+"s": 1204.36,
+"e": 1204.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "least",
+"s": 1204.54,
+"e": 1204.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "100,000,",
+"s": 1204.72,
+"e": 1205.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "150,000",
+"s": 1205.56,
+"e": 1206.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "different",
+"s": 1206.92,
+"e": 1207.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "items",
+"s": 1207.36,
+"e": 1207.78,
+"speaker": "MR. BLUME"
+},
+{
+"w": "at",
+"s": 1207.78,
+"e": 1208.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "any",
+"s": 1208.1,
+"e": 1208.46,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Walmart",
+"s": 1208.46,
+"e": 1208.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "store",
+"s": 1208.82,
+"e": 1209.2,
+"speaker": "MR. BLUME"
+},
+{
+"w": "at",
+"s": 1209.2,
+"e": 1209.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "any",
+"s": 1209.48,
+"e": 1209.78,
+"speaker": "MR. BLUME"
+},
+{
+"w": "point",
+"s": 1209.78,
+"e": 1210.06,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1210.06,
+"e": 1210.26,
+"speaker": "MR. BLUME"
+},
+{
+"w": "time.",
+"s": 1210.26,
+"e": 1210.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "So",
+"s": 1210.86,
+"e": 1211.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that's",
+"s": 1211.08,
+"e": 1211.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "our",
+"s": 1211.24,
+"e": 1211.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "frame",
+"s": 1211.38,
+"e": 1211.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "of",
+"s": 1211.54,
+"e": 1211.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "reference.",
+"s": 1211.72,
+"e": 1212.02,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Let's",
+"s": 1212.26,
+"e": 1212.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "be",
+"s": 1212.48,
+"e": 1212.6,
+"speaker": "MR. BLUME"
+},
+{
+"w": "conservative",
+"s": 1212.6,
+"e": 1213.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "and",
+"s": 1213.0,
+"e": 1213.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "say",
+"s": 1213.22,
+"e": 1213.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "100,000.",
+"s": 1213.34,
+"e": 1214.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "What",
+"s": 1214.64,
+"e": 1214.86,
+"speaker": "MR. BLUME"
+},
+{
+"w": "did",
+"s": 1214.86,
+"e": 1214.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "this",
+"s": 1214.98,
+"e": 1215.2,
+"speaker": "MR. BLUME"
+},
+{
+"w": "tester,",
+"s": 1215.2,
+"e": 1215.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1215.74,
+"e": 1215.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "plaintiff,",
+"s": 1215.82,
+"e": 1216.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "find",
+"s": 1216.46,
+"e": 1216.52,
+"speaker": "MR. BLUME"
+},
+{
+"w": "when",
+"s": 1216.52,
+"e": 1216.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "he",
+"s": 1216.7,
+"e": 1216.78,
+"speaker": "MR. BLUME"
+},
+{
+"w": "was",
+"s": 1216.78,
+"e": 1216.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "shopping",
+"s": 1216.96,
+"e": 1217.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "for",
+"s": 1217.22,
+"e": 1217.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "this",
+"s": 1217.48,
+"e": 1217.66,
+"speaker": "MR. BLUME"
+},
+{
+"w": "lawsuit?",
+"s": 1217.66,
+"e": 1217.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "He",
+"s": 1218.52,
+"e": 1218.64,
+"speaker": "MR. BLUME"
+},
+{
+"w": "found",
+"s": 1218.64,
+"e": 1218.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "six",
+"s": 1218.92,
+"e": 1219.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "items.",
+"s": 1219.44,
+"e": 1219.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Six",
+"s": 1220.86,
+"e": 1221.16,
+"speaker": "MR. BLUME"
+},
+{
+"w": "out",
+"s": 1221.16,
+"e": 1221.86,
+"speaker": "MR. BLUME"
+},
+{
+"w": "of",
+"s": 1221.86,
+"e": 1222.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1222.1,
+"e": 1222.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "hundred",
+"s": 1222.1,
+"e": 1222.46,
+"speaker": "MR. BLUME"
+},
+{
+"w": "thousand.",
+"s": 1222.46,
+"e": 1223.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Equally",
+"s": 1223.88,
+"e": 1224.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "important.",
+"s": 1224.3,
+"e": 1224.8,
+"speaker": "MR. BLUME"
+},
+{
+"w": "But",
+"s": 1225.0,
+"e": 1225.04,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "you",
+"s": 1225.04,
+"e": 1225.16,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "can't",
+"s": 1225.16,
+"e": 1225.88,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "test",
+"s": 1225.88,
+"e": 1226.12,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "until",
+"s": 1226.12,
+"e": 1226.4,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "you",
+"s": 1226.4,
+"e": 1226.54,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "actually",
+"s": 1226.54,
+"e": 1226.8,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "go",
+"s": 1226.8,
+"e": 1226.96,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1226.96,
+"e": 1227.1,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1227.1,
+"e": 1227.2,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "cashier,",
+"s": 1227.2,
+"e": 1227.62,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "right?",
+"s": 1227.94,
+"e": 1228.12,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I",
+"s": 1228.62,
+"e": 1228.86,
+"speaker": "MR. BLUME"
+},
+{
+"w": "disagree,",
+"s": 1228.86,
+"e": 1229.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Your",
+"s": 1229.62,
+"e": 1229.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Honor,",
+"s": 1229.7,
+"e": 1229.84,
+"speaker": "MR. BLUME"
+},
+{
+"w": "and",
+"s": 1229.94,
+"e": 1230.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "here's",
+"s": 1230.04,
+"e": 1230.32,
+"speaker": "MR. BLUME"
+},
+{
+"w": "why.",
+"s": 1230.32,
+"e": 1230.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "And",
+"s": 1231.0,
+"e": 1231.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1231.18,
+"e": 1231.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "forgot,",
+"s": 1231.56,
+"e": 1231.84,
+"speaker": "MR. BLUME"
+},
+{
+"w": "one",
+"s": 1232.08,
+"e": 1232.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "of",
+"s": 1232.18,
+"e": 1232.46,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Your",
+"s": 1232.46,
+"e": 1232.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Honors",
+"s": 1232.94,
+"e": 1233.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "raised",
+"s": 1233.14,
+"e": 1233.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1233.48,
+"e": 1233.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "point",
+"s": 1233.72,
+"e": 1234.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "about",
+"s": 1234.08,
+"e": 1234.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1234.44,
+"e": 1235.02,
+"speaker": "MR. BLUME"
+},
+{
+"w": "point",
+"s": 1235.02,
+"e": 1235.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "of",
+"s": 1235.34,
+"e": 1235.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "sale",
+"s": 1235.68,
+"e": 1236.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "system.",
+"s": 1236.08,
+"e": 1236.78,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Yes,",
+"s": 1237.22,
+"e": 1237.42,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1237.88,
+"e": 1237.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "believe",
+"s": 1237.96,
+"e": 1238.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Judge",
+"s": 1238.36,
+"e": 1238.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Lee,",
+"s": 1238.7,
+"e": 1238.9,
+"speaker": "MR. BLUME"
+},
+{
+"w": "you",
+"s": 1238.96,
+"e": 1239.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "were",
+"s": 1239.08,
+"e": 1239.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1239.18,
+"e": 1239.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "one",
+"s": 1239.28,
+"e": 1239.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1239.38,
+"e": 1239.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "asked",
+"s": 1239.56,
+"e": 1239.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1239.72,
+"e": 1239.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "question.",
+"s": 1239.92,
+"e": 1240.16,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Yes,",
+"s": 1240.56,
+"e": 1240.8,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Walmart",
+"s": 1240.92,
+"e": 1241.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "has",
+"s": 1241.14,
+"e": 1241.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "those",
+"s": 1241.5,
+"e": 1241.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "systems",
+"s": 1241.74,
+"e": 1242.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1242.08,
+"e": 1242.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "place",
+"s": 1242.34,
+"e": 1242.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "and",
+"s": 1242.54,
+"e": 1242.78,
+"speaker": "MR. BLUME"
+},
+{
+"w": "yes,",
+"s": 1242.78,
+"e": 1242.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "they're",
+"s": 1243.08,
+"e": 1243.32,
+"speaker": "MR. BLUME"
+},
+{
+"w": "required",
+"s": 1243.32,
+"e": 1243.62,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1243.62,
+"e": 1243.78,
+"speaker": "MR. BLUME"
+},
+{
+"w": "have",
+"s": 1243.78,
+"e": 1243.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "those",
+"s": 1243.94,
+"e": 1244.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "systems",
+"s": 1244.22,
+"e": 1244.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1244.5,
+"e": 1244.78,
+"speaker": "MR. BLUME"
+},
+{
+"w": "place,",
+"s": 1244.78,
+"e": 1244.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "certainly",
+"s": 1245.16,
+"e": 1245.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1245.56,
+"e": 1245.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Illinois.",
+"s": 1245.76,
+"e": 1246.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1246.44,
+"e": 1246.52,
+"speaker": "MR. BLUME"
+},
+{
+"w": "can't",
+"s": 1246.52,
+"e": 1247.2,
+"speaker": "MR. BLUME"
+},
+{
+"w": "stand",
+"s": 1247.2,
+"e": 1247.64,
+"speaker": "MR. BLUME"
+},
+{
+"w": "before",
+"s": 1247.64,
+"e": 1247.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Your",
+"s": 1247.94,
+"e": 1248.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Honors",
+"s": 1248.1,
+"e": 1248.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "and",
+"s": 1248.3,
+"e": 1248.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "tell",
+"s": 1248.5,
+"e": 1248.6,
+"speaker": "MR. BLUME"
+},
+{
+"w": "you",
+"s": 1248.6,
+"e": 1248.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1248.74,
+"e": 1248.86,
+"speaker": "MR. BLUME"
+},
+{
+"w": "know",
+"s": 1248.86,
+"e": 1249.02,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1249.02,
+"e": 1249.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "state",
+"s": 1249.22,
+"e": 1249.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "or",
+"s": 1249.48,
+"e": 1249.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1249.82,
+"e": 1249.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "laws",
+"s": 1249.96,
+"e": 1250.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1250.14,
+"e": 1250.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "all",
+"s": 1250.3,
+"e": 1250.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "50",
+"s": 1250.44,
+"e": 1250.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "states",
+"s": 1250.72,
+"e": 1251.02,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1251.02,
+"e": 1251.42,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1251.42,
+"e": 1251.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "regard,",
+"s": 1251.56,
+"e": 1251.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "but",
+"s": 1251.82,
+"e": 1252.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1252.0,
+"e": 1252.2,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Illinois",
+"s": 1252.2,
+"e": 1252.64,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1252.64,
+"e": 1253.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "can",
+"s": 1253.1,
+"e": 1253.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "tell",
+"s": 1253.36,
+"e": 1253.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "you",
+"s": 1253.56,
+"e": 1253.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that,",
+"s": 1253.72,
+"e": 1254.02,
+"speaker": "MR. BLUME"
+},
+{
+"w": "and",
+"s": 1254.16,
+"e": 1254.4,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1254.4,
+"e": 1254.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "specific",
+"s": 1254.54,
+"e": 1254.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "statutory",
+"s": 1254.94,
+"e": 1255.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "site",
+"s": 1255.44,
+"e": 1255.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1255.76,
+"e": 1255.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "set",
+"s": 1255.94,
+"e": 1256.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "forth",
+"s": 1256.08,
+"e": 1256.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1256.28,
+"e": 1256.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "our",
+"s": 1256.44,
+"e": 1256.6,
+"speaker": "MR. BLUME"
+},
+{
+"w": "brief.",
+"s": 1256.6,
+"e": 1256.8,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Meaning",
+"s": 1257.0,
+"e": 1257.2,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "you",
+"s": 1257.2,
+"e": 1257.4,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "can",
+"s": 1257.4,
+"e": 1257.62,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "scan",
+"s": 1257.62,
+"e": 1258.0,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "and",
+"s": 1258.0,
+"e": 1258.52,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "see",
+"s": 1258.52,
+"e": 1258.96,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "what",
+"s": 1258.96,
+"e": 1259.18,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "the",
+"s": 1259.18,
+"e": 1259.54,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "scanner",
+"s": 1259.54,
+"e": 1260.04,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "price",
+"s": 1260.04,
+"e": 1260.36,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "is,",
+"s": 1260.36,
+"e": 1260.68,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "if",
+"s": 1260.68,
+"e": 1260.88,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "there",
+"s": 1260.88,
+"e": 1261.06,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "is",
+"s": 1261.06,
+"e": 1261.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1261.24,
+"e": 1261.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "discrepancy.",
+"s": 1261.38,
+"e": 1261.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Before",
+"s": 1262.64,
+"e": 1262.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "there",
+"s": 1262.76,
+"e": 1263.4,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1263.4,
+"e": 1263.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1263.94,
+"e": 1264.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "sale",
+"s": 1264.1,
+"e": 1264.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that's",
+"s": 1264.44,
+"e": 1264.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "consummated,",
+"s": 1264.94,
+"e": 1265.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "before",
+"s": 1265.64,
+"e": 1266.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1266.0,
+"e": 1266.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "receipt",
+"s": 1266.24,
+"e": 1266.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1266.56,
+"e": 1266.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "printed,",
+"s": 1266.76,
+"e": 1267.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "you",
+"s": 1267.84,
+"e": 1268.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "scan",
+"s": 1268.0,
+"e": 1268.4,
+"speaker": "MR. BLUME"
+},
+{
+"w": "it",
+"s": 1268.4,
+"e": 1268.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "if",
+"s": 1268.58,
+"e": 1268.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "you're",
+"s": 1268.72,
+"e": 1268.86,
+"speaker": "MR. BLUME"
+},
+{
+"w": "at",
+"s": 1268.86,
+"e": 1268.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1268.98,
+"e": 1269.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "self",
+"s": 1269.12,
+"e": 1269.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "-checkout,",
+"s": 1269.34,
+"e": 1269.86,
+"speaker": "MR. BLUME"
+},
+{
+"w": "or",
+"s": 1269.86,
+"e": 1270.26,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1270.26,
+"e": 1270.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "cashier",
+"s": 1270.48,
+"e": 1270.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "scans",
+"s": 1270.94,
+"e": 1271.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1271.58,
+"e": 1271.8,
+"speaker": "MR. BLUME"
+},
+{
+"w": "item",
+"s": 1271.8,
+"e": 1272.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "and",
+"s": 1272.0,
+"e": 1272.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1272.34,
+"e": 1272.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "price",
+"s": 1272.5,
+"e": 1272.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "So",
+"s": 1272.7,
+"e": 1273.26,
+"speaker": "MR. BLUME"
+},
+{
+"w": "if",
+"s": 1273.26,
+"e": 1274.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "there",
+"s": 1274.04,
+"e": 1274.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1274.34,
+"e": 1274.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1274.5,
+"e": 1274.66,
+"speaker": "MR. BLUME"
+},
+{
+"w": "discrepancy,",
+"s": 1274.66,
+"e": 1275.16,
+"speaker": "MR. BLUME"
+},
+{
+"w": "whether",
+"s": 1275.4,
+"e": 1275.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "it's",
+"s": 1275.5,
+"e": 1275.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1275.68,
+"e": 1275.86,
+"speaker": "MR. BLUME"
+},
+{
+"w": "$100",
+"s": 1275.86,
+"e": 1276.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "discrepancy",
+"s": 1276.24,
+"e": 1276.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "for",
+"s": 1276.96,
+"e": 1277.78,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1277.78,
+"e": 1277.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "TV",
+"s": 1277.98,
+"e": 1278.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1278.3,
+"e": 1278.6,
+"speaker": "MR. BLUME"
+},
+{
+"w": "was",
+"s": 1278.6,
+"e": 1278.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "referenced,",
+"s": 1278.76,
+"e": 1279.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "or",
+"s": 1279.6,
+"e": 1279.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1279.68,
+"e": 1279.9,
+"speaker": "MR. BLUME"
+},
+{
+"w": "$1",
+"s": 1279.9,
+"e": 1280.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "discrepancy",
+"s": 1280.56,
+"e": 1281.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "or",
+"s": 1281.28,
+"e": 1281.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1281.5,
+"e": 1281.64,
+"speaker": "MR. BLUME"
+},
+{
+"w": "$0.42",
+"s": 1281.64,
+"e": 1282.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "discrepancy",
+"s": 1282.12,
+"e": 1283.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "for",
+"s": 1283.04,
+"e": 1283.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1283.56,
+"e": 1283.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "muffins",
+"s": 1283.72,
+"e": 1284.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "or",
+"s": 1284.12,
+"e": 1284.32,
+"speaker": "MR. BLUME"
+},
+{
+"w": "cupcakes.",
+"s": 1284.32,
+"e": 1284.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "You",
+"s": 1285.42,
+"e": 1285.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "have",
+"s": 1285.76,
+"e": 1286.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "an",
+"s": 1286.22,
+"e": 1286.52,
+"speaker": "MR. BLUME"
+},
+{
+"w": "opportunity",
+"s": 1286.52,
+"e": 1287.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1287.14,
+"e": 1287.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "identify",
+"s": 1287.7,
+"e": 1288.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1288.24,
+"e": 1288.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "discrepancy",
+"s": 1288.54,
+"e": 1289.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "before",
+"s": 1289.18,
+"e": 1289.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "you",
+"s": 1289.7,
+"e": 1289.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "hand",
+"s": 1289.92,
+"e": 1290.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "over",
+"s": 1290.1,
+"e": 1290.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1290.28,
+"e": 1290.46,
+"speaker": "MR. BLUME"
+},
+{
+"w": "cash",
+"s": 1290.46,
+"e": 1290.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "or",
+"s": 1290.7,
+"e": 1290.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "your",
+"s": 1290.96,
+"e": 1291.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "credit",
+"s": 1291.12,
+"e": 1291.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "card.",
+"s": 1291.38,
+"e": 1291.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "And",
+"s": 1291.58,
+"e": 1291.72,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "if",
+"s": 1291.72,
+"e": 1291.86,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1291.86,
+"e": 1292.04,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "consumer",
+"s": 1292.04,
+"e": 1292.56,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "is",
+"s": 1292.56,
+"e": 1293.56,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "actually",
+"s": 1293.56,
+"e": 1293.94,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "monitoring",
+"s": 1293.94,
+"e": 1294.56,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "that,",
+"s": 1294.56,
+"e": 1294.8,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "right?",
+"s": 1295.04,
+"e": 1295.04,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "And",
+"s": 1295.04,
+"e": 1296.1,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "we",
+"s": 1296.1,
+"e": 1296.28,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "also",
+"s": 1296.28,
+"e": 1296.58,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "have,",
+"s": 1296.58,
+"e": 1297.48,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I",
+"s": 1297.48,
+"e": 1297.48,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "mean,",
+"s": 1297.48,
+"e": 1298.3,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "retailers",
+"s": 1298.3,
+"e": 1298.8,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "invest",
+"s": 1298.8,
+"e": 1299.66,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "an",
+"s": 1299.66,
+"e": 1299.88,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "awful",
+"s": 1299.88,
+"e": 1300.1,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "lot",
+"s": 1300.1,
+"e": 1300.32,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "of",
+"s": 1300.32,
+"e": 1300.52,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "money",
+"s": 1300.52,
+"e": 1300.76,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "into",
+"s": 1300.76,
+"e": 1301.44,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "researching",
+"s": 1301.44,
+"e": 1301.98,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "actual",
+"s": 1301.98,
+"e": 1302.54,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "consumer",
+"s": 1302.54,
+"e": 1303.02,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "behavior,",
+"s": 1303.02,
+"e": 1303.44,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "right?",
+"s": 1303.78,
+"e": 1303.78,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Correct.",
+"s": 1303.92,
+"e": 1304.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "And",
+"s": 1304.74,
+"e": 1305.16,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "every",
+"s": 1305.16,
+"e": 1305.96,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "cashier",
+"s": 1305.96,
+"e": 1306.54,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I've",
+"s": 1306.54,
+"e": 1306.82,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "ever",
+"s": 1306.82,
+"e": 1307.02,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "been",
+"s": 1307.02,
+"e": 1307.18,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "around,",
+"s": 1307.18,
+"e": 1307.58,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I'm",
+"s": 1308.24,
+"e": 1308.76,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "surrounded",
+"s": 1308.76,
+"e": 1309.3,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "by",
+"s": 1309.3,
+"e": 1309.92,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "impulse",
+"s": 1309.92,
+"e": 1310.92,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "items,",
+"s": 1310.92,
+"e": 1311.44,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "right?",
+"s": 1311.92,
+"e": 1311.92,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Candy,",
+"s": 1312.18,
+"e": 1312.52,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "gum,",
+"s": 1312.82,
+"e": 1313.16,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "magazines,",
+"s": 1313.92,
+"e": 1314.36,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "distractions,",
+"s": 1314.7,
+"e": 1315.22,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1315.48,
+"e": 1315.6,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "latest",
+"s": 1315.6,
+"e": 1315.82,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "celebrity",
+"s": 1315.82,
+"e": 1316.4,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "divorce,",
+"s": 1316.4,
+"e": 1317.14,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "and",
+"s": 1317.52,
+"e": 1317.68,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "so",
+"s": 1317.68,
+"e": 1317.88,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "on.",
+"s": 1317.88,
+"e": 1318.22,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Everything",
+"s": 1318.72,
+"e": 1319.16,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1319.16,
+"e": 1319.48,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "distract",
+"s": 1319.48,
+"e": 1319.98,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "me",
+"s": 1319.98,
+"e": 1320.24,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "from",
+"s": 1320.24,
+"e": 1320.76,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "paying",
+"s": 1320.76,
+"e": 1321.54,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "attention",
+"s": 1321.54,
+"e": 1321.96,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1321.96,
+"e": 1322.2,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "whether",
+"s": 1322.2,
+"e": 1322.38,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1322.38,
+"e": 1322.62,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "scan",
+"s": 1322.62,
+"e": 1322.88,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "prices",
+"s": 1322.88,
+"e": 1323.38,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "match",
+"s": 1323.38,
+"e": 1323.96,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "what",
+"s": 1323.96,
+"e": 1324.16,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I",
+"s": 1324.16,
+"e": 1324.34,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "saw",
+"s": 1324.34,
+"e": 1324.64,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "and",
+"s": 1324.64,
+"e": 1325.52,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "might",
+"s": 1325.52,
+"e": 1325.76,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "remember.",
+"s": 1325.76,
+"e": 1326.24,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "We",
+"s": 1384.0,
+"e": 1384.9,
+"speaker": "MR. BLUME"
+},
+{
+"w": "are",
+"s": 1384.9,
+"e": 1385.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "saying",
+"s": 1385.12,
+"e": 1385.62,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1385.62,
+"e": 1386.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "it",
+"s": 1386.34,
+"e": 1386.52,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1386.52,
+"e": 1386.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1386.72,
+"e": 1387.02,
+"speaker": "MR. BLUME"
+},
+{
+"w": "highly",
+"s": 1387.02,
+"e": 1387.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "significant",
+"s": 1387.28,
+"e": 1387.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "factor.",
+"s": 1387.82,
+"e": 1388.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "The",
+"s": 1389.4,
+"e": 1389.52,
+"speaker": "MR. BLUME"
+},
+{
+"w": "totality",
+"s": 1389.52,
+"e": 1389.86,
+"speaker": "MR. BLUME"
+},
+{
+"w": "of",
+"s": 1389.86,
+"e": 1390.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1390.38,
+"e": 1390.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "circumstances",
+"s": 1390.58,
+"e": 1391.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1391.08,
+"e": 1392.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1392.08,
+"e": 1392.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "appropriate",
+"s": 1392.24,
+"e": 1392.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "test",
+"s": 1392.58,
+"e": 1392.88,
+"speaker": "MR. BLUME"
+},
+{
+"w": "here.",
+"s": 1392.88,
+"e": 1393.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "We",
+"s": 1393.6,
+"e": 1393.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "cited",
+"s": 1393.74,
+"e": 1394.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "numerous",
+"s": 1394.04,
+"e": 1394.9,
+"speaker": "MR. BLUME"
+},
+{
+"w": "cases,",
+"s": 1394.9,
+"e": 1395.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "my",
+"s": 1395.64,
+"e": 1395.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "opponent",
+"s": 1395.82,
+"e": 1396.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "cited",
+"s": 1396.08,
+"e": 1396.4,
+"speaker": "MR. BLUME"
+},
+{
+"w": "numerous",
+"s": 1396.4,
+"e": 1396.8,
+"speaker": "MR. BLUME"
+},
+{
+"w": "cases.",
+"s": 1396.8,
+"e": 1397.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "There's",
+"s": 1397.28,
+"e": 1397.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "no",
+"s": 1397.44,
+"e": 1397.6,
+"speaker": "MR. BLUME"
+},
+{
+"w": "dispute",
+"s": 1397.6,
+"e": 1398.42,
+"speaker": "MR. BLUME"
+},
+{
+"w": "about",
+"s": 1398.42,
+"e": 1398.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that.",
+"s": 1398.72,
+"e": 1399.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "What's",
+"s": 1399.46,
+"e": 1399.58,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "Walmart's",
+"s": 1399.58,
+"e": 1400.12,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "policy",
+"s": 1400.12,
+"e": 1400.44,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "on",
+"s": 1400.44,
+"e": 1400.68,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "price",
+"s": 1400.68,
+"e": 1400.92,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "discrepancies?",
+"s": 1400.92,
+"e": 1401.54,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "There's",
+"s": 1402.28,
+"e": 1402.52,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1402.52,
+"e": 1402.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "variety",
+"s": 1402.68,
+"e": 1402.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "of",
+"s": 1402.98,
+"e": 1403.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "policies",
+"s": 1403.22,
+"e": 1403.64,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1403.64,
+"e": 1403.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "apply.",
+"s": 1403.96,
+"e": 1404.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "First",
+"s": 1404.6,
+"e": 1404.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "of",
+"s": 1404.7,
+"e": 1404.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "all,",
+"s": 1404.98,
+"e": 1405.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Your",
+"s": 1405.26,
+"e": 1405.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Honor,",
+"s": 1405.34,
+"e": 1405.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Walmart",
+"s": 1405.82,
+"e": 1406.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "has",
+"s": 1406.48,
+"e": 1406.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1406.94,
+"e": 1407.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "total",
+"s": 1407.24,
+"e": 1407.4,
+"speaker": "MR. BLUME"
+},
+{
+"w": "refund",
+"s": 1407.4,
+"e": 1407.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "policy.",
+"s": 1407.7,
+"e": 1408.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1408.36,
+"e": 1408.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "believe",
+"s": 1408.38,
+"e": 1408.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "off",
+"s": 1408.7,
+"e": 1408.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1408.92,
+"e": 1409.06,
+"speaker": "MR. BLUME"
+},
+{
+"w": "top",
+"s": 1409.06,
+"e": 1409.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "of",
+"s": 1409.18,
+"e": 1409.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "my",
+"s": 1409.3,
+"e": 1409.4,
+"speaker": "MR. BLUME"
+},
+{
+"w": "head",
+"s": 1409.4,
+"e": 1409.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "it's",
+"s": 1409.54,
+"e": 1409.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1409.92,
+"e": 1410.06,
+"speaker": "MR. BLUME"
+},
+{
+"w": "90",
+"s": 1410.06,
+"e": 1410.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "day.",
+"s": 1410.38,
+"e": 1410.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1411.34,
+"e": 1411.52,
+"speaker": "MR. BLUME"
+},
+{
+"w": "think",
+"s": 1411.52,
+"e": 1411.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "it's",
+"s": 1411.72,
+"e": 1411.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1411.92,
+"e": 1412.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "30",
+"s": 1412.04,
+"e": 1412.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "or",
+"s": 1412.58,
+"e": 1412.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "90",
+"s": 1412.72,
+"e": 1412.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "days,",
+"s": 1412.98,
+"e": 1413.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "no",
+"s": 1413.62,
+"e": 1413.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "questions",
+"s": 1413.74,
+"e": 1414.06,
+"speaker": "MR. BLUME"
+},
+{
+"w": "asked,",
+"s": 1414.06,
+"e": 1414.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "absolute",
+"s": 1414.58,
+"e": 1414.9,
+"speaker": "MR. BLUME"
+},
+{
+"w": "refund",
+"s": 1414.9,
+"e": 1415.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1415.44,
+"e": 1416.06,
+"speaker": "MR. BLUME"
+},
+{
+"w": "place.",
+"s": 1416.06,
+"e": 1416.42,
+"speaker": "MR. BLUME"
+},
+{
+"w": "And",
+"s": 1416.64,
+"e": 1416.78,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "what's",
+"s": 1416.78,
+"e": 1417.0,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "the",
+"s": 1417.0,
+"e": 1417.18,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "state",
+"s": 1417.18,
+"e": 1417.32,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "of",
+"s": 1417.32,
+"e": 1417.46,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "the",
+"s": 1417.46,
+"e": 1417.58,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "record",
+"s": 1417.58,
+"e": 1417.84,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "on",
+"s": 1417.84,
+"e": 1418.08,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "that?",
+"s": 1418.08,
+"e": 1418.34,
+"speaker": "JUDGE SYKES"
+},
+{
+"w": "There's",
+"s": 1419.1,
+"e": 1419.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "nothing",
+"s": 1419.36,
+"e": 1419.64,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1419.64,
+"e": 1419.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1419.98,
+"e": 1420.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "record",
+"s": 1420.18,
+"e": 1420.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "at",
+"s": 1420.44,
+"e": 1420.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "this",
+"s": 1420.76,
+"e": 1420.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "point,",
+"s": 1420.92,
+"e": 1421.16,
+"speaker": "MR. BLUME"
+},
+{
+"w": "there",
+"s": 1421.2,
+"e": 1421.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "were",
+"s": 1421.28,
+"e": 1421.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "no",
+"s": 1421.34,
+"e": 1421.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "allegations",
+"s": 1421.5,
+"e": 1422.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1422.0,
+"e": 1422.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1422.24,
+"e": 1422.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "complaint",
+"s": 1422.34,
+"e": 1422.62,
+"speaker": "MR. BLUME"
+},
+{
+"w": "specifically",
+"s": 1422.62,
+"e": 1423.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "addressing",
+"s": 1423.14,
+"e": 1423.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that.",
+"s": 1423.56,
+"e": 1423.84,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Your",
+"s": 1424.16,
+"e": 1424.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Honor",
+"s": 1424.3,
+"e": 1424.46,
+"speaker": "MR. BLUME"
+},
+{
+"w": "asked,",
+"s": 1424.46,
+"e": 1424.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1425.52,
+"e": 1425.52,
+"speaker": "MR. BLUME"
+},
+{
+"w": "was",
+"s": 1425.52,
+"e": 1425.66,
+"speaker": "MR. BLUME"
+},
+{
+"w": "responding",
+"s": 1425.66,
+"e": 1426.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1426.04,
+"e": 1426.26,
+"speaker": "MR. BLUME"
+},
+{
+"w": "your",
+"s": 1426.26,
+"e": 1426.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "question.",
+"s": 1426.38,
+"e": 1426.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "So",
+"s": 1427.16,
+"e": 1427.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "there",
+"s": 1427.24,
+"e": 1427.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1427.38,
+"e": 1427.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1427.54,
+"e": 1428.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "refund",
+"s": 1428.24,
+"e": 1428.52,
+"speaker": "MR. BLUME"
+},
+{
+"w": "policy",
+"s": 1428.52,
+"e": 1429.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1429.08,
+"e": 1429.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "place,",
+"s": 1429.3,
+"e": 1429.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "there's",
+"s": 1429.88,
+"e": 1430.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1430.04,
+"e": 1430.2,
+"speaker": "MR. BLUME"
+},
+{
+"w": "price",
+"s": 1430.2,
+"e": 1430.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "match",
+"s": 1430.34,
+"e": 1430.66,
+"speaker": "MR. BLUME"
+},
+{
+"w": "policy",
+"s": 1430.66,
+"e": 1431.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1431.28,
+"e": 1431.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "place.",
+"s": 1431.5,
+"e": 1431.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Internally,",
+"s": 1432.34,
+"e": 1432.9,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1433.4,
+"e": 1433.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "company",
+"s": 1433.54,
+"e": 1433.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "has",
+"s": 1433.82,
+"e": 1434.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "practices",
+"s": 1434.1,
+"e": 1434.64,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1434.64,
+"e": 1435.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "if",
+"s": 1435.24,
+"e": 1435.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1435.7,
+"e": 1435.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "price",
+"s": 1435.98,
+"e": 1436.2,
+"speaker": "MR. BLUME"
+},
+{
+"w": "discrepancy",
+"s": 1436.2,
+"e": 1436.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1436.74,
+"e": 1437.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "brought",
+"s": 1437.38,
+"e": 1437.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1437.72,
+"e": 1438.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "an",
+"s": 1438.34,
+"e": 1438.52,
+"speaker": "MR. BLUME"
+},
+{
+"w": "employees",
+"s": 1438.52,
+"e": 1439.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "attention.",
+"s": 1439.18,
+"e": 1439.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Pursue",
+"s": 1740.0,
+"e": 1740.24,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "this",
+"s": 1740.24,
+"e": 1740.44,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "for",
+"s": 1740.44,
+"e": 1740.66,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "a",
+"s": 1740.66,
+"e": 1740.78,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "moment,",
+"s": 1740.78,
+"e": 1740.96,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "and",
+"s": 1741.02,
+"e": 1741.1,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I'll",
+"s": 1741.1,
+"e": 1741.32,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "ask",
+"s": 1741.32,
+"e": 1742.08,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "you",
+"s": 1742.08,
+"e": 1742.2,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1742.2,
+"e": 1742.28,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "go",
+"s": 1742.28,
+"e": 1742.38,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "back.",
+"s": 1742.38,
+"e": 1742.68,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "But",
+"s": 1743.02,
+"e": 1743.04,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "it",
+"s": 1743.04,
+"e": 1744.08,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "seems",
+"s": 1744.08,
+"e": 1744.32,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1744.32,
+"e": 1744.46,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "me",
+"s": 1744.46,
+"e": 1744.54,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "relevant",
+"s": 1744.54,
+"e": 1744.92,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "in",
+"s": 1744.92,
+"e": 1745.12,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "this",
+"s": 1745.12,
+"e": 1745.36,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "context",
+"s": 1745.36,
+"e": 1745.8,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "would",
+"s": 1745.8,
+"e": 1746.02,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "be",
+"s": 1746.02,
+"e": 1746.34,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1746.34,
+"e": 1746.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "hypothetical",
+"s": 1746.9,
+"e": 1748.38,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "about,",
+"s": 1748.38,
+"e": 1748.8,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "and",
+"s": 1749.04,
+"e": 1749.12,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "not",
+"s": 1749.12,
+"e": 1749.3,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "so",
+"s": 1749.3,
+"e": 1749.46,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "hypothetical,",
+"s": 1749.46,
+"e": 1750.08,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "since",
+"s": 1750.52,
+"e": 1750.74,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "it",
+"s": 1750.74,
+"e": 1750.88,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "happened",
+"s": 1750.88,
+"e": 1751.1,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1751.1,
+"e": 1751.3,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "me",
+"s": 1751.3,
+"e": 1751.42,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "on",
+"s": 1751.42,
+"e": 1751.6,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Monday",
+"s": 1751.6,
+"e": 1751.92,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "on",
+"s": 1751.92,
+"e": 1752.12,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "my",
+"s": 1752.12,
+"e": 1752.26,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "way",
+"s": 1752.26,
+"e": 1752.36,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1752.36,
+"e": 1752.5,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Chicago.",
+"s": 1752.5,
+"e": 1753.08,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Seeing",
+"s": 1753.96,
+"e": 1754.4,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "an",
+"s": 1754.4,
+"e": 1754.58,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "advertised",
+"s": 1754.58,
+"e": 1755.0,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "price",
+"s": 1755.0,
+"e": 1755.46,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "for",
+"s": 1755.46,
+"e": 1755.7,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "gas,",
+"s": 1755.7,
+"e": 1756.06,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "pulling",
+"s": 1756.4,
+"e": 1756.76,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "off",
+"s": 1756.76,
+"e": 1756.98,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1756.98,
+"e": 1757.16,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "highway,",
+"s": 1757.16,
+"e": 1757.52,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "and",
+"s": 1758.04,
+"e": 1758.26,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "there's",
+"s": 1758.26,
+"e": 1758.42,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "a",
+"s": 1758.42,
+"e": 1758.56,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "different",
+"s": 1758.56,
+"e": 1758.8,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "price",
+"s": 1758.8,
+"e": 1759.12,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "at",
+"s": 1759.12,
+"e": 1759.3,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1759.3,
+"e": 1759.42,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "pump.",
+"s": 1759.42,
+"e": 1759.74,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Hard",
+"s": 1762.0,
+"e": 1762.44,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1762.44,
+"e": 1762.62,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "call",
+"s": 1762.62,
+"e": 1762.84,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "that",
+"s": 1762.84,
+"e": 1763.14,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "fraud,",
+"s": 1763.14,
+"e": 1763.62,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "right?",
+"s": 1764.32,
+"e": 1764.56,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Because",
+"s": 1764.56,
+"e": 1764.76,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1764.76,
+"e": 1765.52,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "actual",
+"s": 1765.52,
+"e": 1766.6,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "price",
+"s": 1766.6,
+"e": 1767.0,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "is",
+"s": 1767.0,
+"e": 1767.28,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "disclosed",
+"s": 1767.28,
+"e": 1767.76,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1767.76,
+"e": 1768.02,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "me",
+"s": 1768.02,
+"e": 1768.52,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "at",
+"s": 1768.52,
+"e": 1770.28,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1770.28,
+"e": 1770.5,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "pump,",
+"s": 1770.5,
+"e": 1770.74,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "and",
+"s": 1771.38,
+"e": 1771.58,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I",
+"s": 1771.58,
+"e": 1771.72,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "have",
+"s": 1771.72,
+"e": 1771.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1771.9,
+"e": 1772.08,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "make",
+"s": 1772.08,
+"e": 1772.22,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "a",
+"s": 1772.22,
+"e": 1772.42,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "choice",
+"s": 1772.42,
+"e": 1772.68,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "then.",
+"s": 1772.68,
+"e": 1773.06,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Do",
+"s": 1773.72,
+"e": 1773.86,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I",
+"s": 1773.86,
+"e": 1774.26,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "go",
+"s": 1774.26,
+"e": 1774.88,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "ahead",
+"s": 1774.88,
+"e": 1775.26,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "and",
+"s": 1775.26,
+"e": 1778.56,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "pay",
+"s": 1778.56,
+"e": 1778.94,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1778.94,
+"e": 1779.12,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "extra",
+"s": 1779.12,
+"e": 1779.48,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "that",
+"s": 1779.48,
+"e": 1780.6,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "was",
+"s": 1780.6,
+"e": 1780.86,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "not",
+"s": 1780.86,
+"e": 1782.32,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "disclosed",
+"s": 1782.32,
+"e": 1782.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1782.9,
+"e": 1783.16,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "me?",
+"s": 1783.16,
+"e": 1783.48,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Or",
+"s": 1783.62,
+"e": 1784.0,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "do",
+"s": 1784.0,
+"e": 1784.22,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I",
+"s": 1784.22,
+"e": 1785.2,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "drive",
+"s": 1785.2,
+"e": 1786.42,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "on,",
+"s": 1786.42,
+"e": 1786.8,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "search",
+"s": 1786.94,
+"e": 1787.1,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "for",
+"s": 1787.1,
+"e": 1787.32,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "another",
+"s": 1787.32,
+"e": 1787.58,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "gas",
+"s": 1787.58,
+"e": 1787.84,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "station?",
+"s": 1787.84,
+"e": 1788.26,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Do",
+"s": 1789.26,
+"e": 1789.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "you",
+"s": 1789.9,
+"e": 1790.52,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "think",
+"s": 1790.52,
+"e": 1790.64,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "that's",
+"s": 1790.64,
+"e": 1790.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "actionable?",
+"s": 1790.9,
+"e": 1791.46,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "First",
+"s": 1792.54,
+"e": 1793.02,
+"speaker": "MR. BLUME"
+},
+{
+"w": "of",
+"s": 1793.02,
+"e": 1793.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "all,",
+"s": 1793.18,
+"e": 1793.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "with",
+"s": 1793.22,
+"e": 1793.42,
+"speaker": "MR. BLUME"
+},
+{
+"w": "regard",
+"s": 1793.42,
+"e": 1793.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1793.74,
+"e": 1794.02,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1794.02,
+"e": 1794.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "specific",
+"s": 1794.36,
+"e": 1794.78,
+"speaker": "MR. BLUME"
+},
+{
+"w": "gas",
+"s": 1794.78,
+"e": 1795.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "example,",
+"s": 1795.18,
+"e": 1795.88,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Your",
+"s": 1796.14,
+"e": 1796.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Honor,",
+"s": 1796.14,
+"e": 1796.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "my",
+"s": 1796.64,
+"e": 1796.88,
+"speaker": "MR. BLUME"
+},
+{
+"w": "understanding",
+"s": 1796.88,
+"e": 1797.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1797.28,
+"e": 1797.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "gas",
+"s": 1797.7,
+"e": 1798.06,
+"speaker": "MR. BLUME"
+},
+{
+"w": "pricing",
+"s": 1798.06,
+"e": 1798.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1798.44,
+"e": 1798.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "subject",
+"s": 1798.7,
+"e": 1798.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1798.94,
+"e": 1799.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "federal",
+"s": 1799.18,
+"e": 1799.46,
+"speaker": "MR. BLUME"
+},
+{
+"w": "regulations.",
+"s": 1799.46,
+"e": 1800.06,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1800.48,
+"e": 1800.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "am",
+"s": 1800.56,
+"e": 1800.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "not",
+"s": 1800.72,
+"e": 1800.88,
+"speaker": "MR. BLUME"
+},
+{
+"w": "an",
+"s": 1800.88,
+"e": 1801.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "expert,",
+"s": 1801.04,
+"e": 1801.32,
+"speaker": "MR. BLUME"
+},
+{
+"w": "and",
+"s": 1801.32,
+"e": 1801.52,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1801.52,
+"e": 1801.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "don't",
+"s": 1801.68,
+"e": 1801.84,
+"speaker": "MR. BLUME"
+},
+{
+"w": "know.",
+"s": 1801.84,
+"e": 1802.06,
+"speaker": "MR. BLUME"
+},
+{
+"w": "So",
+"s": 1802.08,
+"e": 1802.16,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1802.16,
+"e": 1802.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "can't",
+"s": 1802.3,
+"e": 1802.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "address",
+"s": 1802.54,
+"e": 1802.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1802.74,
+"e": 1802.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "specific",
+"s": 1802.96,
+"e": 1803.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "situation.",
+"s": 1803.48,
+"e": 1803.88,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Just",
+"s": 1803.96,
+"e": 1804.44,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "assume,",
+"s": 1804.44,
+"e": 1805.1,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "apply",
+"s": 1805.96,
+"e": 1806.12,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1806.12,
+"e": 1806.36,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "standards",
+"s": 1806.36,
+"e": 1806.72,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "of",
+"s": 1806.72,
+"e": 1806.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1806.9,
+"e": 1807.06,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "ICFA",
+"s": 1807.06,
+"e": 1807.72,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1807.72,
+"e": 1808.36,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "that",
+"s": 1808.36,
+"e": 1808.68,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "fact",
+"s": 1808.68,
+"e": 1809.18,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "context.",
+"s": 1809.18,
+"e": 1809.78,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Again,",
+"s": 1811.12,
+"e": 1811.44,
+"speaker": "MR. BLUME"
+},
+{
+"w": "it's",
+"s": 1811.52,
+"e": 1811.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "difficult",
+"s": 1811.92,
+"e": 1812.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1812.22,
+"e": 1812.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "do",
+"s": 1812.5,
+"e": 1812.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "without",
+"s": 1812.68,
+"e": 1813.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "more",
+"s": 1813.04,
+"e": 1813.78,
+"speaker": "MR. BLUME"
+},
+{
+"w": "information.",
+"s": 1813.78,
+"e": 1814.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "How",
+"s": 1814.0,
+"e": 1814.2,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "is",
+"s": 1814.2,
+"e": 1814.38,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "it",
+"s": 1814.38,
+"e": 1814.54,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "different",
+"s": 1814.54,
+"e": 1814.86,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "from",
+"s": 1814.86,
+"e": 1815.26,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "this?",
+"s": 1815.26,
+"e": 1815.64,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Here's",
+"s": 1816.32,
+"e": 1816.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "why,",
+"s": 1816.74,
+"e": 1816.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Your",
+"s": 1817.04,
+"e": 1817.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Honor.",
+"s": 1817.12,
+"e": 1817.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "And",
+"s": 1817.42,
+"e": 1817.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "this",
+"s": 1817.54,
+"e": 1817.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1817.68,
+"e": 1817.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "where",
+"s": 1817.82,
+"e": 1818.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1818.0,
+"e": 1818.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "was",
+"s": 1818.1,
+"e": 1818.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "going",
+"s": 1818.24,
+"e": 1818.46,
+"speaker": "MR. BLUME"
+},
+{
+"w": "with",
+"s": 1818.46,
+"e": 1818.66,
+"speaker": "MR. BLUME"
+},
+{
+"w": "this",
+"s": 1818.66,
+"e": 1818.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1818.82,
+"e": 1819.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "minute",
+"s": 1819.08,
+"e": 1819.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "ago.",
+"s": 1819.22,
+"e": 1819.6,
+"speaker": "MR. BLUME"
+},
+{
+"w": "For",
+"s": 1819.6,
+"e": 1820.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1820.28,
+"e": 1820.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "unfairness",
+"s": 1820.5,
+"e": 1821.32,
+"speaker": "MR. BLUME"
+},
+{
+"w": "prong.",
+"s": 1821.32,
+"e": 1821.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "The",
+"s": 1821.98,
+"e": 1822.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "law",
+"s": 1822.08,
+"e": 1822.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1822.24,
+"e": 1822.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "very",
+"s": 1822.38,
+"e": 1822.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "clear",
+"s": 1822.56,
+"e": 1822.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1822.96,
+"e": 1823.38,
+"speaker": "MR. BLUME"
+},
+{
+"w": "there",
+"s": 1823.38,
+"e": 1823.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "need",
+"s": 1823.5,
+"e": 1823.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1823.74,
+"e": 1823.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "be",
+"s": 1823.96,
+"e": 1824.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "sufficient",
+"s": 1824.24,
+"e": 1825.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "factual",
+"s": 1825.08,
+"e": 1825.62,
+"speaker": "MR. BLUME"
+},
+{
+"w": "allegations",
+"s": 1825.62,
+"e": 1826.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1826.34,
+"e": 1827.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "establish",
+"s": 1827.3,
+"e": 1827.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1827.92,
+"e": 1828.16,
+"speaker": "MR. BLUME"
+},
+{
+"w": "unfairness",
+"s": 1828.16,
+"e": 1829.4,
+"speaker": "MR. BLUME"
+},
+{
+"w": "aspect",
+"s": 1829.4,
+"e": 1830.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "of",
+"s": 1830.1,
+"e": 1830.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1830.7,
+"e": 1830.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "claim",
+"s": 1830.98,
+"e": 1831.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "asserted.",
+"s": 1831.94,
+"e": 1832.54,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Oppressiveness",
+"s": 1833.18,
+"e": 1833.6,
+"speaker": "MR. BLUME"
+},
+{
+"w": "is",
+"s": 1833.6,
+"e": 1834.02,
+"speaker": "MR. BLUME"
+},
+{
+"w": "one.",
+"s": 1834.02,
+"e": 1834.4,
+"speaker": "MR. BLUME"
+},
+{
+"w": "In",
+"s": 1834.88,
+"e": 1835.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Tudor,",
+"s": 1835.14,
+"e": 1835.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "for",
+"s": 1835.76,
+"e": 1835.86,
+"speaker": "MR. BLUME"
+},
+{
+"w": "example,",
+"s": 1835.86,
+"e": 1836.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "again,",
+"s": 1836.54,
+"e": 1836.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "25",
+"s": 1836.86,
+"e": 1837.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "-year",
+"s": 1837.18,
+"e": 1837.46,
+"speaker": "MR. BLUME"
+},
+{
+"w": "-old",
+"s": 1837.46,
+"e": 1837.64,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Illinois",
+"s": 1837.64,
+"e": 1838.16,
+"speaker": "MR. BLUME"
+},
+{
+"w": "public.",
+"s": 1838.16,
+"e": 1838.2,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "The",
+"s": 1838.2,
+"e": 1838.4,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "gas",
+"s": 1838.4,
+"e": 1838.6,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "station",
+"s": 1838.6,
+"e": 1838.96,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "is",
+"s": 1838.96,
+"e": 1839.22,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "easy.",
+"s": 1839.22,
+"e": 1839.48,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "It's",
+"s": 1840.18,
+"e": 1840.36,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "easily",
+"s": 1840.36,
+"e": 1840.66,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "oppressive.",
+"s": 1840.66,
+"e": 1841.16,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "You",
+"s": 1841.74,
+"e": 1841.94,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "pull",
+"s": 1841.94,
+"e": 1842.28,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "strangers",
+"s": 1842.28,
+"e": 1842.72,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "off",
+"s": 1842.72,
+"e": 1843.04,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1843.04,
+"e": 1843.2,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "highway",
+"s": 1843.2,
+"e": 1843.54,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "by",
+"s": 1843.54,
+"e": 1844.0,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "advertising",
+"s": 1844.0,
+"e": 1844.7,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "a",
+"s": 1844.7,
+"e": 1844.96,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "false",
+"s": 1844.96,
+"e": 1845.18,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "price",
+"s": 1845.18,
+"e": 1845.46,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "and",
+"s": 1845.46,
+"e": 1845.7,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "then",
+"s": 1845.7,
+"e": 1845.86,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "confront",
+"s": 1845.86,
+"e": 1846.34,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "them",
+"s": 1846.34,
+"e": 1846.54,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "with",
+"s": 1846.54,
+"e": 1846.66,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1846.66,
+"e": 1846.8,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "choice",
+"s": 1846.8,
+"e": 1847.08,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "of",
+"s": 1847.08,
+"e": 1847.56,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "a",
+"s": 1847.56,
+"e": 1848.34,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "higher",
+"s": 1848.34,
+"e": 1848.5,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "price.",
+"s": 1848.5,
+"e": 1848.84,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Again,",
+"s": 1848.84,
+"e": 1849.6,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Your",
+"s": 1849.74,
+"e": 1849.78,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Honor,",
+"s": 1849.78,
+"e": 1849.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1850.4,
+"e": 1850.56,
+"speaker": "MR. BLUME"
+},
+{
+"w": "may",
+"s": 1850.56,
+"e": 1850.8,
+"speaker": "MR. BLUME"
+},
+{
+"w": "or",
+"s": 1850.8,
+"e": 1850.9,
+"speaker": "MR. BLUME"
+},
+{
+"w": "may",
+"s": 1850.9,
+"e": 1851.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "not",
+"s": 1851.08,
+"e": 1851.26,
+"speaker": "MR. BLUME"
+},
+{
+"w": "be,",
+"s": 1851.26,
+"e": 1851.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I'll",
+"s": 1852.16,
+"e": 1852.6,
+"speaker": "MR. BLUME"
+},
+{
+"w": "concede",
+"s": 1852.6,
+"e": 1852.84,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1852.84,
+"e": 1853.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "there",
+"s": 1853.08,
+"e": 1853.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "could",
+"s": 1853.24,
+"e": 1853.46,
+"speaker": "MR. BLUME"
+},
+{
+"w": "be",
+"s": 1853.46,
+"e": 1853.9,
+"speaker": "MR. BLUME"
+},
+{
+"w": "hypothetical",
+"s": 1853.9,
+"e": 1854.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "situations.",
+"s": 1854.58,
+"e": 1855.2,
+"speaker": "MR. BLUME"
+},
+{
+"w": "If",
+"s": 1855.5,
+"e": 1855.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "you're",
+"s": 1855.5,
+"e": 1855.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "out",
+"s": 1855.96,
+"e": 1856.08,
+"speaker": "MR. BLUME"
+},
+{
+"w": "in",
+"s": 1856.08,
+"e": 1856.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1856.18,
+"e": 1856.28,
+"speaker": "MR. BLUME"
+},
+{
+"w": "middle",
+"s": 1856.28,
+"e": 1856.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "of",
+"s": 1856.36,
+"e": 1856.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "a",
+"s": 1856.48,
+"e": 1856.62,
+"speaker": "MR. BLUME"
+},
+{
+"w": "country",
+"s": 1856.62,
+"e": 1856.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "and",
+"s": 1856.94,
+"e": 1857.32,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that's",
+"s": 1857.32,
+"e": 1857.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1857.58,
+"e": 1857.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "only",
+"s": 1857.68,
+"e": 1857.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "price?",
+"s": 1857.94,
+"e": 1858.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "How",
+"s": 1859.78,
+"e": 1859.92,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "different",
+"s": 1859.92,
+"e": 1860.22,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "is",
+"s": 1860.22,
+"e": 1860.42,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "this",
+"s": 1860.42,
+"e": 1860.66,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "though",
+"s": 1860.66,
+"e": 1860.88,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "from,",
+"s": 1860.88,
+"e": 1861.26,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "let's",
+"s": 1861.74,
+"e": 1862.08,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "say.",
+"s": 1862.08,
+"e": 1862.4,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "You've",
+"s": 1862.94,
+"e": 1863.4,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "got",
+"s": 1863.4,
+"e": 1863.52,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "a",
+"s": 1863.52,
+"e": 1863.68,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "basket",
+"s": 1863.68,
+"e": 1863.96,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "full",
+"s": 1863.96,
+"e": 1864.2,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "of",
+"s": 1864.2,
+"e": 1864.4,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "items",
+"s": 1864.4,
+"e": 1864.62,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "at",
+"s": 1864.62,
+"e": 1864.8,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "a",
+"s": 1864.8,
+"e": 1864.96,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Walmart",
+"s": 1864.96,
+"e": 1865.22,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "cash",
+"s": 1865.22,
+"e": 1865.64,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "register",
+"s": 1865.64,
+"e": 1866.14,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "and",
+"s": 1866.14,
+"e": 1867.74,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "you've",
+"s": 1867.74,
+"e": 1868.3,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "got",
+"s": 1868.3,
+"e": 1868.56,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "five",
+"s": 1868.56,
+"e": 1869.12,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "people",
+"s": 1869.12,
+"e": 1869.46,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "in",
+"s": 1869.46,
+"e": 1869.68,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "line",
+"s": 1869.68,
+"e": 1869.88,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "behind",
+"s": 1869.88,
+"e": 1870.22,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "you.",
+"s": 1870.22,
+"e": 1870.68,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Kids",
+"s": 1871.86,
+"e": 1872.26,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "are",
+"s": 1872.26,
+"e": 1872.46,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "impatient.",
+"s": 1872.46,
+"e": 1872.92,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Maybe",
+"s": 1873.36,
+"e": 1873.56,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "they're",
+"s": 1873.56,
+"e": 1873.82,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "crying.",
+"s": 1873.82,
+"e": 1874.16,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Are",
+"s": 1874.74,
+"e": 1874.8,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "you",
+"s": 1874.8,
+"e": 1874.86,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "going",
+"s": 1874.86,
+"e": 1874.93,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "to",
+"s": 1874.93,
+"e": 1874.98,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "stop",
+"s": 1874.98,
+"e": 1875.14,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "and",
+"s": 1875.14,
+"e": 1875.26,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "audit?",
+"s": 1875.26,
+"e": 1875.56,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Do",
+"s": 1875.64,
+"e": 1875.76,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "you",
+"s": 1875.76,
+"e": 1875.82,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "know",
+"s": 1875.82,
+"e": 1875.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "anybody",
+"s": 1875.9,
+"e": 1876.18,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "who",
+"s": 1876.18,
+"e": 1876.34,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "stops",
+"s": 1876.34,
+"e": 1876.6,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "and",
+"s": 1876.6,
+"e": 1876.76,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "audits",
+"s": 1876.76,
+"e": 1877.08,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "their",
+"s": 1877.08,
+"e": 1877.38,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "receipts?",
+"s": 1877.88,
+"e": 1878.56,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "You",
+"s": 1879.14,
+"e": 1879.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "ask,",
+"s": 1879.22,
+"e": 1879.42,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Your",
+"s": 1879.42,
+"e": 1879.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Honor,",
+"s": 1879.58,
+"e": 1879.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1879.86,
+"e": 1879.88,
+"speaker": "MR. BLUME"
+},
+{
+"w": "will",
+"s": 1879.88,
+"e": 1880.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "tell",
+"s": 1880.0,
+"e": 1880.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "you,",
+"s": 1880.14,
+"e": 1880.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I've",
+"s": 1880.3,
+"e": 1880.62,
+"speaker": "MR. BLUME"
+},
+{
+"w": "actually",
+"s": 1880.62,
+"e": 1880.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "seen",
+"s": 1880.92,
+"e": 1881.24,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1881.24,
+"e": 1881.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "happen",
+"s": 1881.48,
+"e": 1881.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "where",
+"s": 1881.76,
+"e": 1881.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "people",
+"s": 1881.96,
+"e": 1882.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "will",
+"s": 1882.48,
+"e": 1882.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "question,",
+"s": 1882.72,
+"e": 1883.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "yes",
+"s": 1883.44,
+"e": 1883.5,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1883.5,
+"e": 1883.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "have.",
+"s": 1883.68,
+"e": 1883.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Have",
+"s": 1884.22,
+"e": 1884.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1884.3,
+"e": 1884.46,
+"speaker": "MR. BLUME"
+},
+{
+"w": "personally",
+"s": 1884.46,
+"e": 1884.74,
+"speaker": "MR. BLUME"
+},
+{
+"w": "done",
+"s": 1884.74,
+"e": 1884.94,
+"speaker": "MR. BLUME"
+},
+{
+"w": "it?",
+"s": 1884.94,
+"e": 1885.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "What's",
+"s": 1885.55,
+"e": 1885.86,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1885.86,
+"e": 1885.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "reaction",
+"s": 1885.9,
+"e": 1886.34,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "by",
+"s": 1886.34,
+"e": 1886.6,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1886.6,
+"e": 1886.7,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "people",
+"s": 1886.7,
+"e": 1886.97,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "behind",
+"s": 1886.97,
+"e": 1887.34,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "them?",
+"s": 1887.62,
+"e": 1887.85,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "We",
+"s": 1889.7,
+"e": 1889.82,
+"speaker": "MR. BLUME"
+},
+{
+"w": "can",
+"s": 1889.82,
+"e": 1889.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "only",
+"s": 1889.98,
+"e": 1890.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "imagine.",
+"s": 1890.18,
+"e": 1890.46,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Do",
+"s": 1890.5,
+"e": 1890.54,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "you",
+"s": 1890.54,
+"e": 1890.58,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "think",
+"s": 1890.58,
+"e": 1890.66,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Walmart",
+"s": 1890.66,
+"e": 1890.95,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "knows",
+"s": 1890.95,
+"e": 1891.3,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "what",
+"s": 1891.32,
+"e": 1891.55,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "--.",
+"s": 1891.56,
+"e": 1891.58,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Do",
+"s": 1891.8,
+"e": 1891.84,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "you",
+"s": 1891.84,
+"e": 1891.89,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "think",
+"s": 1891.89,
+"e": 1891.98,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Walmart",
+"s": 1891.98,
+"e": 1892.38,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "knows",
+"s": 1892.38,
+"e": 1892.68,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "how",
+"s": 1892.68,
+"e": 1892.9,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "that",
+"s": 1892.9,
+"e": 1893.06,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "works?",
+"s": 1893.06,
+"e": 1893.5,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "Your",
+"s": 1893.82,
+"e": 1893.96,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Honor,",
+"s": 1893.96,
+"e": 1894.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1894.34,
+"e": 1894.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "can't",
+"s": 1894.76,
+"e": 1895.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "answer",
+"s": 1895.1,
+"e": 1895.34,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that",
+"s": 1895.34,
+"e": 1895.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "question.",
+"s": 1895.48,
+"e": 1895.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Is",
+"s": 1895.56,
+"e": 1895.64,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "there",
+"s": 1895.64,
+"e": 1895.77,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "any",
+"s": 1895.77,
+"e": 1895.97,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "better",
+"s": 1895.97,
+"e": 1896.33,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "informed",
+"s": 1896.33,
+"e": 1896.92,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "retailer",
+"s": 1896.92,
+"e": 1897.2,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "in",
+"s": 1897.72,
+"e": 1897.95,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "the",
+"s": 1897.95,
+"e": 1898.06,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "country?",
+"s": 1898.06,
+"e": 1898.38,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "That,",
+"s": 1898.98,
+"e": 1899.25,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1899.45,
+"e": 1899.64,
+"speaker": "MR. BLUME"
+},
+{
+"w": "don't",
+"s": 1899.66,
+"e": 1900.1,
+"speaker": "MR. BLUME"
+},
+{
+"w": "know",
+"s": 1900.1,
+"e": 1900.22,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1900.22,
+"e": 1900.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "answer",
+"s": 1900.36,
+"e": 1900.58,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1900.58,
+"e": 1900.76,
+"speaker": "MR. BLUME"
+},
+{
+"w": "that.",
+"s": 1900.76,
+"e": 1900.93,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I'd",
+"s": 1901.0,
+"e": 1901.2,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "be",
+"s": 1901.2,
+"e": 1901.32,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "surprised.",
+"s": 1901.32,
+"e": 1901.7,
+"speaker": "JUDGE HAMILTON"
+},
+{
+"w": "I",
+"s": 1901.8,
+"e": 1901.92,
+"speaker": "MR. BLUME"
+},
+{
+"w": "would",
+"s": 1901.92,
+"e": 1902.04,
+"speaker": "MR. BLUME"
+},
+{
+"w": "be",
+"s": 1902.04,
+"e": 1902.2,
+"speaker": "MR. BLUME"
+},
+{
+"w": "surprised,",
+"s": 1902.2,
+"e": 1902.6,
+"speaker": "MR. BLUME"
+},
+{
+"w": "but",
+"s": 1902.62,
+"e": 1902.72,
+"speaker": "MR. BLUME"
+},
+{
+"w": "I",
+"s": 1902.72,
+"e": 1902.84,
+"speaker": "MR. BLUME"
+},
+{
+"w": "don't",
+"s": 1902.84,
+"e": 1903.06,
+"speaker": "MR. BLUME"
+},
+{
+"w": "know",
+"s": 1903.06,
+"e": 1903.2,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1903.2,
+"e": 1903.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "specific",
+"s": 1903.36,
+"e": 1903.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "answer",
+"s": 1903.68,
+"e": 1903.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "to",
+"s": 1903.98,
+"e": 1904.14,
+"speaker": "MR. BLUME"
+},
+{
+"w": "your",
+"s": 1904.14,
+"e": 1904.26,
+"speaker": "MR. BLUME"
+},
+{
+"w": "question.",
+"s": 1904.26,
+"e": 1904.7,
+"speaker": "MR. BLUME"
+},
+{
+"w": "But",
+"s": 1905.2,
+"e": 1905.36,
+"speaker": "MR. BLUME"
+},
+{
+"w": "again,",
+"s": 1905.36,
+"e": 1906.12,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1907.0,
+"e": 1907.0,
+"speaker": "MR. BLUME"
+},
+{
+"w": "issue",
+"s": 1907.0,
+"e": 1907.48,
+"speaker": "MR. BLUME"
+},
+{
+"w": "with",
+"s": 1907.48,
+"e": 1908.18,
+"speaker": "MR. BLUME"
+},
+{
+"w": "it",
+"s": 1908.18,
+"e": 1908.8,
+"speaker": "MR. BLUME"
+},
+{
+"w": "the",
+"s": 1908.8,
+"e": 1909.3,
+"speaker": "MR. BLUME"
+},
+{
+"w": "issue",
+"s": 1909.3,
+"e": 1909.68,
+"speaker": "MR. BLUME"
+},
+{
+"w": "present...",
+"s": 1909.68,
+"e": 1909.98,
+"speaker": "MR. BLUME"
+},
+{
+"w": "Is",
+"s": 2484.0,
+"e": 2484.5,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "very",
+"s": 2484.5,
+"e": 2484.9,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "clear",
+"s": 2484.9,
+"e": 2485.34,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "in",
+"s": 2485.34,
+"e": 2485.58,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "the",
+"s": 2485.58,
+"e": 2485.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "state",
+"s": 2485.78,
+"e": 2485.98,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "courts",
+"s": 2485.98,
+"e": 2486.3,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "with",
+"s": 2486.3,
+"e": 2486.46,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "several",
+"s": 2486.46,
+"e": 2486.8,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "decisions",
+"s": 2486.8,
+"e": 2487.26,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "consumers",
+"s": 2487.26,
+"e": 2488.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "are",
+"s": 2488.16,
+"e": 2488.38,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "not",
+"s": 2488.38,
+"e": 2488.56,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "required",
+"s": 2488.56,
+"e": 2489.04,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "to",
+"s": 2489.04,
+"e": 2489.26,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "audit",
+"s": 2489.26,
+"e": 2489.56,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "their",
+"s": 2489.56,
+"e": 2489.88,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "receipts",
+"s": 2489.88,
+"e": 2490.4,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "and",
+"s": 2490.4,
+"e": 2491.44,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "that's",
+"s": 2491.44,
+"e": 2491.7,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "what",
+"s": 2491.7,
+"e": 2491.9,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "what",
+"s": 2491.9,
+"e": 2492.82,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "my",
+"s": 2492.82,
+"e": 2493.0,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "friends",
+"s": 2493.0,
+"e": 2493.26,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "at",
+"s": 2493.26,
+"e": 2493.4,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "Walmart",
+"s": 2493.4,
+"e": 2493.62,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "are",
+"s": 2493.62,
+"e": 2493.78,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "telling",
+"s": 2493.78,
+"e": 2493.92,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "us",
+"s": 2493.92,
+"e": 2494.1,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "to",
+"s": 2494.1,
+"e": 2494.26,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "do.",
+"s": 2494.26,
+"e": 2494.52,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "As",
+"s": 2494.64,
+"e": 2494.96,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "far",
+"s": 2494.96,
+"e": 2495.16,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "as",
+"s": 2495.16,
+"e": 2495.4,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "misrepresentations,",
+"s": 2495.4,
+"e": 2496.72,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "can",
+"s": 2497.46,
+"e": 2497.58,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "an",
+"s": 2497.58,
+"e": 2497.76,
+"speaker": "MR. BERNSTEIN"
+},
+{
+"w": "innocent",
+"s": 2497.76,
+"e": 2497.98,
+"speaker": "MR. BERNSTEIN"
+}
+]
