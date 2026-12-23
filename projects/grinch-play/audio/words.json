@@ -12296,12 +12296,12 @@
  {
   "w": "of",
   "s": 814.58,
-  "e": 815.4,
+  "e": 815.0,
   "speaker": "MR. GREENBERGER"
  },
  {
   "w": "corned",
-  "s": 815.4,
+  "s": 815.88,
   "e": 816.28,
   "speaker": "MR. GREENBERGER"
  },
@@ -12312,26 +12312,26 @@
   "speaker": "MR. GREENBERGER"
  },
  {
-  "w": "hash",
+  "w": "hash.",
   "s": 816.42,
-  "e": 816.63,
+  "e": 816.77,
   "speaker": "MR. GREENBERGER"
  },
  {
   "w": "or",
-  "s": 816.63,
-  "e": 816.8,
+  "s": 816.84,
+  "e": 816.92,
   "speaker": "MR. GREENBERGER"
  },
  {
   "w": "something",
-  "s": 816.8,
-  "e": 817.01,
+  "s": 816.92,
+  "e": 817.05,
   "speaker": "MR. GREENBERGER"
  },
  {
   "w": "like",
-  "s": 817.01,
+  "s": 817.05,
   "e": 817.21,
   "speaker": "MR. GREENBERGER"
  },
