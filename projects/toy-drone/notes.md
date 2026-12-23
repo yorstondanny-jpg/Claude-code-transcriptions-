@@ -8,4 +8,4 @@ Windows round every line worth using were transcribed with faster-whisper large-
 
 Speakers: bench or lectern is measured from the two microphones. The judges' names are a working guess from levels, except Edwards at 16:00, who is named on the tape at 16:18. Don't put a judge's name on screen from this file.
 
-Traps: 16:42 is "a great policy argument, and the statute is surprising to me", not "where are you in the statute". 22:17 ("I'd be ... out of the business") could not be made out. John Taylor argued his own case but is a lawyer (insurance).
+Traps: 16:42 is "a great policy argument, and the statute is surprising to me", not "where are you in the statute". 22:17 is "I'd be laughed out of the business": muffled on the bench microphone, clear on the lectern one (Whisper medium.en gives "laughed" 0.99 there, and wav2vec2, a letter by letter model with no language model, spells out "BE LAUGHED OUT OF" with no hint). source.mp3 is the two microphones mixed: from 22:15.4 to 22:17.2 it takes the bench one, from 22:17.2 to 22:19.1 the lectern one. John Taylor argued his own case but is a lawyer (insurance).
