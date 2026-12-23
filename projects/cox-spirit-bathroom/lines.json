@@ -98,8 +98,14 @@
 {
 "speaker": "JUDGE THREE",
 "s": 593.5,
+"e": 598.55,
+"text": "One woman said that she put her purse in her backpack because she couldn't afford the second fee."
+},
+{
+"speaker": "JUDGE THREE",
+"s": 600.98,
 "e": 603.12,
-"text": "One woman said that she put her purse in her backpack because she couldn't afford the second fee that the purse would have engendered."
+"text": "that the purse would have engendered."
 },
 {
 "speaker": "JUDGE THREE",
@@ -278,14 +284,26 @@
 {
 "speaker": "JUDGE ONE",
 "s": 829.92,
+"e": 833.2,
+"text": "And I'm walking onto the plane and I haven't paid it."
+},
+{
+"speaker": "JUDGE ONE",
+"s": 833.56,
 "e": 837.56,
-"text": "And I'm walking onto the plane and I haven't paid it, I've got to pay 100 dollars on top of my 200 dollar ticket to West Palm?"
+"text": "I've got to pay $100 on top of my $200 ticket to West Palm?"
 },
 {
 "speaker": "MS. DROTAR",
 "s": 841.6,
+"e": 842.92,
+"text": "Hypothetically, yes."
+},
+{
+"speaker": "MS. DROTAR",
+"s": 843.2,
 "e": 844.14,
-"text": "Hypothetically, yes, but that would require."
+"text": "but that would require--"
 },
 {
 "speaker": "JUDGE ONE",
@@ -434,12 +452,12 @@
 {
 "speaker": "JUDGE TWO",
 "s": 1876.18,
-"e": 1877.96,
+"e": 1877.97,
 "text": "You can't charge him for that, right?"
 },
 {
 "speaker": "JUDGE TWO",
-"s": 1877.96,
+"s": 1878.02,
 "e": 1879.46,
 "text": "That's the ridiculous extreme."
 },
@@ -471,7 +489,7 @@
 "speaker": "MS. DROTAR",
 "s": 1980.0,
 "e": 1984.92,
-"text": "There is no express term obligating spirit to provide carry-on bags for no additional charge."
+"text": "There is no express term obligating Spirit to provide carry-on bags for no additional charge."
 },
 {
 "speaker": "MS. DROTAR",
@@ -530,19 +548,25 @@
 {
 "speaker": "JUDGE ONE",
 "s": 2016.76,
+"e": 2018.86,
+"text": "So, they don't know anything about the contract of carriage."
+},
+{
+"speaker": "JUDGE ONE",
+"s": 2019.98,
 "e": 2024.18,
-"text": "So, they don't know anything about the contract of carriage, Somebody walks up to the gate and says, you know, you got on a fur coat."
+"text": "Somebody walks up to the gate and says, you know, you got on a fur coat."
 },
 {
 "speaker": "JUDGE ONE",
 "s": 2024.32,
 "e": 2027.68,
-"text": "there's a $50 add-on for a fur coat."
+"text": "There's a $50 add-on for a fur coat."
 },
 {
 "speaker": "JUDGE ONE",
 "s": 2028.54,
-"e": 2029.46,
+"e": 2029.4,
 "text": "Could you do that?"
 },
 {
@@ -559,15 +583,9 @@
 },
 {
 "speaker": "JUDGE TWO",
-"s": 2033.22,
-"e": 2033.25,
-"text": "is..."
-},
-{
-"speaker": "JUDGE TWO",
-"s": 2033.22,
+"s": 2033.6,
 "e": 2038.22,
-"text": "Oh no, the assumption we're giving you is you don't tell them any of this in the contract of carriage."
+"text": "The assumption we're giving you is you don't tell them any of this in the contract of carriage."
 },
 {
 "speaker": "JUDGE TWO",
@@ -602,8 +620,14 @@
 {
 "speaker": "MS. DROTAR",
 "s": 2061.7,
+"e": 2065.98,
+"text": "that diversity, whether someone agrees or disagrees with those business judgments."
+},
+{
+"speaker": "MS. DROTAR",
+"s": 2066.2,
 "e": 2074.12,
-"text": "that diversity, whether someone agrees or disagrees with those business judgments, the ADA protects spirit from the enforcement of state law claims that would prevent it from coming up with diverse and innovative ways to."
+"text": "The ADA protects Spirit from the enforcement of state law claims that would prevent it from coming up with diverse and innovative ways to--"
 },
 {
 "speaker": "JUDGE ONE",
@@ -614,8 +638,14 @@
 {
 "speaker": "JUDGE ONE",
 "s": 2074.46,
+"e": 2075.12,
+"text": "Reggie's question."
+},
+{
+"speaker": "JUDGE ONE",
+"s": 2075.2,
 "e": 2079.2,
-"text": "Reggie's question, could you impose a $5 fee for any passenger who wanted to use the bathroom?"
+"text": "Could you impose a $5 fee for any passenger who wanted to use the bathroom?"
 },
 {
 "speaker": "MS. DROTAR",
@@ -639,7 +669,7 @@
 "speaker": "JUDGE ONE",
 "s": 2085.8,
 "e": 2088.98,
-"text": "Sorry, you can't open the door without paying us five bucks."
+"text": "Sorry, you can't open this door without paying us five bucks."
 },
 {
 "speaker": "MS. DROTAR",
@@ -650,20 +680,20 @@
 {
 "speaker": "JUDGE ONE",
 "s": 2092.18,
-"e": 2093.3900000000003,
-"text": "Oh, okay, thank you."
-},
-{
-"speaker": "JUDGE ONE",
-"s": 2093.36,
-"e": 2093.48,
-"text": "All"
+"e": 2092.9,
+"text": "Oh, okay."
 },
 {
 "speaker": "JUDGE THREE",
-"s": 2093.48,
+"s": 2093.18,
+"e": 2093.57,
+"text": "All right."
+},
+{
+"speaker": "JUDGE THREE",
+"s": 2093.98,
 "e": 2094.66,
-"text": "right, I'll leave it."
+"text": "I'll leave it."
 },
 {
 "speaker": "JUDGE THREE",
