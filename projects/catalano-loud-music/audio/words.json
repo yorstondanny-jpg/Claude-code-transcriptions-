@@ -2768,12 +2768,18 @@
 {
 "w": "it.",
 "s": 1585.82,
-"e": 1585.98,
+"e": 1585.94,
 "speaker": "MR. CATALANO"
 },
 {
-"w": "Pulled",
-"s": 1585.98,
+"w": "He",
+"s": 1586.0,
+"e": 1586.09,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "pulled",
+"s": 1586.1,
 "e": 1586.26,
 "speaker": "MR. CATALANO"
 },
