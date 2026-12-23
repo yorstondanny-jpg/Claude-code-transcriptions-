@@ -1,0 +1,5120 @@
+[
+{
+"w": "If",
+"s": 549.36,
+"e": 549.48,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "I",
+"s": 549.48,
+"e": 549.6,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "put",
+"s": 549.6,
+"e": 549.76,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "my",
+"s": 549.76,
+"e": 549.98,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "boom",
+"s": 549.98,
+"e": 550.23,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "box",
+"s": 550.23,
+"e": 550.48,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "on",
+"s": 550.48,
+"e": 550.72,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "top",
+"s": 550.72,
+"e": 550.92,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "of",
+"s": 550.92,
+"e": 551.1,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "my",
+"s": 551.1,
+"e": 551.28,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "car,",
+"s": 551.28,
+"e": 551.56,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "it's",
+"s": 551.78,
+"e": 552.0,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "okay?",
+"s": 552.0,
+"e": 552.26,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "Well,",
+"s": 553.16,
+"e": 553.64,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "per",
+"s": 553.76,
+"e": 553.84,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "the",
+"s": 553.84,
+"e": 554.06,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "statute,",
+"s": 554.06,
+"e": 554.3,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "the",
+"s": 554.44,
+"e": 554.5,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "statute,",
+"s": 554.5,
+"e": 554.78,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "again,",
+"s": 554.94,
+"e": 555.18,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "it",
+"s": 555.28,
+"e": 555.36,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "says",
+"s": 555.36,
+"e": 555.52,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "within",
+"s": 555.52,
+"e": 555.8,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "the",
+"s": 555.8,
+"e": 556.36,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "vehicle.",
+"s": 556.36,
+"e": 556.64,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "I",
+"s": 556.76,
+"e": 556.8,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "think",
+"s": 556.8,
+"e": 556.92,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "that",
+"s": 556.92,
+"e": 557.08,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "would",
+"s": 557.08,
+"e": 557.2,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "be",
+"s": 557.2,
+"e": 557.34,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "more",
+"s": 557.34,
+"e": 557.52,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "akin",
+"s": 557.52,
+"e": 557.9,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "to",
+"s": 557.9,
+"e": 558.22,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "what",
+"s": 558.22,
+"e": 558.38,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "you",
+"s": 558.38,
+"e": 558.52,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "see",
+"s": 558.52,
+"e": 558.76,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "with",
+"s": 558.76,
+"e": 558.94,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "the",
+"s": 558.94,
+"e": 559.12,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "political",
+"s": 559.12,
+"e": 559.44,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "sound",
+"s": 559.44,
+"e": 559.78,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "trucks",
+"s": 559.78,
+"e": 560.04,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "or",
+"s": 560.04,
+"e": 560.22,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "even",
+"s": 560.22,
+"e": 560.38,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "with",
+"s": 560.38,
+"e": 560.64,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "your",
+"s": 560.64,
+"e": 561.46,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "business",
+"s": 561.46,
+"e": 562.38,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "exceptions,",
+"s": 562.38,
+"e": 562.92,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "which",
+"s": 562.94,
+"e": 563.24,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "are",
+"s": 563.24,
+"e": 563.5,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "the",
+"s": 563.5,
+"e": 564.16,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "only",
+"s": 564.16,
+"e": 564.32,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "thing",
+"s": 564.32,
+"e": 564.46,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "I",
+"s": 564.46,
+"e": 564.58,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "can",
+"s": 564.58,
+"e": 564.7,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "think",
+"s": 564.7,
+"e": 564.9,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "of",
+"s": 564.9,
+"e": 565.06,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "as",
+"s": 565.06,
+"e": 565.18,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "an",
+"s": 565.18,
+"e": 565.32,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "ice",
+"s": 565.32,
+"e": 565.42,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "cream",
+"s": 565.42,
+"e": 565.64,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "truck,",
+"s": 565.64,
+"e": 566.02,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "that",
+"s": 566.38,
+"e": 566.66,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "there,",
+"s": 566.66,
+"e": 566.98,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "again,",
+"s": 567.1,
+"e": 567.46,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "the",
+"s": 567.66,
+"e": 567.9,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "sound",
+"s": 567.9,
+"e": 568.3,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "is",
+"s": 568.3,
+"e": 568.46,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "projected",
+"s": 568.46,
+"e": 568.86,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "out",
+"s": 568.86,
+"e": 569.22,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "from",
+"s": 569.22,
+"e": 569.58,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "the",
+"s": 569.58,
+"e": 569.84,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "vehicle,",
+"s": 569.84,
+"e": 570.24,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "the",
+"s": 570.6,
+"e": 570.82,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "driver",
+"s": 570.82,
+"e": 571.12,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "in",
+"s": 571.12,
+"e": 571.34,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "that",
+"s": 571.34,
+"e": 571.52,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "vehicle",
+"s": 571.52,
+"e": 571.84,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "isn't",
+"s": 571.84,
+"e": 572.1,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "necessarily",
+"s": 572.1,
+"e": 572.58,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "being",
+"s": 572.58,
+"e": 572.98,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "bombarded",
+"s": 572.98,
+"e": 573.98,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "I",
+"s": 720.38,
+"e": 720.84,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "just,",
+"s": 720.84,
+"e": 721.04,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "I'm",
+"s": 721.04,
+"e": 722.36,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "still",
+"s": 722.36,
+"e": 722.52,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "stuck",
+"s": 722.52,
+"e": 722.9,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "on,",
+"s": 722.9,
+"e": 723.42,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "on,",
+"s": 723.42,
+"e": 723.78,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "if",
+"s": 723.78,
+"e": 724.64,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "a",
+"s": 724.64,
+"e": 724.78,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "compelling",
+"s": 724.78,
+"e": 725.14,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "interest",
+"s": 725.14,
+"e": 725.54,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "is",
+"s": 725.54,
+"e": 726.52,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "public",
+"s": 726.52,
+"e": 726.92,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "safety,",
+"s": 726.92,
+"e": 727.4,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "how",
+"s": 727.4,
+"e": 729.18,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "is",
+"s": 729.18,
+"e": 729.42,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "it",
+"s": 729.42,
+"e": 729.6,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "any",
+"s": 729.6,
+"e": 729.82,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "safer",
+"s": 729.82,
+"e": 730.26,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "for",
+"s": 730.26,
+"e": 731.06,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "the",
+"s": 731.06,
+"e": 731.22,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "noise",
+"s": 731.22,
+"e": 731.48,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "to",
+"s": 731.48,
+"e": 731.68,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "be",
+"s": 731.68,
+"e": 731.84,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "coming",
+"s": 731.84,
+"e": 732.06,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "out",
+"s": 732.06,
+"e": 732.28,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "from",
+"s": 732.28,
+"e": 732.5,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "inside",
+"s": 732.5,
+"e": 732.84,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "the",
+"s": 732.84,
+"e": 733.04,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "car,",
+"s": 733.78,
+"e": 734.26,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "actually",
+"s": 734.26,
+"e": 734.74,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "from",
+"s": 734.74,
+"e": 734.96,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "on",
+"s": 734.96,
+"e": 735.16,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "top",
+"s": 735.16,
+"e": 735.36,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "of",
+"s": 735.36,
+"e": 735.48,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "the",
+"s": 735.48,
+"e": 735.66,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "car,",
+"s": 735.66,
+"e": 736.02,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "than",
+"s": 736.02,
+"e": 736.3,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "it",
+"s": 736.3,
+"e": 736.38,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "will",
+"s": 736.38,
+"e": 736.5,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "be",
+"s": 736.5,
+"e": 736.66,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "from",
+"s": 736.66,
+"e": 736.88,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "coming",
+"s": 736.88,
+"e": 737.16,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "out",
+"s": 737.16,
+"e": 737.34,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "from",
+"s": 737.34,
+"e": 737.5,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "inside",
+"s": 737.5,
+"e": 737.82,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "the",
+"s": 737.82,
+"e": 738.02,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "car?",
+"s": 738.02,
+"e": 738.48,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "It's",
+"s": 738.48,
+"e": 739.34,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "okay",
+"s": 739.34,
+"e": 739.84,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "for",
+"s": 739.84,
+"e": 740.54,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "the",
+"s": 740.54,
+"e": 740.68,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "noise",
+"s": 740.68,
+"e": 740.98,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "to",
+"s": 740.98,
+"e": 741.18,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "be",
+"s": 741.18,
+"e": 741.36,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "emanated",
+"s": 741.36,
+"e": 741.74,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "from",
+"s": 741.74,
+"e": 741.96,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "top",
+"s": 741.96,
+"e": 742.24,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "of",
+"s": 742.24,
+"e": 742.36,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "the",
+"s": 742.36,
+"e": 742.48,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "car",
+"s": 742.48,
+"e": 742.52,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "in",
+"s": 742.48,
+"e": 742.82,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "those",
+"s": 742.82,
+"e": 743.16,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "type",
+"s": 743.16,
+"e": 743.32,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "of",
+"s": 743.32,
+"e": 743.48,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "vehicles,",
+"s": 743.48,
+"e": 743.86,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "but",
+"s": 744.36,
+"e": 744.52,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "it's",
+"s": 744.52,
+"e": 744.64,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "not",
+"s": 744.64,
+"e": 744.82,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "okay",
+"s": 744.82,
+"e": 745.14,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "for",
+"s": 745.14,
+"e": 745.36,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "it",
+"s": 745.36,
+"e": 745.44,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "to",
+"s": 745.44,
+"e": 745.56,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "come",
+"s": 745.56,
+"e": 745.7,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "out",
+"s": 745.7,
+"e": 745.86,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "from",
+"s": 745.86,
+"e": 746.02,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "inside",
+"s": 746.02,
+"e": 746.34,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "the",
+"s": 746.34,
+"e": 746.54,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "car.",
+"s": 746.54,
+"e": 746.72,
+"speaker": "JUSTICE LABARGA"
+},
+{
+"w": "Well,",
+"s": 747.32,
+"e": 747.4,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "I",
+"s": 747.6,
+"e": 747.72,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "think",
+"s": 747.72,
+"e": 747.88,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "if",
+"s": 747.88,
+"e": 748.02,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "we're",
+"s": 748.02,
+"e": 748.2,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "talking",
+"s": 748.2,
+"e": 748.4,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "about",
+"s": 748.4,
+"e": 748.72,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "the",
+"s": 748.72,
+"e": 749.18,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "intrusion",
+"s": 749.18,
+"e": 750.98,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "factor",
+"s": 750.98,
+"e": 751.84,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "more",
+"s": 751.84,
+"e": 752.34,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "broadly,",
+"s": 752.34,
+"e": 752.78,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "I",
+"s": 752.94,
+"e": 753.08,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "would",
+"s": 753.08,
+"e": 753.24,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "agree",
+"s": 753.24,
+"e": 753.46,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "with",
+"s": 753.46,
+"e": 753.66,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "you,",
+"s": 753.66,
+"e": 753.8,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "but",
+"s": 753.96,
+"e": 753.96,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "not",
+"s": 753.96,
+"e": 754.28,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "necessarily",
+"s": 754.28,
+"e": 754.72,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "with",
+"s": 754.72,
+"e": 754.9,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "respect",
+"s": 754.9,
+"e": 755.14,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "to",
+"s": 755.14,
+"e": 755.3,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "the",
+"s": 755.3,
+"e": 755.46,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "safety",
+"s": 755.46,
+"e": 755.74,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "factor.",
+"s": 755.74,
+"e": 756.22,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "And",
+"s": 882.14,
+"e": 882.58,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "they",
+"s": 882.58,
+"e": 883.02,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "exempt",
+"s": 883.02,
+"e": 883.34,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "the",
+"s": 883.34,
+"e": 883.92,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "political",
+"s": 883.92,
+"e": 884.6,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "speech.",
+"s": 884.6,
+"e": 884.94,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "They",
+"s": 885.12,
+"e": 885.18,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "exempt",
+"s": 885.18,
+"e": 885.42,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "the",
+"s": 885.42,
+"e": 885.6,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "ice",
+"s": 885.6,
+"e": 885.76,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "cream",
+"s": 885.76,
+"e": 885.92,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "trucks",
+"s": 885.92,
+"e": 886.2,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "that",
+"s": 886.2,
+"e": 886.38,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "are",
+"s": 886.38,
+"e": 886.44,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "projecting",
+"s": 886.44,
+"e": 886.82,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "noise",
+"s": 886.82,
+"e": 887.16,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "outward.",
+"s": 887.16,
+"e": 887.5,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "So",
+"s": 897.5,
+"e": 897.5,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "the",
+"s": 897.5,
+"e": 897.5,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "presumption",
+"s": 897.5,
+"e": 897.5,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "then",
+"s": 897.5,
+"e": 897.5,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "is",
+"s": 897.5,
+"e": 897.86,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "that...",
+"s": 897.86,
+"e": 898.22,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "If",
+"s": 898.22,
+"e": 898.64,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "noise",
+"s": 898.64,
+"e": 899.8,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "can",
+"s": 899.8,
+"e": 900.1,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "be",
+"s": 900.1,
+"e": 900.28,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "heard",
+"s": 900.28,
+"e": 900.8,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "within",
+"s": 900.8,
+"e": 901.52,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "25",
+"s": 901.52,
+"e": 902.1,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "feet",
+"s": 902.1,
+"e": 902.64,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "of",
+"s": 902.64,
+"e": 903.46,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "the",
+"s": 903.46,
+"e": 904.1,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "car,",
+"s": 904.1,
+"e": 904.58,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "then",
+"s": 904.58,
+"e": 905.1,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "the",
+"s": 905.1,
+"e": 905.32,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "driver",
+"s": 905.32,
+"e": 905.8,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "can't",
+"s": 905.8,
+"e": 906.46,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "hear",
+"s": 906.46,
+"e": 906.62,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "anything.",
+"s": 906.62,
+"e": 907.08,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "Is",
+"s": 907.42,
+"e": 907.44,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "that",
+"s": 907.44,
+"e": 907.86,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "the",
+"s": 907.86,
+"e": 907.98,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "presumption",
+"s": 907.98,
+"e": 908.56,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "that's",
+"s": 908.56,
+"e": 909.56,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "made",
+"s": 909.56,
+"e": 909.78,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "in",
+"s": 909.78,
+"e": 909.96,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "the",
+"s": 909.96,
+"e": 910.12,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "statute?",
+"s": 910.12,
+"e": 910.5,
+"speaker": "JUSTICE QUINCE"
+},
+{
+"w": "That's",
+"s": 911.06,
+"e": 911.68,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "correct.",
+"s": 911.68,
+"e": 912.0,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "The",
+"s": 913.14,
+"e": 913.22,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "legislature",
+"s": 913.22,
+"e": 913.6,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "has",
+"s": 913.6,
+"e": 914.0,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "drawn",
+"s": 914.0,
+"e": 914.2,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "a",
+"s": 914.2,
+"e": 914.36,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "line",
+"s": 914.36,
+"e": 914.46,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "there.",
+"s": 914.46,
+"e": 914.72,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "So",
+"s": 1230.68,
+"e": 1230.68,
+"speaker": "JUDGE"
+},
+{
+"w": "25",
+"s": 1230.68,
+"e": 1231.0,
+"speaker": "JUDGE"
+},
+{
+"w": "feet,",
+"s": 1231.0,
+"e": 1231.26,
+"speaker": "JUDGE"
+},
+{
+"w": "would",
+"s": 1231.36,
+"e": 1231.42,
+"speaker": "JUDGE"
+},
+{
+"w": "you",
+"s": 1231.42,
+"e": 1231.56,
+"speaker": "JUDGE"
+},
+{
+"w": "say",
+"s": 1231.56,
+"e": 1231.76,
+"speaker": "JUDGE"
+},
+{
+"w": "that's",
+"s": 1231.76,
+"e": 1232.06,
+"speaker": "JUDGE"
+},
+{
+"w": "about",
+"s": 1232.06,
+"e": 1232.22,
+"speaker": "JUDGE"
+},
+{
+"w": "as",
+"s": 1232.22,
+"e": 1232.62,
+"speaker": "JUDGE"
+},
+{
+"w": "far",
+"s": 1232.62,
+"e": 1232.88,
+"speaker": "JUDGE"
+},
+{
+"w": "as",
+"s": 1232.88,
+"e": 1233.1,
+"speaker": "JUDGE"
+},
+{
+"w": "you",
+"s": 1233.1,
+"e": 1233.36,
+"speaker": "JUDGE"
+},
+{
+"w": "are",
+"s": 1233.36,
+"e": 1233.52,
+"speaker": "JUDGE"
+},
+{
+"w": "from",
+"s": 1233.52,
+"e": 1233.68,
+"speaker": "JUDGE"
+},
+{
+"w": "me?",
+"s": 1233.68,
+"e": 1233.94,
+"speaker": "JUDGE"
+},
+{
+"w": "Perhaps,",
+"s": 1235.96,
+"e": 1236.36,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "maybe",
+"s": 1236.48,
+"e": 1236.7,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "a",
+"s": 1236.7,
+"e": 1236.82,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "little",
+"s": 1236.82,
+"e": 1236.96,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "further.",
+"s": 1236.96,
+"e": 1237.22,
+"speaker": "MR. OSTERHAUS"
+},
+{
+"w": "Does",
+"s": 1522.02,
+"e": 1522.08,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "the",
+"s": 1522.08,
+"e": 1522.28,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "record",
+"s": 1522.28,
+"e": 1522.42,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "establish",
+"s": 1522.42,
+"e": 1523.06,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "what",
+"s": 1524.0,
+"e": 1524.32,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "you",
+"s": 1524.32,
+"e": 1524.58,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "were",
+"s": 1524.58,
+"e": 1524.72,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "doing?",
+"s": 1524.72,
+"e": 1524.96,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "What",
+"s": 1525.62,
+"e": 1525.62,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1525.62,
+"e": 1525.74,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "was",
+"s": 1525.74,
+"e": 1525.9,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "doing?",
+"s": 1525.9,
+"e": 1526.2,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I'll",
+"s": 1526.72,
+"e": 1526.86,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "be",
+"s": 1526.86,
+"e": 1526.92,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "happy",
+"s": 1526.92,
+"e": 1527.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "to",
+"s": 1527.14,
+"e": 1527.3,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "tell",
+"s": 1527.3,
+"e": 1527.46,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "you",
+"s": 1527.46,
+"e": 1527.56,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "what",
+"s": 1527.56,
+"e": 1527.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1527.7,
+"e": 1527.78,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "was",
+"s": 1527.78,
+"e": 1527.94,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "doing.",
+"s": 1527.94,
+"e": 1528.08,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Playing",
+"s": 1528.5,
+"e": 1528.84,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 1528.84,
+"e": 1530.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "song.",
+"s": 1530.0,
+"e": 1530.4,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Just",
+"s": 1531.62,
+"e": 1531.8,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "playing",
+"s": 1531.8,
+"e": 1532.12,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "a",
+"s": 1532.12,
+"e": 1532.3,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "song",
+"s": 1532.3,
+"e": 1532.46,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "on",
+"s": 1532.46,
+"e": 1532.64,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "your",
+"s": 1532.64,
+"e": 1532.76,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "radio?",
+"s": 1532.76,
+"e": 1532.98,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "Playing",
+"s": 1533.22,
+"e": 1533.22,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 1533.22,
+"e": 1533.38,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "song",
+"s": 1533.38,
+"e": 1533.52,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "on",
+"s": 1533.52,
+"e": 1533.68,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "my",
+"s": 1533.68,
+"e": 1533.78,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "radio",
+"s": 1533.78,
+"e": 1534.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "on",
+"s": 1534.0,
+"e": 1534.22,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "22nd",
+"s": 1534.22,
+"e": 1534.82,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Avenue",
+"s": 1534.82,
+"e": 1534.92,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "North",
+"s": 1534.92,
+"e": 1535.18,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "in",
+"s": 1535.18,
+"e": 1535.42,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "St.",
+"s": 1535.42,
+"e": 1535.6,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Petersburg.",
+"s": 1535.72,
+"e": 1536.02,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Playing",
+"s": 1536.46,
+"e": 1536.52,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 1536.52,
+"e": 1536.74,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "song",
+"s": 1536.74,
+"e": 1536.98,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "on",
+"s": 1536.98,
+"e": 1537.12,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "my",
+"s": 1537.12,
+"e": 1537.3,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "radio.",
+"s": 1537.3,
+"e": 1537.66,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Could",
+"s": 1541.02,
+"e": 1541.42,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "you",
+"s": 1541.42,
+"e": 1541.62,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "hear",
+"s": 1541.62,
+"e": 1541.9,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "what",
+"s": 1541.9,
+"e": 1542.22,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "was",
+"s": 1542.22,
+"e": 1542.32,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "going...",
+"s": 1542.32,
+"e": 1542.46,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "Could",
+"s": 1543.18,
+"e": 1543.3,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "you",
+"s": 1543.3,
+"e": 1543.48,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "hear",
+"s": 1543.48,
+"e": 1543.68,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "what",
+"s": 1543.68,
+"e": 1543.82,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "was",
+"s": 1543.82,
+"e": 1543.98,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "going...",
+"s": 1543.98,
+"e": 1544.42,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "Did",
+"s": 1544.42,
+"e": 1544.5,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "you",
+"s": 1544.5,
+"e": 1544.64,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "hear",
+"s": 1544.64,
+"e": 1544.8,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "him",
+"s": 1544.8,
+"e": 1544.9,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "pull",
+"s": 1544.9,
+"e": 1545.08,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "you",
+"s": 1545.08,
+"e": 1545.22,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "over?",
+"s": 1545.22,
+"e": 1545.46,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "Did",
+"s": 1545.98,
+"e": 1546.12,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1546.12,
+"e": 1546.26,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "hear",
+"s": 1546.26,
+"e": 1546.4,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "him",
+"s": 1546.4,
+"e": 1546.62,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "pull",
+"s": 1546.62,
+"e": 1546.74,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "me",
+"s": 1546.74,
+"e": 1546.78,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "over?",
+"s": 1546.74,
+"e": 1546.74,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Sure.",
+"s": 1546.84,
+"e": 1547.24,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Yes.",
+"s": 1547.46,
+"e": 1547.58,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Excellent",
+"s": 1547.84,
+"e": 1548.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "point.",
+"s": 1548.14,
+"e": 1548.44,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Yes,",
+"s": 1548.56,
+"e": 1548.68,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1548.68,
+"e": 1548.88,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "did.",
+"s": 1548.88,
+"e": 1549.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Amazingly",
+"s": 1549.76,
+"e": 1550.16,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "enough,",
+"s": 1550.16,
+"e": 1550.38,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1550.38,
+"e": 1550.64,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "did.",
+"s": 1550.64,
+"e": 1550.9,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1551.58,
+"e": 1551.8,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "did",
+"s": 1551.8,
+"e": 1552.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "hear",
+"s": 1552.0,
+"e": 1552.18,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "him",
+"s": 1552.18,
+"e": 1552.32,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "pulling",
+"s": 1552.32,
+"e": 1552.56,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "me",
+"s": 1552.56,
+"e": 1552.56,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "over.",
+"s": 1552.56,
+"e": 1552.56,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Was",
+"s": 1552.56,
+"e": 1552.76,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "it",
+"s": 1552.76,
+"e": 1552.88,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "a",
+"s": 1552.88,
+"e": 1553.04,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "siren?",
+"s": 1553.04,
+"e": 1553.32,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "Ah,",
+"s": 1554.04,
+"e": 1554.3,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "he",
+"s": 1554.48,
+"e": 1554.68,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "threw",
+"s": 1554.68,
+"e": 1554.86,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "out",
+"s": 1554.86,
+"e": 1554.96,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 1554.96,
+"e": 1555.08,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "light",
+"s": 1555.08,
+"e": 1555.24,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 1555.24,
+"e": 1555.44,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 1555.44,
+"e": 1555.58,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "siren.",
+"s": 1555.58,
+"e": 1555.9,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Did",
+"s": 1556.28,
+"e": 1556.36,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "what?",
+"s": 1556.36,
+"e": 1556.58,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "He",
+"s": 1556.58,
+"e": 1556.8,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "threw",
+"s": 1556.8,
+"e": 1557.36,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "on",
+"s": 1557.36,
+"e": 1557.54,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "the",
+"s": 1557.54,
+"e": 1557.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "lights",
+"s": 1557.7,
+"e": 1557.92,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 1557.92,
+"e": 1558.2,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 1558.2,
+"e": 1558.38,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "siren.",
+"s": 1558.38,
+"e": 1558.66,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1559.1,
+"e": 1559.5,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "was",
+"s": 1559.5,
+"e": 1559.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "stopped",
+"s": 1559.7,
+"e": 1560.3,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "just",
+"s": 1560.3,
+"e": 1561.16,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "for",
+"s": 1561.16,
+"e": 1561.38,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 1561.38,
+"e": 1561.56,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "couple",
+"s": 1561.56,
+"e": 1561.74,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "of",
+"s": 1561.74,
+"e": 1561.96,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "seconds",
+"s": 1561.96,
+"e": 1562.2,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "while",
+"s": 1562.2,
+"e": 1562.4,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "somebody",
+"s": 1562.4,
+"e": 1562.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "crossed",
+"s": 1562.7,
+"e": 1562.96,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "the",
+"s": 1562.96,
+"e": 1563.24,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "street,",
+"s": 1563.24,
+"e": 1563.44,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 1563.62,
+"e": 1563.84,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "then",
+"s": 1563.84,
+"e": 1563.98,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1563.98,
+"e": 1564.1,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "proceeded.",
+"s": 1564.1,
+"e": 1564.58,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "And",
+"s": 1565.48,
+"e": 1565.6,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "then",
+"s": 1565.6,
+"e": 1565.74,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "all",
+"s": 1565.74,
+"e": 1565.92,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "of",
+"s": 1565.92,
+"e": 1566.04,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 1566.04,
+"e": 1566.18,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "sudden",
+"s": 1566.18,
+"e": 1566.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "behind",
+"s": 1566.34,
+"e": 1566.68,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "me,",
+"s": 1566.68,
+"e": 1567.04,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "the",
+"s": 1567.66,
+"e": 1567.82,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "lights",
+"s": 1567.82,
+"e": 1567.98,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "go",
+"s": 1567.98,
+"e": 1568.18,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "on,",
+"s": 1568.18,
+"e": 1568.28,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "the",
+"s": 1568.32,
+"e": 1568.4,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "siren",
+"s": 1568.4,
+"e": 1568.62,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "goes",
+"s": 1568.62,
+"e": 1568.86,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "on.",
+"s": 1568.86,
+"e": 1569.08,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "What",
+"s": 1570.14,
+"e": 1570.54,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "is",
+"s": 1570.54,
+"e": 1570.72,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "this?",
+"s": 1570.72,
+"e": 1571.04,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1571.46,
+"e": 1571.6,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "pull",
+"s": 1571.6,
+"e": 1571.78,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "over,",
+"s": 1571.78,
+"e": 1572.12,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 1572.5,
+"e": 1572.82,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "here",
+"s": 1572.82,
+"e": 1573.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "he",
+"s": 1573.0,
+"e": 1573.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "is.",
+"s": 1573.14,
+"e": 1573.44,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "And",
+"s": 1573.66,
+"e": 1573.66,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1573.66,
+"e": 1574.04,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "go,",
+"s": 1574.04,
+"e": 1574.2,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "what",
+"s": 1574.3,
+"e": 1574.44,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "did",
+"s": 1574.44,
+"e": 1574.54,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1574.54,
+"e": 1574.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "do?",
+"s": 1574.7,
+"e": 1574.94,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "He",
+"s": 1575.62,
+"e": 1575.62,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "says,",
+"s": 1575.62,
+"e": 1575.74,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "your",
+"s": 1575.92,
+"e": 1576.02,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "radio's",
+"s": 1576.02,
+"e": 1576.92,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "too",
+"s": 1576.92,
+"e": 1577.04,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "loud,",
+"s": 1577.04,
+"e": 1577.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 1577.34,
+"e": 1577.5,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "you're",
+"s": 1577.5,
+"e": 1577.68,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "in",
+"s": 1577.68,
+"e": 1577.78,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "violation",
+"s": 1577.78,
+"e": 1578.02,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "of",
+"s": 1578.02,
+"e": 1578.2,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "316.3045.",
+"s": 1578.2,
+"e": 1580.04,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "What?",
+"s": 1580.04,
+"e": 1580.44,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Well,",
+"s": 1582.12,
+"e": 1582.32,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "your",
+"s": 1582.32,
+"e": 1582.44,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "radio's",
+"s": 1582.44,
+"e": 1582.78,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "too",
+"s": 1582.78,
+"e": 1582.92,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "loud.",
+"s": 1582.92,
+"e": 1583.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "There's",
+"s": 1583.28,
+"e": 1583.6,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 1583.6,
+"e": 1583.74,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "statute",
+"s": 1583.74,
+"e": 1584.08,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "on",
+"s": 1584.08,
+"e": 1584.28,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "it",
+"s": 1584.28,
+"e": 1584.4,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "or",
+"s": 1584.4,
+"e": 1584.46,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "whatever.",
+"s": 1584.46,
+"e": 1584.64,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "So",
+"s": 1584.74,
+"e": 1584.92,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "that",
+"s": 1584.92,
+"e": 1585.64,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "was",
+"s": 1585.64,
+"e": 1585.82,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "it.",
+"s": 1585.82,
+"e": 1585.98,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Pulled",
+"s": 1585.98,
+"e": 1586.26,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "me",
+"s": 1586.26,
+"e": 1586.42,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "over,",
+"s": 1586.42,
+"e": 1586.64,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 1586.64,
+"e": 1586.78,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1586.78,
+"e": 1586.88,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "said,",
+"s": 1586.88,
+"e": 1587.04,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "you've",
+"s": 1587.04,
+"e": 1587.32,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "got",
+"s": 1587.32,
+"e": 1587.42,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "to",
+"s": 1587.42,
+"e": 1587.58,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "be",
+"s": 1587.58,
+"e": 1587.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "kidding",
+"s": 1587.7,
+"e": 1587.92,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "me.",
+"s": 1587.92,
+"e": 1588.38,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "And",
+"s": 1588.38,
+"e": 1589.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "no,",
+"s": 1589.14,
+"e": 1589.56,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I'm",
+"s": 1589.56,
+"e": 1589.82,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "not.",
+"s": 1589.82,
+"e": 1589.98,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "And",
+"s": 1589.98,
+"e": 1590.314,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "license",
+"s": 1590.314,
+"e": 1590.648,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 1590.648,
+"e": 1590.982,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "registration,",
+"s": 1590.982,
+"e": 1591.316,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 1591.316,
+"e": 1591.65,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "there",
+"s": 1591.65,
+"e": 1591.984,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "it",
+"s": 1591.984,
+"e": 1592.319,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "was,",
+"s": 1592.319,
+"e": 1592.653,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "from",
+"s": 1592.653,
+"e": 1592.987,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "there,",
+"s": 1592.987,
+"e": 1593.321,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "four",
+"s": 1593.321,
+"e": 1593.655,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 1593.655,
+"e": 1593.989,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 1593.989,
+"e": 1594.323,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "half",
+"s": 1594.323,
+"e": 1594.657,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "years",
+"s": 1594.657,
+"e": 1594.991,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "ago,",
+"s": 1594.991,
+"e": 1595.325,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 1595.325,
+"e": 1595.659,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "here",
+"s": 1595.659,
+"e": 1595.993,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1595.993,
+"e": 1596.327,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "am",
+"s": 1596.327,
+"e": 1596.661,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "today,",
+"s": 1596.661,
+"e": 1596.996,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "four",
+"s": 1596.996,
+"e": 1597.33,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 1597.33,
+"e": 1597.664,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 1597.664,
+"e": 1597.998,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "half",
+"s": 1597.998,
+"e": 1598.332,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "years",
+"s": 1598.332,
+"e": 1598.666,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "later.",
+"s": 1598.666,
+"e": 1599.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "for",
+"s": 1692.14,
+"e": 1692.38,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "four",
+"s": 1692.38,
+"e": 1692.58,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "and",
+"s": 1692.58,
+"e": 1692.72,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "a",
+"s": 1692.72,
+"e": 1692.82,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "half",
+"s": 1692.82,
+"e": 1692.9,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "years.",
+"s": 1692.9,
+"e": 1693.18,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "Have",
+"s": 1693.18,
+"e": 1693.38,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "you",
+"s": 1693.38,
+"e": 1693.52,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "now",
+"s": 1693.52,
+"e": 1693.72,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "lowered",
+"s": 1693.72,
+"e": 1694.02,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "your",
+"s": 1694.02,
+"e": 1694.2,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "radio?",
+"s": 1694.2,
+"e": 1694.54,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "I",
+"s": 1694.54,
+"e": 1694.94,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "mean,",
+"s": 1694.94,
+"e": 1695.08,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "do",
+"s": 1695.08,
+"e": 1695.26,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "you",
+"s": 1695.26,
+"e": 1695.46,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "understand",
+"s": 1695.46,
+"e": 1695.94,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "that",
+"s": 1695.94,
+"e": 1696.62,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "radios",
+"s": 1696.62,
+"e": 1697.34,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "can",
+"s": 1697.34,
+"e": 1697.76,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "be",
+"s": 1697.76,
+"e": 1697.98,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "loud",
+"s": 1697.98,
+"e": 1698.22,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "enough",
+"s": 1698.22,
+"e": 1698.56,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "to",
+"s": 1698.56,
+"e": 1698.8,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "be",
+"s": 1698.8,
+"e": 1699.0,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "heard",
+"s": 1699.0,
+"e": 1699.46,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "three",
+"s": 1699.46,
+"e": 1700.22,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "car",
+"s": 1700.22,
+"e": 1700.5,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "lengths",
+"s": 1700.5,
+"e": 1700.76,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "away?",
+"s": 1700.76,
+"e": 1701.14,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "Well,",
+"s": 1701.14,
+"e": 1702.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "have",
+"s": 1702.48,
+"e": 1702.84,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 1702.84,
+"e": 1703.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "lowered",
+"s": 1703.0,
+"e": 1703.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "it",
+"s": 1703.34,
+"e": 1703.56,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "in",
+"s": 1703.56,
+"e": 1703.94,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "the",
+"s": 1703.94,
+"e": 1704.08,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "four",
+"s": 1704.08,
+"e": 1704.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 1704.34,
+"e": 1704.46,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 1704.46,
+"e": 1704.58,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "half",
+"s": 1704.58,
+"e": 1704.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "years?",
+"s": 1704.7,
+"e": 1705.06,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "No,",
+"s": 1705.06,
+"e": 1705.48,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "because",
+"s": 1705.48,
+"e": 1705.98,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I'm",
+"s": 1705.98,
+"e": 1706.28,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "in",
+"s": 1706.28,
+"e": 1706.44,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Pinellas",
+"s": 1706.44,
+"e": 1706.86,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "County,",
+"s": 1706.86,
+"e": 1707.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 1707.14,
+"e": 1707.36,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "now",
+"s": 1707.36,
+"e": 1707.6,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "in",
+"s": 1707.6,
+"e": 1707.88,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "that",
+"s": 1707.88,
+"e": 1708.08,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "second",
+"s": 1708.08,
+"e": 1708.46,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "DCA",
+"s": 1708.46,
+"e": 1709.16,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "that",
+"s": 1709.16,
+"e": 1709.4,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "statute",
+"s": 1709.4,
+"e": 1709.82,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "is",
+"s": 1709.82,
+"e": 1710.06,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "illegal.",
+"s": 1710.06,
+"e": 1710.1,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Am",
+"s": 2054.6,
+"e": 2055.08,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2055.08,
+"e": 2055.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "at",
+"s": 2055.14,
+"e": 2055.3,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "25",
+"s": 2055.3,
+"e": 2055.62,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "feet",
+"s": 2055.62,
+"e": 2055.98,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "from",
+"s": 2055.98,
+"e": 2056.46,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Justice",
+"s": 2056.46,
+"e": 2056.78,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Labarga",
+"s": 2056.78,
+"e": 2057.16,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "now?",
+"s": 2057.16,
+"e": 2057.46,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Can",
+"s": 2058.34,
+"e": 2058.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "you",
+"s": 2058.34,
+"e": 2058.48,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "hear",
+"s": 2058.48,
+"e": 2058.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "me?",
+"s": 2058.7,
+"e": 2059.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Can",
+"s": 2061.12,
+"e": 2061.12,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "you",
+"s": 2061.12,
+"e": 2061.38,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "all",
+"s": 2061.38,
+"e": 2061.56,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "hear",
+"s": 2061.56,
+"e": 2061.76,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "me",
+"s": 2061.76,
+"e": 2061.96,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "from",
+"s": 2061.96,
+"e": 2062.12,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "here?",
+"s": 2062.12,
+"e": 2062.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "This",
+"s": 2062.52,
+"e": 2063.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "is",
+"s": 2063.0,
+"e": 2063.12,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 2063.12,
+"e": 2063.28,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "conversational",
+"s": 2063.28,
+"e": 2063.96,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "tone.",
+"s": 2063.96,
+"e": 2064.26,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I'm",
+"s": 2064.5,
+"e": 2064.68,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "going",
+"s": 2064.68,
+"e": 2064.76,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "to",
+"s": 2064.76,
+"e": 2064.84,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "get",
+"s": 2064.84,
+"e": 2064.92,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "pulled",
+"s": 2064.92,
+"e": 2065.24,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "over",
+"s": 2065.24,
+"e": 2065.52,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "for",
+"s": 2065.52,
+"e": 2065.82,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "this.",
+"s": 2065.82,
+"e": 2066.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I'm",
+"s": 2067.14,
+"e": 2067.26,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "going",
+"s": 2067.26,
+"e": 2067.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "to",
+"s": 2067.34,
+"e": 2067.4,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "get",
+"s": 2067.4,
+"e": 2067.52,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "pulled",
+"s": 2067.52,
+"e": 2067.76,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "over",
+"s": 2067.76,
+"e": 2068.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "for",
+"s": 2068.0,
+"e": 2068.2,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "this.",
+"s": 2068.2,
+"e": 2068.52,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "In",
+"s": 2069.66,
+"e": 2070.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Sarasota,",
+"s": 2070.14,
+"e": 2070.62,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "they",
+"s": 2070.62,
+"e": 2070.82,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "were",
+"s": 2070.82,
+"e": 2070.92,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "pulling",
+"s": 2070.92,
+"e": 2071.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "people",
+"s": 2071.14,
+"e": 2071.42,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "over",
+"s": 2071.42,
+"e": 2071.76,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 2071.76,
+"e": 2072.04,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "impounding",
+"s": 2072.04,
+"e": 2073.06,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "cars",
+"s": 2073.06,
+"e": 2073.52,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "on",
+"s": 2073.52,
+"e": 2073.8,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 2073.8,
+"e": 2073.96,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "first",
+"s": 2073.96,
+"e": 2074.08,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "offense",
+"s": 2074.08,
+"e": 2074.48,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "for",
+"s": 2074.48,
+"e": 2076.28,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "that.",
+"s": 2076.28,
+"e": 2076.52,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "If",
+"s": 2077.48,
+"e": 2077.62,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "you",
+"s": 2077.62,
+"e": 2077.78,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "can",
+"s": 2077.78,
+"e": 2078.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "hear",
+"s": 2078.0,
+"e": 2078.24,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "me,",
+"s": 2078.24,
+"e": 2078.46,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "am",
+"s": 2078.62,
+"e": 2078.84,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2078.84,
+"e": 2079.02,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "plainly",
+"s": 2079.02,
+"e": 2079.36,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "audible",
+"s": 2079.36,
+"e": 2079.68,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "now?",
+"s": 2079.68,
+"e": 2079.96,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I've",
+"s": 2080.92,
+"e": 2081.32,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "been",
+"s": 2081.32,
+"e": 2081.4,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "given",
+"s": 2081.4,
+"e": 2081.56,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 2081.56,
+"e": 2081.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "ticket,",
+"s": 2081.7,
+"e": 2081.96,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I'm",
+"s": 2082.1,
+"e": 2082.24,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "driving",
+"s": 2082.24,
+"e": 2082.52,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "down",
+"s": 2082.52,
+"e": 2082.84,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "on",
+"s": 2082.84,
+"e": 2083.12,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 2083.12,
+"e": 2083.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "spring",
+"s": 2083.14,
+"e": 2083.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "day",
+"s": 2083.34,
+"e": 2083.54,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "with",
+"s": 2083.54,
+"e": 2083.64,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "my",
+"s": 2083.64,
+"e": 2083.8,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "windows,",
+"s": 2083.8,
+"e": 2084.1,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I'm",
+"s": 2085.02,
+"e": 2085.46,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "at",
+"s": 2085.46,
+"e": 2085.6,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "this",
+"s": 2085.6,
+"e": 2085.78,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "level.",
+"s": 2085.78,
+"e": 2086.08,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "That's",
+"s": 2088.94,
+"e": 2089.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "what",
+"s": 2089.34,
+"e": 2089.46,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "they're",
+"s": 2089.46,
+"e": 2089.64,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "doing.",
+"s": 2089.64,
+"e": 2089.84,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "That's",
+"s": 2090.58,
+"e": 2090.98,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "why",
+"s": 2090.98,
+"e": 2091.16,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I'm",
+"s": 2091.16,
+"e": 2091.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "here.",
+"s": 2091.34,
+"e": 2091.56,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Why",
+"s": 2245.88,
+"e": 2246.32,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "is",
+"s": 2246.32,
+"e": 2246.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "it",
+"s": 2246.7,
+"e": 2247.08,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "that",
+"s": 2247.08,
+"e": 2247.78,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "if",
+"s": 2247.78,
+"e": 2248.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I'm",
+"s": 2248.34,
+"e": 2248.56,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "running",
+"s": 2248.56,
+"e": 2248.72,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "for",
+"s": 2248.72,
+"e": 2249.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "office,",
+"s": 2249.0,
+"e": 2249.32,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2249.32,
+"e": 2249.6,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "can",
+"s": 2249.6,
+"e": 2249.78,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "be",
+"s": 2249.78,
+"e": 2249.9,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "in",
+"s": 2249.9,
+"e": 2250.02,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "the",
+"s": 2250.02,
+"e": 2250.16,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "sound",
+"s": 2250.16,
+"e": 2250.38,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "truck",
+"s": 2250.38,
+"e": 2250.66,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 2250.66,
+"e": 2251.06,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "get",
+"s": 2251.06,
+"e": 2251.56,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "on",
+"s": 2251.56,
+"e": 2251.76,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "there",
+"s": 2251.76,
+"e": 2251.96,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 2251.96,
+"e": 2252.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "as",
+"s": 2252.34,
+"e": 2252.76,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "loudly",
+"s": 2252.76,
+"e": 2253.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "as",
+"s": 2253.14,
+"e": 2253.38,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2253.38,
+"e": 2253.52,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "want",
+"s": 2253.52,
+"e": 2253.68,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "to",
+"s": 2253.68,
+"e": 2253.8,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "say,",
+"s": 2253.8,
+"e": 2253.92,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "vote",
+"s": 2253.94,
+"e": 2254.16,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "for,",
+"s": 2254.16,
+"e": 2254.38,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "vote",
+"s": 2254.38,
+"e": 2254.74,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "for",
+"s": 2254.74,
+"e": 2255.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "honest",
+"s": 2255.0,
+"e": 2255.3,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Rich",
+"s": 2255.3,
+"e": 2255.54,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Catalano",
+"s": 2255.54,
+"e": 2256.02,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "for",
+"s": 2256.02,
+"e": 2256.22,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "mayor.",
+"s": 2256.22,
+"e": 2256.5,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "And",
+"s": 2257.62,
+"e": 2258.1,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2258.1,
+"e": 2258.22,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "can",
+"s": 2258.22,
+"e": 2258.42,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "do",
+"s": 2258.42,
+"e": 2258.58,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "that.",
+"s": 2258.58,
+"e": 2258.88,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "And",
+"s": 2258.88,
+"e": 2259.16,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "they",
+"s": 2259.16,
+"e": 2259.32,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "can't",
+"s": 2259.32,
+"e": 2259.64,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "touch",
+"s": 2259.64,
+"e": 2259.84,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "me",
+"s": 2259.84,
+"e": 2260.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "for",
+"s": 2260.0,
+"e": 2260.18,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "that",
+"s": 2260.18,
+"e": 2260.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "under",
+"s": 2260.34,
+"e": 2260.58,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "this",
+"s": 2260.58,
+"e": 2260.82,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "statute.",
+"s": 2260.82,
+"e": 2261.32,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "But",
+"s": 2261.34,
+"e": 2261.82,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "if",
+"s": 2261.82,
+"e": 2262.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2262.0,
+"e": 2262.18,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "play",
+"s": 2262.18,
+"e": 2262.58,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Led",
+"s": 2262.58,
+"e": 2263.42,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Zeppelin,",
+"s": 2263.42,
+"e": 2263.72,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Houses",
+"s": 2263.72,
+"e": 2264.06,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "of",
+"s": 2264.06,
+"e": 2264.3,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "the",
+"s": 2264.3,
+"e": 2264.44,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Holy...",
+"s": 2264.44,
+"e": 2264.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "or",
+"s": 2264.74,
+"e": 2264.92,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "if",
+"s": 2264.92,
+"e": 2265.06,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2265.06,
+"e": 2265.2,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "do",
+"s": 2265.2,
+"e": 2265.36,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "anything",
+"s": 2265.36,
+"e": 2265.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "like",
+"s": 2265.7,
+"e": 2265.94,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "that,",
+"s": 2265.94,
+"e": 2266.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "or",
+"s": 2266.14,
+"e": 2266.22,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "if",
+"s": 2266.22,
+"e": 2266.32,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2266.32,
+"e": 2266.42,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "make",
+"s": 2266.42,
+"e": 2266.6,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 2266.6,
+"e": 2266.76,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "religious",
+"s": 2266.76,
+"e": 2267.14,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "speech...",
+"s": 2267.14,
+"e": 2267.68,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2269.14,
+"e": 2270.3,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "get",
+"s": 2270.3,
+"e": 2270.46,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 2270.46,
+"e": 2270.62,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "ticket.",
+"s": 2270.62,
+"e": 2270.88,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "And",
+"s": 2271.06,
+"e": 2271.54,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "not",
+"s": 2271.54,
+"e": 2271.76,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "only",
+"s": 2271.76,
+"e": 2272.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "that,",
+"s": 2272.0,
+"e": 2272.3,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "at",
+"s": 2272.42,
+"e": 2272.66,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "25",
+"s": 2272.66,
+"e": 2273.2,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "feet,",
+"s": 2273.2,
+"e": 2273.44,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "if",
+"s": 2273.6,
+"e": 2273.6,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I'm",
+"s": 2273.6,
+"e": 2273.9,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "plainly",
+"s": 2273.9,
+"e": 2274.3,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "audible",
+"s": 2274.3,
+"e": 2274.76,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "at",
+"s": 2274.76,
+"e": 2275.4,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "25",
+"s": 2275.4,
+"e": 2275.84,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "feet,",
+"s": 2275.84,
+"e": 2276.12,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2276.12,
+"e": 2276.36,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "get",
+"s": 2276.36,
+"e": 2276.58,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 2276.58,
+"e": 2276.8,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "ticket.",
+"s": 2276.8,
+"e": 2277.12,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "And",
+"s": 2703.36,
+"e": 2703.44,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "as",
+"s": 2703.44,
+"e": 2703.9,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "you",
+"s": 2703.9,
+"e": 2704.06,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "said",
+"s": 2704.06,
+"e": 2704.24,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "before,",
+"s": 2704.24,
+"e": 2704.6,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2704.76,
+"e": 2705.02,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "heard",
+"s": 2705.02,
+"e": 2705.26,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "the,",
+"s": 2705.26,
+"e": 2705.42,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "when",
+"s": 2705.42,
+"e": 2705.54,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "they",
+"s": 2705.54,
+"e": 2705.66,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "pulled",
+"s": 2705.66,
+"e": 2705.86,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "me",
+"s": 2705.86,
+"e": 2706.04,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "over,",
+"s": 2706.04,
+"e": 2706.32,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "my",
+"s": 2706.32,
+"e": 2706.45,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "win-",
+"s": 2706.45,
+"e": 2706.58,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 2706.58,
+"e": 2706.98,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "for",
+"s": 2706.98,
+"e": 2707.02,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "it's",
+"s": 2706.98,
+"e": 2708.04,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "the,",
+"s": 2707.02,
+"e": 2707.06,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "not",
+"s": 2708.04,
+"e": 2708.24,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "in",
+"s": 2708.24,
+"e": 2708.38,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "the",
+"s": 2708.38,
+"e": 2708.5,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "record.",
+"s": 2708.5,
+"e": 2708.72,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "But",
+"s": 2708.72,
+"e": 2708.96,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "my",
+"s": 2708.96,
+"e": 2709.18,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "windows",
+"s": 2709.18,
+"e": 2709.48,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "were",
+"s": 2709.48,
+"e": 2709.66,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "up.",
+"s": 2709.66,
+"e": 2709.96,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "They",
+"s": 2710.74,
+"e": 2711.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "were",
+"s": 2711.0,
+"e": 2711.1,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "up",
+"s": 2711.1,
+"e": 2711.22,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "at",
+"s": 2711.22,
+"e": 2711.36,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "the",
+"s": 2711.36,
+"e": 2711.46,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "time,",
+"s": 2711.46,
+"e": 2711.66,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 2711.68,
+"e": 2711.74,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2711.74,
+"e": 2711.84,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "still",
+"s": 2711.84,
+"e": 2712.04,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "got",
+"s": 2712.04,
+"e": 2712.2,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "pulled",
+"s": 2712.2,
+"e": 2712.42,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "over.",
+"s": 2712.42,
+"e": 2712.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Yes,",
+"s": 2712.94,
+"e": 2713.22,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2713.26,
+"e": 2713.4,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "have",
+"s": 2713.4,
+"e": 2713.66,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "a",
+"s": 2713.66,
+"e": 2714.24,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "subwoofer",
+"s": 2714.24,
+"e": 2714.6,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "in",
+"s": 2714.6,
+"e": 2714.88,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "the",
+"s": 2714.88,
+"e": 2715.02,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "trunk,",
+"s": 2715.02,
+"e": 2715.32,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "and",
+"s": 2715.56,
+"e": 2715.74,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "maybe",
+"s": 2715.74,
+"e": 2715.92,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "that's",
+"s": 2715.92,
+"e": 2716.22,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "what",
+"s": 2716.22,
+"e": 2716.32,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "he",
+"s": 2716.32,
+"e": 2716.44,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "heard.",
+"s": 2716.44,
+"e": 2716.68,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "Ah.",
+"s": 2717.74,
+"e": 2718.0,
+"speaker": "JUDGE"
+},
+{
+"w": "Ah.",
+"s": 2718.26,
+"e": 2718.54,
+"speaker": "JUDGE"
+},
+{
+"w": "There",
+"s": 2718.8,
+"e": 2718.94,
+"speaker": "JUDGE"
+},
+{
+"w": "it",
+"s": 2718.94,
+"e": 2719.18,
+"speaker": "JUDGE"
+},
+{
+"w": "is.",
+"s": 2719.18,
+"e": 2719.38,
+"speaker": "JUDGE"
+},
+{
+"w": "The",
+"s": 2720.02,
+"e": 2720.22,
+"speaker": "JUDGE"
+},
+{
+"w": "truth",
+"s": 2720.22,
+"e": 2720.52,
+"speaker": "JUDGE"
+},
+{
+"w": "shall",
+"s": 2720.52,
+"e": 2720.92,
+"speaker": "JUDGE"
+},
+{
+"w": "prevail.",
+"s": 2720.92,
+"e": 2721.44,
+"speaker": "JUDGE"
+},
+{
+"w": "(Laughter.)",
+"s": 2721.55,
+"e": 2723.4,
+"speaker": "JUDGE"
+},
+{
+"w": "It's",
+"s": 2723.62,
+"e": 2724.1,
+"speaker": "JUDGE"
+},
+{
+"w": "lucky",
+"s": 2724.1,
+"e": 2724.1,
+"speaker": "JUDGE"
+},
+{
+"w": "that's",
+"s": 2724.1,
+"e": 2725.32,
+"speaker": "JUDGE"
+},
+{
+"w": "all",
+"s": 2725.32,
+"e": 2725.44,
+"speaker": "JUDGE"
+},
+{
+"w": "you",
+"s": 2725.44,
+"e": 2725.58,
+"speaker": "JUDGE"
+},
+{
+"w": "have",
+"s": 2725.58,
+"e": 2725.78,
+"speaker": "JUDGE"
+},
+{
+"w": "in",
+"s": 2725.78,
+"e": 2725.92,
+"speaker": "JUDGE"
+},
+{
+"w": "your",
+"s": 2725.92,
+"e": 2726.0,
+"speaker": "JUDGE"
+},
+{
+"w": "trunk.",
+"s": 2726.0,
+"e": 2726.22,
+"speaker": "JUDGE"
+},
+{
+"w": "(Laughter.)",
+"s": 2726.4,
+"e": 2728.4,
+"speaker": "JUDGE"
+},
+{
+"w": "That's",
+"s": 2734.32,
+"e": 2734.76,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "just",
+"s": 2734.76,
+"e": 2734.88,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "my",
+"s": 2734.88,
+"e": 2735.1,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "subwoofer.",
+"s": 2735.1,
+"e": 2735.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "It's",
+"s": 2736.92,
+"e": 2737.32,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "just",
+"s": 2737.32,
+"e": 2737.5,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "my",
+"s": 2737.5,
+"e": 2737.7,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "sub,",
+"s": 2737.7,
+"e": 2737.96,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I'm",
+"s": 2738.04,
+"e": 2738.18,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "sorry.",
+"s": 2738.18,
+"e": 2738.34,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "But",
+"s": 2740.9,
+"e": 2741.38,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "in",
+"s": 2741.38,
+"e": 2741.86,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "summation,",
+"s": 2741.86,
+"e": 2742.3,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "I",
+"s": 2742.48,
+"e": 2742.48,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "see",
+"s": 2742.48,
+"e": 2742.62,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "30",
+"s": 2742.62,
+"e": 2742.96,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "seconds",
+"s": 2742.96,
+"e": 2743.36,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "remaining.",
+"s": 2743.36,
+"e": 2744.0,
+"speaker": "MR. CATALANO"
+},
+{
+"w": "No,",
+"s": 2744.18,
+"e": 2744.34,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "actually",
+"s": 2745.2,
+"e": 2745.2,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "you're",
+"s": 2745.2,
+"e": 2745.46,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "30",
+"s": 2745.46,
+"e": 2745.7,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "seconds",
+"s": 2745.7,
+"e": 2745.98,
+"speaker": "JUSTICE PARIENTE"
+},
+{
+"w": "over.",
+"s": 2745.98,
+"e": 2746.32,
+"speaker": "JUSTICE PARIENTE"
+}
+]
