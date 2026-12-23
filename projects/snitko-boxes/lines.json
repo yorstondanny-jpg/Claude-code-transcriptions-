@@ -1,0 +1,452 @@
+[
+ {
+  "speaker": "JUDGE",
+  "s": 20.0,
+  "e": 21.58,
+  "text": "Very well. Please proceed."
+ },
+ {
+  "speaker": "MR. JOHNSON",
+  "s": 22.42,
+  "e": 23.04,
+  "text": "Thank you, Your Honors."
+ },
+ {
+  "speaker": "MR. JOHNSON",
+  "s": 24.16,
+  "e": 32.54,
+  "text": "The FBI, the government here, broke open hundreds of safe deposit boxes and searched through all of the contents of those boxes."
+ },
+ {
+  "speaker": "MR. JOHNSON",
+  "s": 33.64,
+  "e": 38.3,
+  "text": "And then it tried to civilly forfeit everything in those boxes worth over $5,000."
+ },
+ {
+  "speaker": "MR. JOHNSON",
+  "s": 39.12,
+  "e": 47.72,
+  "text": "And the government did all of this without any particularized probable cause as to the owners of those safe deposit boxes."
+ },
+ {
+  "speaker": "MR. JOHNSON",
+  "s": 48.44,
+  "e": 55.3,
+  "text": "This is precisely the kind of generalized search that the Fourth Amendment was designed to prevent."
+ },
+ {
+  "speaker": "MR. JOHNSON",
+  "s": 56.52,
+  "e": 59.82,
+  "text": "Now, the government says that this is permissible because it was an inventory."
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 896.56,
+  "e": 901.2,
+  "text": "Mr. Rogers, good morning. Good morning, Your Honors. May it please the court. Mr. Rogers,"
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 901.34,
+  "e": 902.74,
+  "text": "can I start you out with a little hypo?"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 902.94,
+  "e": 903.06,
+  "text": "Sure."
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 903.76,
+  "e": 907.2,
+  "text": "All right, let's assume my two colleagues here"
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 908.2,
+  "e": 926.06,
+  "text": "decide to retire completely and I decide I'm tired of being a judge. So we all go into business together and buy a bankrupt, we buy a bankrupt safe deposit box place just like the one in this case. And we decide, what we're really worried about is that people will think that we are,"
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 927.2,
+  "e": 934.18,
+  "text": "people will come and say, well, stuff isn't in my box that was in there and they might have it. So what we do is we say, we're going to inventory those boxes, right?"
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 934.92,
+  "e": 941.78,
+  "text": "So we bring in and we, so we crack every single. We go in and we crack every single one open. Who inventories the boxes?"
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 942.68,
+  "e": 953.64,
+  "text": "Us, the three of us. We don't have a lot of time on our hands because we're no longer judges, right? So we're sitting there and we're inventorying each one and we bring in and you know. Judge Bea happens to have a couple of drug sniffing dogs, so we bring that in."
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 954.38,
+  "e": 963.26,
+  "text": "And Judge Smith has a thing that sniffs for, an animal machine that sniffs for other kinds of drugs. It's an AI machine. And we go in and we take pictures and everything."
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 964.56,
+  "e": 970.98,
+  "text": "And then somebody decides to sue us and we say, oh, we were just inventorying. Would that pass the straight face test?"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 972.12,
+  "e": 975.4,
+  "text": "In that hypothetical, you're not police officers."
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 975.6,
+  "e": 981.9,
+  "text": "Oh, so police officers, so inventorying is different for police officers then because it has a built-in investigatory component?"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 982.02,
+  "e": 991.08,
+  "text": "Not necessarily. I didn't think that was probably happening. I think that the issue is, and as early as 1976, when the Supreme Court decided South Dakota v."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 991.44,
+  "e": 993.84,
+  "text": "Opperman. Could you speak more directly to the bank phone? I'm sorry."
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 994.02,
+  "e": 1009.98,
+  "text": "I'm sorry. As early as 1976, when the Supreme Court decided South Dakota v. Opperman, the Supreme Court recognized that police officers have a legitimate inventory motive. And that inventory motive based upon South Dakota v. Opperman. I don't know if that's"
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 1009.98,
+  "e": 1020.42,
+  "text": "correct. I think what they decided is that an agency, a law enforcement agency, may have a legitimate inventory motive that's built into a broadly applicable policy."
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 1021.5,
+  "e": 1032.58,
+  "text": "And then the idea was, well, it turns out if a police officer may be deviating from that somewhat in a sense that the police officer is following the policy but really, really, really hoping to find some juicy stuff."
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 1033.36,
+  "e": 1036.92,
+  "text": "That's okay because you have this protective policy"
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 1038.2,
+  "e": 1043.1,
+  "text": "that is broadly applicable. So how is that rationale different than this"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1043.1,
+  "e": 1047.26,
+  "text": "case? It's different because you've got a one -time only policy. It's different."
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1048.56,
+  "e": 1053.0,
+  "text": "I do not think there is a one -time only policy, but leaving that aside for a moment, the police"
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 1053.0,
+  "e": 1056.06,
+  "text": "- Wait, wait, wait. You don't dispute that there is a one -time only policy."
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 1058.1,
+  "e": 1060.03,
+  "text": "What Judge Smith has provided -"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1105.0,
+  "e": 1113.12,
+  "text": "Can I just break in to get an overall something and tell you why I'm in trouble? Okay. As any student of American history knows,"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1113.84,
+  "e": 1119.54,
+  "text": "one of the reasons why we have the Fourth Amendment was because the British used something called writs of assistance."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1120.56,
+  "e": 1139.94,
+  "text": "And as you know, writs of assistance were essentially general warrants. Whenever they thought they had suspicion, there was smuggling. And in fact, they did it with tea and things like that. And the colonists were really upset because the British, on any hour of the day, could come into their houses and search the materials without probable cause, just search around all over."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1140.8,
+  "e": 1151.14,
+  "text": "I'm struggling with why this wasn't a writ of assistance, because what you've got is a declaration or an understanding that from the beginning,"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1152.38,
+  "e": 1163.12,
+  "text": "the authorities intended to search all the boxes, all of them. There was not probable cause available with respect to all of the boxes, but they did it anyway."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1164.12,
+  "e": 1172.48,
+  "text": "Now, how do we distinguish that from what the colonists were upset about and which led to the Fourth Amendment?"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1173.52,
+  "e": 1195.24,
+  "text": "I understand that there are times and reasons for the inventory protection, but boy, I'm still struggling with how it fits here. Sure. If you can do that here, I can think of 20 different ways you could be used to avoid a warrant requirement when it seems clear that the Fourth Amendment was designed to protect it. What am I missing?"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1196.2,
+  "e": 1216.64,
+  "text": "I think, Your Honor, respectfully, you are missing this point in connection with this. This is a unique situation because there is not a situation where you have rampant illegal conduct going on with respect to a facility like this one. There was a..."
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1503.0,
+  "e": 1504.54,
+  "text": "right? At the home, that's correct."
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1505.56,
+  "e": 1505.61,
+  "text": "Well,"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1506.94,
+  "e": 1559.82,
+  "text": "right, but privacy interests in a safe deposit box are lower than privacy interest in a home. You've been told in an apartment building where you have some probable cause to think that the owners of the apartment building are doing something nefarious, but all of the tenants, the people that own the, I think it's actually been rejected by another circuit in that context, right? That you can't search our three homes within that apartment building. I'm not sure if it has been rejected. My learned colleague discussed an 11th Circuit case, but that case didn't reject that notion that you couldn't search in a home if you only have probable cause with respect to, for example, particular rooms in a home. If you had a large apartment building and you thought somebody, the owners, were doing something nefarious, engaging in sex trafficking or something like that, you could literally go and search every single person's home in that department building without wanting to do that? That is not this case, but let me indicate."
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 1640.0,
+  "e": 1672.16,
+  "text": "second one first okay for the second one let's go back to our hypothetical we just bought we just bought this place is bankrupt and and so we bought it and we want to make sure and. All of our former clerks have come to work for us and we know based on experience that they all kind of have sticky fingers. like stuff was disappearing from our chambers and there's things so we say well. What we should do is we should break open everybody's box and have our clerks who have sticky fingers count everything in there and then put it back. And that's how we're gonna make sure people stuff don't doesn't Stolen do you see where that rationale hmm?"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1672.26,
+  "e": 1674.58,
+  "text": "So here's the difficulty what would be what would be another alternative?"
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 1675.06,
+  "e": 1683.88,
+  "text": "The other would be to not open the boxes right right well That's the alternative But why doesn't that work here? that does. Because you're worried the boxes are just gonna spontaneously explode? that"
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 1688.28,
+  "e": 1692.16,
+  "text": "I've thought about this on Like the boxes are sitting there."
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 1692.98,
+  "e": 1697.14,
+  "text": "If they're anything they're booby-trapped, you opening them is gonna make them explode."
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1699.76,
+  "e": 1702.82,
+  "text": "You never know what is inside the boxes. You don't know."
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 1703.06,
+  "e": 1708.64,
+  "text": "I say if I have nitroglycerin, so you carefully carry it over and you set it there and wait till somebody comes up with a matching key."
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1709.84,
+  "e": 1716.58,
+  "text": "I don't think they're going to explode necessarily if you open the boxes. And also the matching key, there was a discussion about the matching key."
+ },
+ {
+  "speaker": "JUDGE VANDYKE",
+  "s": 1716.58,
+  "e": 1747.08,
+  "text": "Well, they haven't exploded just sitting there, so just leave them until somebody comes and gets them. My point is, I mean, the two rationales, those two rationales work when you're saying, you know, we need to search and make sure there's not a loaded gun in the vehicle for the person we just, and that rationale works that, you know, that guy's going to say we stole this $20 ,000 that happened to be in his console, so we have to look and make sure there isn't $5,000. That doesn't, those rationales just don't fit real well in this context. There's no"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1747.08,
+  "e": 1750.66,
+  "text": "time exigency in this situation. I think there is time exigency."
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1751.86,
+  "e": 1781.28,
+  "text": "Well, officers first have to comply with their inventory policy. If they simply leave the items in place, that's not in compliance with the inventory policy, first of all. And second of all, with respect to the potential danger, fentanyl, for example, you need to open it. Nobody is ever going to make a claim for fentanyl. That box, fill of fentanyl, is going to stay there for years. To date, nobody has raised a claim with respect to that box. But if officers do not know what is inside the box, they cannot satisfy those purposes."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1781.42,
+  "e": 1789.74,
+  "text": "So is it the position of the government, really the position of the government, that if you have a nest of whatever you think is bad,"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1790.64,
+  "e": 1809.86,
+  "text": "that you really don't need a search warrant and a probable cause to search. You just have to have some reason to inventory it. And if you're afraid it's going to disappear or blow up, you could do that. But if it's something that won't do that, what's your excuse for inventorying it if you can get a warrant and go back later?"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1811.92,
+  "e": 1829.92,
+  "text": "I want to bring this back to the unique situation presented here. This is a one -off situation. It's not a situation, well, because of the unique business model of private vaults, the anonymity. The government is unable to obtain a search warrant because of the"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1950.0,
+  "e": 1957.36,
+  "text": "completely incorrect. That that discussion about taking a key, that happened years after this inventory."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1957.7,
+  "e": 1959.62,
+  "text": "You were going to just automatically forfeit everything."
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1960.02,
+  "e": 1961.14,
+  "text": "No, that's not correct."
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1962.12,
+  "e": 1970.84,
+  "text": "We commenced administrative forfeiture proceedings. We didn't conclude that for everybody that claimed to be innocent bystanders."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1971.24,
+  "e": 1980.01,
+  "text": "So how does that work? You go and seize everybody's things in the nest, and if they're not dirty, they have to fight the government to get their property back."
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1980.27,
+  "e": 1986.43,
+  "text": "There's not any fight. All they have to do is file a one -page document says I'm the owner. And that, quite frankly,"
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1986.71,
+  "e": 1987.63,
+  "text": "assists. Is that what the record shows?"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 1988.17,
+  "e": 1992.77,
+  "text": "Yes. That assists officers. That's under 18 USC 983."
+ },
+ {
+  "speaker": "JUDGE",
+  "s": 1993.05,
+  "e": 2002.13,
+  "text": "I understand. But in this case, I think you had a whole bunch of people that were really upset. They had to hire lawyers, they had to get all kinds of stuff to try to get their things back. People"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 2002.13,
+  "e": 2010.11,
+  "text": "were given the opportunity to dispel the notion that was made that officers made no attempt to contact people, recall,"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 2011.19,
+  "e": 2036.87,
+  "text": "when the takedown occurred, there was a notice that was posted, you can contact the FBI to make a request for the return of property, because we knew that there were going to be people who wanted their property back. That was immediate. That's not something that's typically done in connection with a search warrant. Give the persons who claim Entitled to the property the right to make a request for the return of property that you're representing to the court"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 2037.65,
+  "e": 2042.27,
+  "text": "That the people who were in quotes innocent did not have to go through a civil"
+ },
+ {
+  "speaker": "MR. RODGERS",
+  "s": 2043.33,
+  "e": 2084.91,
+  "text": "Forfeiture proceeding to get their things back Some of them did not because some of them did some of that not all of them That's certainly the case but recall Officers worked extremely hard to identify on $5 ,000 the people had over $5 ,000 in cash Yeah, I think it was actually $15 ,000, but I realized that there was testimony with respect to it, but I think it was about $5,000. What did they have to do? Did they have to do something? All they had to do was contact the FBI. If they made a claim, all they had to do was wait 90 days, and if their claim wasn't persuaded, if the government didn't file a judicial forfeiture action, the government would turn that money together with interest that they would not have otherwise earned if the money... The drug sniffing dogs and everything had gone through it, right? I want it to"
+ },
+ {
+  "speaker": "MR. JOHNSON",
+  "s": 2395.0,
+  "e": 2398.02,
+  "text": "destroyed. And all copies of the records? Yes, Your Honor."
+ },
+ {
+  "speaker": "MR. JOHNSON",
+  "s": 2398.88,
+  "e": 2409.94,
+  "text": "And that's it? No money? No, Your Honor, there's no claim for money damages in this case. I gather you also want us to say that the inventory search doctrine does not apply in this situation."
+ },
+ {
+  "speaker": "MR. JOHNSON",
+  "s": 2410.74,
+  "e": 2415.8,
+  "text": "You know, Your Honor, I think that's vitally important because I think that ultimately, you know, this case is,"
+ },
+ {
+  "speaker": "MR. JOHNSON",
+  "s": 2417.04,
+  "e": 2478.06,
+  "text": "if what happened here is allowed to go forward, it's the camel's nose in the tent and pretty . . . these, how does that really even deter the FBI from ever doing this again? Because I assume that they did catch a lot of bad people, yet they have to take your clients who don't really have a record anyway, they have to take their stuff out in case your clients decide to turn to a life of crime later, I guess it helps them. But like, I don't understand how this, there's nothing, you know, this suppression rule and stuff deters the law enforcement from bad behavior. How does anything about the relief that we would give deter bad behavior? Well, I think, you know, the first thing I would say, Your Honor, is this is the remedy that's available, right? So there are forfeiture cases. Most of them have settled. The ones that are remaining\u2014 Is there anything else that could piggyback on this that would deter the bad behavior? I mean, they could piggyback on our\u2014on\u2014on\u2014if\u2014if you got the remedy you're asking for. Is there anything in any other actions that would\u2014 Yes. So, you know, again, I think there\u2014there's a potential for a damages action, although I think, you know, obviously immunity doctrines make that difficult."
+ },
+ {
+  "speaker": "MR. JOHNSON",
+  "s": 2478.76,
+  "e": 2498.38,
+  "text": "You know, there are pending cases where people did not get their property back, and they're seeking damages for that. I don't think the legal issue here is determinative there, but I think it's relevant, potentially, to those cases. In the future, if we said there was no more inventory search immunity, and that happened again,"
+ },
+ {
+  "speaker": "MR. JOHNSON",
+  "s": 2499.18,
+  "e": 2535.0,
+  "text": "then the folks should be on notice. You can't do that. You might have a 1983 action, but that's the future, right? Absolutely, Your Honor. And I think that's honestly that is why this case is so vitally important is because You know if I was the government, and I was looking at the situation right now. I think hey this worked out Okay, you know that we got a couple slaps on the wrist along the way there was some bad Press but it worked out, and I might very well do it again And I think that it's important to draw a line in the sand and say this cannot be happen questions by my colleagues We thank both counsel. I we apologize for being rough on anybody, but this is an important case and I know that"
+ },
+ {
+  "speaker": "MR. JOHNSON",
+  "s": 2536.22,
+  "e": 2543.76,
+  "text": "Judge Van Dyke wants us to go into business with him, but I'm not doing it, so I just want you to know, and we thank you all."
+ }
+]
