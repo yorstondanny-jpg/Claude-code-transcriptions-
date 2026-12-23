@@ -1,0 +1,4 @@
+- Audio: Oyez's copy of the Court's own recording (the Court's site has no audio from 1994): https://s3.amazonaws.com/oyez.case-media.mp3/case_data/1993/92-1856/19940223a_92-1856.delivery.mp3
+- Wording: the official transcript (https://www.supremecourt.gov/pdfs/transcripts/1993/92-1856_02-23-1994.pdf) as Oyez carries it with speaker names. Times: faster-whisper medium.en on windows, aligned word by word, with second passes round the lines used in the Reel (mkproject.py, fixes.py).
+- Not the whole hearing: only the windows 9:26 to 10:22, 11:00 to 11:45, 14:28 to 18:10, 22:16 to 26:30, 36:55 to 37:55, 40:00 to 40:36 and 41:50 to 43:32 are timed.
+- Two places follow the tape and not the transcript: at 16:24 "All right." isn't heard, and Mr. Cherrick's "Well, the judgment--" at 16:25 is.
