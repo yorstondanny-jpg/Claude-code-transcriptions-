@@ -1,0 +1,272 @@
+[
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2370.12,
+  "e": 2373.62,
+  "text": "they are misstating the character and the legal status of the debt."
+ },
+ {
+  "speaker": "JUSTICE ALITO",
+  "s": 2373.82,
+  "e": 2396.64,
+  "text": "May I ask you the question that I -- I asked your -- your adversary. Why -- why do these time-barred claims slip through? I mean, that's a big part of your argument. Why don't trustees and attorneys for the debtor automatically object to any claim that is beyond the number of years set out in the statute of limitations?"
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2396.64,
+  "e": 2413.28,
+  "text": "I think there are two reasons that they don't. The first is that the cost of objecting is sometimes more than the benefit of excluding the claim. These are nuisance-value claims. They often will acquiesce in a legitimate payout simply to avoid the nuisance value of the objection, which I think is unfair."
+ },
+ {
+  "speaker": "JUSTICE ALITO",
+  "s": 2413.38,
+  "e": 2415.96,
+  "text": "Why is there a big cost in -- in filing an objection?"
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2416.86,
+  "e": 2430.68,
+  "text": "According to -- to the National Association of Bankruptcy Attorneys, it often takes two to three hours to do all the paperwork, serve the parties. It might not seem like very much, but that -- that does impose a cost on the system. The other reason that the trustees --"
+ },
+ {
+  "speaker": "JUSTICE ALITO",
+  "s": 2430.68,
+  "e": 2437.04,
+  "text": "I can't believe you couldn't even have -- you could have a computer program that does this automatically. I can't understand why it would be very difficult."
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2437.4,
+  "e": 2445.86,
+  "text": "Your Honor, even if it took only an hour, you're talking about hundreds of thousands of claims filed each year, which, in the aggregate, amounts to an awful lot of time. The other reason that the trustees --"
+ },
+ {
+  "speaker": "JUSTICE ALITO",
+  "s": 2445.86,
+  "e": 2448.98,
+  "text": "But how many of these would there be in the typical Chapter 13?"
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2450.48,
+  "e": 2465.82,
+  "text": "What -- what we've seen in at least the cases that have had a chance to go past the pleading stage is that the trustee, for example, the Middle District of Alabama processes between 6 and 7,000 claims a month. So to review the claims, they have to review a claim every two minutes for 365 days a year --"
+ },
+ {
+  "speaker": "CHIEF JUSTICE ROBERTS",
+  "s": 2465.82,
+  "e": 2469.04,
+  "text": "But what kind of claims are you talking about? These -- these kinds of claims?"
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2469.28,
+  "e": 2474.46,
+  "text": "Well, claims filed in the bankruptcy. But the -- the point is Congress wanted to limit the bankruptcy process to legitimate claims."
+ },
+ {
+  "speaker": "CHIEF JUSTICE ROBERTS",
+  "s": 2474.46,
+  "e": 2478.14,
+  "text": "So then it's logistically, it's every claim that they -- they look at?"
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2478.14,
+  "e": 2481.04,
+  "text": "That -- those are the claims that they have to sort through. And I don't -- I --"
+ },
+ {
+  "speaker": "CHIEF JUSTICE ROBERTS",
+  "s": 2481.04,
+  "e": 2484.06,
+  "text": "That doesn't tell us very much about how many of these claims there are."
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2484.62,
+  "e": 2531.18,
+  "text": "Well, sometimes we don't know how many claims of these nature there are because sometimes they slip through and no one notices them. And the other reason that the trustees don't always object, Justice Alito, and they've told us this -- the -- the Chapter 13 trustees at page 15 of their brief, there -- there's an information asymmetry. Trustees assume that creditors act in good faith. So they assume if there's a facially time-barred claim, it's possible the creditor is aware of some basis for tolling. And the trustee doesn't know what the creditor is thinking, and so they might not object, which is a way that these claims are, in fact, misleading, even to sophisticated trustees. So the real point is that Midland wouldn't file these claims if the system actually functioned the way that Congress intended. If -- if it did function and everyone objected the way they were supposed to, these claims would always lose."
+ },
+ {
+  "speaker": "JUSTICE ALITO",
+  "s": 2531.36,
+  "e": 2592.68,
+  "text": "I find this is a very difficult case because if -- if your description of Midland's business model is correct, it doesn't seem to me that it has much, if any, social utility. On the other hand, I have real a problem with your -- with fitting your argument into the concept of an affirmative defense. I thought an affirmative defense was a rule of law that may allow the defendant to prevail if the defendant asserts the defense. But you want to switch -- you're switching that over to the side of the plaintiff or the person filing the claim. It seems inconsistent with the whole idea of an affirmative defense. The idea of an affirmative defense -- let's take statute of limitations. The idea is that the defendant may escape liability based on the statute of limitations, but only if a defendant asserts the defense and, if necessary, proves it. And if a defendant doesn't do that, then the law is perfectly content with having a recovery on a claim that would have otherwise been time barred."
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2592.68,
+  "e": 2618.14,
+  "text": "Well, I -- I think that, again, we're -- we're not talking about affirmative defenses that aren't obvious on the face of the -- of the claim. Under Rule 9011 -- and -- and just thinking about the way a creditor would normally approach this, if they look and they realize there's a facially obvious time bar -- this case is a great example. The debt's over a decade old. They missed the limitations period by almost five years on a six-year limitation period. They almost doubled the -- the length of time they had to file."
+ },
+ {
+  "speaker": "JUSTICE BREYER",
+  "s": 2618.14,
+  "e": 2641.54,
+  "text": "In this case, is it -- is there something in the record? I mean, it's rather surprising to me that there is a company and their business model, you say, is to go around buying up debts that can't be enforced and are worthless, and then filing cases hoping that no one will notice. Is that shown in the record? I mean, is somebody -- they admit that's their business model? Where does this come from?"
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2642.16,
+  "e": 2650.14,
+  "text": "Your Honor, I think it comes from -- first, this was dismissed on the pleadings, so we can develop it in the case. But it comes from the FTC report that analyzed the data of debt collectors and --"
+ },
+ {
+  "speaker": "JUSTICE BREYER",
+  "s": 2650.14,
+  "e": 2651.62,
+  "text": "The FTC says that's what they did."
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2651.82,
+  "e": 2654.66,
+  "text": "It says they buy debts for pennies on the dollar. The amount of the debt --"
+ },
+ {
+  "speaker": "JUSTICE BREYER",
+  "s": 2654.94,
+  "e": 2657.9,
+  "text": "Why didn't the FTC then bring an action against them if that's what they're doing?"
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2657.92,
+  "e": 2659.22,
+  "text": "Well, the government sometimes does."
+ },
+ {
+  "speaker": "JUSTICE BREYER",
+  "s": 2659.68,
+  "e": 2665.7,
+  "text": "We then have the FTC that could do such a thing. We have the sanctions in the Bankruptcy Code, and now you want this, too?"
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2666.08,
+  "e": 2674.36,
+  "text": "Congress wanted this, too. The entire purpose of the FDCPA is to use the private attorney general function to police professional debt collector misconduct."
+ },
+ {
+  "speaker": "JUSTICE SOTOMAYOR",
+  "s": 2674.36,
+  "e": 2685.4,
+  "text": "Counsel, I have been able to find only one judge who has been able to get around 911's limitation. 911 is the sanctioning power, right?"
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2685.6,
+  "e": 2686.04,
+  "text": "That's correct."
+ },
+ {
+  "speaker": "JUSTICE SOTOMAYOR",
+  "s": 2686.38,
+  "e": 2691.3,
+  "text": "You have to, like Rule 11, give notice to the other side that they're violating, right?"
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2691.4,
+  "e": 2692.06,
+  "text": "That's correct."
+ },
+ {
+  "speaker": "JUSTICE SOTOMAYOR",
+  "s": 2692.46,
+  "e": 2696.78,
+  "text": "And if they withdraw the claim at that point, there's no sanctions, right?"
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2696.78,
+  "e": 2698.8,
+  "text": "That -- that's right. Unless --"
+ },
+ {
+  "speaker": "JUSTICE SOTOMAYOR",
+  "s": 2698.8,
+  "e": 2710.96,
+  "text": "There's only one judge I found in the bankruptcy context who has used his inherent powers. But that's a rare action where a judge resorts to inherent powers."
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2711.24,
+  "e": 2711.88,
+  "text": "That's exactly --"
+ },
+ {
+  "speaker": "JUSTICE SOTOMAYOR",
+  "s": 2711.88,
+  "e": 2724.26,
+  "text": "This model -- this model is beautiful. You file a claim you know is old. If you get paid, wonderful. If somebody objects, you withdraw it. There's no sanction that's possible."
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2724.58,
+  "e": 2725.24,
+  "text": "That's correct."
+ },
+ {
+  "speaker": "JUSTICE SOTOMAYOR",
+  "s": 2725.94,
+  "e": 2728.6,
+  "text": "And it just keeps on going."
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2728.94,
+  "e": 2775.76,
+  "text": "It -- it does. And that's exactly why you need the FDCPA as a backstop and why Congress designed it as an overlay to existing remedies calibrated for general creditors. And we know that Midland in fact does do exactly what you've described. They file a time-barred claim. They're caught. Someone moves for sanctions. They withdraw the claim. And it -- it's a great system, but it's not exactly what Congress intended in the Code. And just to respond, there is no benefit to including these time-barred claims in the Code, as Chief Judge Wood explained in her Seventh Circuit dissent. The time bar is virtually exactly the same as a discharge injunction in the broadest majority of cases. Debtors often don't list time-barred debts on their schedules because they don't care about them. No one declares bankruptcy to escape a stale debt. They declare bankruptcy to escape enforceable obligations."
+ },
+ {
+  "speaker": "JUSTICE KENNEDY",
+  "s": 2776.12,
+  "e": 2786.5,
+  "text": "It's a little hard for -- to imagine how to write a opinion to say that the law is a trap for the unwary. But that's -- that's in effect what you want us to say."
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2786.72,
+  "e": 2791.04,
+  "text": "Oh, not at all, Your Honor. Our law is actually -- our rule is exactly the opposite."
+ },
+ {
+  "speaker": "JUSTICE KENNEDY",
+  "s": 2791.04,
+  "e": 2804.36,
+  "text": "The uncounseled person gets a notice of -- of demand for payment. The uncounseled person doesn't know about a statute of limitations. So it's a trap for the unwary. But the law makes that trap. That's my problem."
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2805.18,
+  "e": 2810.86,
+  "text": "Well, the FDCPA exists to protect the uncounseled person to avoid -- I'm sorry."
+ },
+ {
+  "speaker": "CHIEF JUSTICE ROBERTS",
+  "s": 2811.74,
+  "e": 2812.66,
+  "text": "You can finish your sentence."
+ },
+ {
+  "speaker": "MR. GEYSER",
+  "s": 2813.12,
+  "e": 2816.8,
+  "text": "-- to avoid the trap for the unwary. That -- that's why the FDCPA exists."
+ },
+ {
+  "speaker": "CHIEF JUSTICE ROBERTS",
+  "s": 2817.36,
+  "e": 2827.26,
+  "text": "Thank you, Counsel. Ms. Harrington?"
+ },
+ {
+  "speaker": "MS. HARRINGTON",
+  "s": 2827.58,
+  "e": 2829.56,
+  "text": "Thank you, Mr. Chief Justice, and may it please the Court:"
+ }
+]

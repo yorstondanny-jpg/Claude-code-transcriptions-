@@ -1,0 +1,2240 @@
+[
+ {
+  "w": "females",
+  "s": 71.982,
+  "e": 72.483,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "may",
+  "s": 72.543,
+  "e": 72.643,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "buy",
+  "s": 72.743,
+  "e": 72.884,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "beer",
+  "s": 72.984,
+  "e": 73.164,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "at",
+  "s": 73.225,
+  "e": 73.265,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "18,",
+  "s": 73.345,
+  "e": 73.806,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "3.2%",
+  "s": 74.327,
+  "e": 75.289,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "beer",
+  "s": 75.349,
+  "e": 75.53,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "at",
+  "s": 75.57,
+  "e": 75.61,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "18,",
+  "s": 75.69,
+  "e": 76.071,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "but",
+  "s": 76.492,
+  "e": 76.612,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "males",
+  "s": 76.693,
+  "e": 77.013,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "must",
+  "s": 77.114,
+  "e": 77.274,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "wait",
+  "s": 77.354,
+  "e": 77.535,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "until",
+  "s": 77.615,
+  "e": 77.835,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "they're",
+  "s": 77.855,
+  "e": 78.016,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "21",
+  "s": 78.036,
+  "e": 78.437,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "years",
+  "s": 78.477,
+  "e": 78.717,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "of",
+  "s": 78.797,
+  "e": 78.838,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "age.",
+  "s": 78.978,
+  "e": 79.138,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "Well,",
+  "s": 248.661,
+  "e": 248.962,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "technically",
+  "s": 249.703,
+  "e": 250.204,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "he",
+  "s": 250.364,
+  "e": 250.424,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "turned",
+  "s": 250.504,
+  "e": 250.745,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "21",
+  "s": 250.805,
+  "e": 251.326,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "about",
+  "s": 251.386,
+  "e": 251.586,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "two",
+  "s": 251.646,
+  "e": 251.766,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "weeks",
+  "s": 251.846,
+  "e": 252.047,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "ago,",
+  "s": 252.147,
+  "e": 252.287,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "Your",
+  "s": 252.407,
+  "e": 252.548,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "Honor.",
+  "s": 252.588,
+  "e": 252.788,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "Well,",
+  "s": 252.948,
+  "e": 253.109,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "isn't",
+  "s": 253.169,
+  "e": 253.389,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "that --.",
+  "s": 253.449,
+  "e": 253.689,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "if",
+  "s": 253.89,
+  "e": 253.93,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "he",
+  "s": 254.03,
+  "e": 254.09,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "technically",
+  "s": 254.25,
+  "e": 254.811,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "turned",
+  "s": 254.911,
+  "e": 255.192,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "21,",
+  "s": 255.312,
+  "e": 255.933,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "well,",
+  "s": 256.013,
+  "e": 256.234,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "I",
+  "s": 256.334,
+  "e": 256.354,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "take",
+  "s": 256.454,
+  "e": 256.594,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "it",
+  "s": 256.654,
+  "e": 256.694,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "that",
+  "s": 256.714,
+  "e": 256.795,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "means",
+  "s": 256.815,
+  "e": 256.935,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "he",
+  "s": 256.975,
+  "e": 257.035,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "had",
+  "s": 257.075,
+  "e": 257.175,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "a",
+  "s": 257.215,
+  "e": 257.235,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "birthday?",
+  "s": 257.295,
+  "e": 257.736,
+  "speaker": "JUSTICE TWO"
+ },
+ {
+  "w": "Yes,",
+  "s": 258.237,
+  "e": 258.397,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "yes,",
+  "s": 258.62,
+  "e": 258.9,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "Your",
+  "s": 258.978,
+  "e": 259.299,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "Honor.",
+  "s": 259.319,
+  "e": 259.539,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "The",
+  "s": 445.76,
+  "e": 445.84,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "only",
+  "s": 445.86,
+  "e": 446.02,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "way",
+  "s": 446.023,
+  "e": 446.163,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "he",
+  "s": 446.183,
+  "e": 446.244,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "can",
+  "s": 446.324,
+  "e": 446.424,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "get",
+  "s": 446.505,
+  "e": 446.645,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "relief",
+  "s": 446.726,
+  "e": 447.067,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "is",
+  "s": 447.188,
+  "e": 447.228,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "to",
+  "s": 447.308,
+  "e": 447.389,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "move",
+  "s": 447.71,
+  "e": 447.931,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "his",
+  "s": 447.951,
+  "e": 448.072,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "age",
+  "s": 448.152,
+  "e": 448.333,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "back",
+  "s": 448.454,
+  "e": 448.675,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "and",
+  "s": 448.795,
+  "e": 448.876,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "drink.",
+  "s": 448.956,
+  "e": 449.177,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "he",
+  "s": 460.05,
+  "e": 460.15,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "can",
+  "s": 460.203,
+  "e": 460.323,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "drive",
+  "s": 460.404,
+  "e": 460.665,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "up",
+  "s": 460.765,
+  "e": 460.805,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "to",
+  "s": 461.186,
+  "e": 461.266,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "the",
+  "s": 461.327,
+  "e": 461.407,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "store",
+  "s": 461.447,
+  "e": 461.688,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "and",
+  "s": 461.748,
+  "e": 461.808,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "have",
+  "s": 461.848,
+  "e": 461.989,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "his",
+  "s": 462.009,
+  "e": 462.089,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "girlfriend",
+  "s": 462.149,
+  "e": 462.711,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "run",
+  "s": 462.791,
+  "e": 462.912,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "in",
+  "s": 462.972,
+  "e": 463.032,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "and",
+  "s": 463.092,
+  "e": 463.173,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "get",
+  "s": 463.213,
+  "e": 463.333,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "the",
+  "s": 463.393,
+  "e": 463.474,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "beer.",
+  "s": 463.514,
+  "e": 463.755,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "That's",
+  "s": 464.276,
+  "e": 464.457,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "legal.",
+  "s": 464.537,
+  "e": 464.838,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "she",
+  "s": 467.962,
+  "e": 468.063,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "is",
+  "s": 468.143,
+  "e": 468.183,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "the",
+  "s": 468.243,
+  "e": 468.304,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "one",
+  "s": 468.384,
+  "e": 468.464,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "who",
+  "s": 468.504,
+  "e": 468.584,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "is",
+  "s": 468.665,
+  "e": 468.745,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "in",
+  "s": 468.805,
+  "e": 468.845,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "danger",
+  "s": 468.905,
+  "e": 469.206,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "of",
+  "s": 469.327,
+  "e": 469.367,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "losing",
+  "s": 469.447,
+  "e": 469.708,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "her",
+  "s": 469.748,
+  "e": 469.869,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "liquor",
+  "s": 469.909,
+  "e": 470.129,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "license",
+  "s": 470.19,
+  "e": 470.6,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "for",
+  "s": 471.895,
+  "e": 472.036,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "selling",
+  "s": 472.096,
+  "e": 472.377,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "the",
+  "s": 472.417,
+  "e": 472.477,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "stuff.",
+  "s": 472.517,
+  "e": 472.718,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "I",
+  "s": 989.201,
+  "e": 989.221,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "think",
+  "s": 989.622,
+  "e": 989.762,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "the",
+  "s": 990.623,
+  "e": 990.703,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "theory",
+  "s": 990.763,
+  "e": 991.024,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "that",
+  "s": 991.124,
+  "e": 991.224,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "there",
+  "s": 991.264,
+  "e": 991.384,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "was",
+  "s": 991.424,
+  "e": 991.504,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "maybe",
+  "s": 991.564,
+  "e": 991.745,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "a",
+  "s": 991.805,
+  "e": 991.825,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "legislative",
+  "s": 991.865,
+  "e": 992.346,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "intent",
+  "s": 992.406,
+  "e": 992.666,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "that",
+  "s": 992.706,
+  "e": 992.786,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "little",
+  "s": 992.826,
+  "e": 993.027,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "boys",
+  "s": 993.087,
+  "e": 993.387,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "were",
+  "s": 993.467,
+  "e": 993.587,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "little",
+  "s": 993.627,
+  "e": 993.828,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "devils",
+  "s": 993.868,
+  "e": 994.228,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "and",
+  "s": 994.308,
+  "e": 994.389,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "little",
+  "s": 994.449,
+  "e": 994.649,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "girls",
+  "s": 994.689,
+  "e": 995.009,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "were",
+  "s": 995.07,
+  "e": 995.21,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "little",
+  "s": 995.23,
+  "e": 995.43,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "angels",
+  "s": 995.53,
+  "e": 995.831,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "is",
+  "s": 995.931,
+  "e": 995.971,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "as",
+  "s": 996.071,
+  "e": 996.131,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "good",
+  "s": 996.191,
+  "e": 996.331,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "as",
+  "s": 996.392,
+  "e": 996.452,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "anything",
+  "s": 996.532,
+  "e": 996.872,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "I've",
+  "s": 996.952,
+  "e": 997.113,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "heard.",
+  "s": 997.173,
+  "e": 997.473,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "The",
+  "s": 998.27,
+  "e": 998.4,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "state",
+  "s": 998.455,
+  "e": 998.655,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "has",
+  "s": 998.715,
+  "e": 998.795,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "never",
+  "s": 998.835,
+  "e": 999.015,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "come",
+  "s": 999.075,
+  "e": 999.216,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "up",
+  "s": 999.296,
+  "e": 999.336,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "with",
+  "s": 999.396,
+  "e": 999.496,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "what",
+  "s": 999.556,
+  "e": 999.676,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "the",
+  "s": 999.777,
+  "e": 999.857,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "real",
+  "s": 999.977,
+  "e": 1000.277,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "reason",
+  "s": 1000.578,
+  "e": 1000.858,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "was.",
+  "s": 1000.958,
+  "e": 1001.199,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "It",
+  "s": 1075.8,
+  "e": 1075.87,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "was",
+  "s": 1075.88,
+  "e": 1075.98,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "to",
+  "s": 1076.022,
+  "e": 1076.082,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "save",
+  "s": 1076.142,
+  "e": 1076.323,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "the",
+  "s": 1076.383,
+  "e": 1076.443,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "souls",
+  "s": 1076.483,
+  "e": 1076.764,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "of",
+  "s": 1076.824,
+  "e": 1076.864,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "young",
+  "s": 1076.904,
+  "e": 1077.064,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "men",
+  "s": 1077.124,
+  "e": 1077.265,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "18",
+  "s": 1077.325,
+  "e": 1077.605,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "to",
+  "s": 1077.686,
+  "e": 1077.726,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "21",
+  "s": 1077.786,
+  "e": 1078.227,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "from",
+  "s": 1078.307,
+  "e": 1078.427,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "exposure",
+  "s": 1078.487,
+  "e": 1078.968,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "to",
+  "s": 1079.049,
+  "e": 1079.129,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "pool,",
+  "s": 1079.249,
+  "e": 1079.55,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "beer,",
+  "s": 1079.891,
+  "e": 1080.111,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "and",
+  "s": 1080.271,
+  "e": 1080.332,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "girls.",
+  "s": 1080.412,
+  "e": 1080.732,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "That",
+  "s": 1081.38,
+  "e": 1081.5,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "was",
+  "s": 1081.53,
+  "e": 1081.64,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "what",
+  "s": 1081.715,
+  "e": 1081.835,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "was",
+  "s": 1081.875,
+  "e": 1081.955,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "quoted",
+  "s": 1082.035,
+  "e": 1082.276,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "in",
+  "s": 1082.336,
+  "e": 1082.376,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "the",
+  "s": 1082.416,
+  "e": 1082.476,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "legislative",
+  "s": 1082.517,
+  "e": 1083.058,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "committee.",
+  "s": 1083.118,
+  "e": 1083.419,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "98%",
+  "s": 1544.182,
+  "e": 1544.983,
+  "speaker": "JUSTICE THREE"
+ },
+ {
+  "w": "are",
+  "s": 1545.043,
+  "e": 1545.103,
+  "speaker": "JUSTICE THREE"
+ },
+ {
+  "w": "to",
+  "s": 1545.144,
+  "e": 1545.184,
+  "speaker": "JUSTICE THREE"
+ },
+ {
+  "w": "be",
+  "s": 1545.244,
+  "e": 1545.304,
+  "speaker": "JUSTICE THREE"
+ },
+ {
+  "w": "denied",
+  "s": 1545.364,
+  "e": 1545.705,
+  "speaker": "JUSTICE THREE"
+ },
+ {
+  "w": "3.2",
+  "s": 1545.745,
+  "e": 1546.366,
+  "speaker": "JUSTICE THREE"
+ },
+ {
+  "w": "beer",
+  "s": 1546.446,
+  "e": 1546.606,
+  "speaker": "JUSTICE THREE"
+ },
+ {
+  "w": "because",
+  "s": 1546.687,
+  "e": 1546.987,
+  "speaker": "JUSTICE THREE"
+ },
+ {
+  "w": "2%",
+  "s": 1547.067,
+  "e": 1547.568,
+  "speaker": "JUSTICE THREE"
+ },
+ {
+  "w": "might --",
+  "s": 1547.668,
+  "e": 1547.849,
+  "speaker": "JUSTICE THREE"
+ },
+ {
+  "w": "Yes,",
+  "s": 1548.87,
+  "e": 1549.07,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "Your",
+  "s": 1549.111,
+  "e": 1549.232,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "Honor,",
+  "s": 1549.292,
+  "e": 1549.512,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "I'm",
+  "s": 1549.572,
+  "e": 1549.733,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "saying",
+  "s": 1549.793,
+  "e": 1550.234,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "that's",
+  "s": 1550.835,
+  "e": 1551.035,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "irrational.",
+  "s": 1551.195,
+  "e": 1551.937,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "in",
+  "s": 1552.077,
+  "e": 1552.117,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "the",
+  "s": 1552.177,
+  "e": 1552.237,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "sense",
+  "s": 1552.298,
+  "e": 1552.478,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "of",
+  "s": 1552.538,
+  "e": 1552.578,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "it...",
+  "s": 1552.658,
+  "e": 1552.698,
+  "speaker": "MR. GILBERT"
+ },
+ {
+  "w": "Are",
+  "s": 1941.86,
+  "e": 1941.98,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "there",
+  "s": 1942.02,
+  "e": 1942.32,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "some",
+  "s": 1942.384,
+  "e": 1942.565,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "people",
+  "s": 1942.625,
+  "e": 1942.965,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "in",
+  "s": 1943.086,
+  "e": 1943.126,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "Oklahoma",
+  "s": 1943.226,
+  "e": 1943.607,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "who",
+  "s": 1943.687,
+  "e": 1943.767,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "don't",
+  "s": 1943.867,
+  "e": 1944.067,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "drive?",
+  "s": 1944.127,
+  "e": 1944.428,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "Certainly.",
+  "s": 1945.51,
+  "e": 1945.81,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "Who",
+  "s": 1946.091,
+  "e": 1946.191,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "do",
+  "s": 1946.291,
+  "e": 1946.391,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "drink?",
+  "s": 1946.511,
+  "e": 1946.752,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "Yes.",
+  "s": 1948.034,
+  "e": 1948.274,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "What",
+  "s": 1950.238,
+  "e": 1950.338,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "do",
+  "s": 1950.378,
+  "e": 1950.418,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "you",
+  "s": 1950.438,
+  "e": 1950.518,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "do",
+  "s": 1950.558,
+  "e": 1950.638,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "with",
+  "s": 1950.658,
+  "e": 1950.739,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "that?",
+  "s": 1950.759,
+  "e": 1950.899,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "General",
+  "s": 2006.682,
+  "e": 2006.962,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "Gray,",
+  "s": 2007.043,
+  "e": 2007.263,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "does",
+  "s": 2007.323,
+  "e": 2007.423,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "this",
+  "s": 2007.483,
+  "e": 2007.604,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "statute",
+  "s": 2007.644,
+  "e": 2008.164,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "prohibit",
+  "s": 2008.285,
+  "e": 2008.866,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "an",
+  "s": 2009.106,
+  "e": 2009.146,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "18-year-old",
+  "s": 2009.246,
+  "e": 2010.048,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "male",
+  "s": 2010.208,
+  "e": 2010.468,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "from",
+  "s": 2010.709,
+  "e": 2010.849,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "drinking",
+  "s": 2010.969,
+  "e": 2011.31,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "3.2",
+  "s": 2011.39,
+  "e": 2011.971,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "beer?",
+  "s": 2012.071,
+  "e": 2012.211,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "No,",
+  "s": 2012.592,
+  "e": 2012.692,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "sir.",
+  "s": 2012.792,
+  "e": 2012.953,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "Then",
+  "s": 2013.93,
+  "e": 2014.05,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "how",
+  "s": 2014.135,
+  "e": 2014.235,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "can",
+  "s": 2014.335,
+  "e": 2014.455,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "it",
+  "s": 2014.535,
+  "e": 2014.575,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "be",
+  "s": 2014.876,
+  "e": 2014.956,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "related",
+  "s": 2015.056,
+  "e": 2015.377,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "to",
+  "s": 2015.457,
+  "e": 2015.517,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "the",
+  "s": 2015.577,
+  "e": 2015.637,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "objective",
+  "s": 2015.677,
+  "e": 2016.158,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "you",
+  "s": 2016.218,
+  "e": 2016.318,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "described?",
+  "s": 2016.398,
+  "e": 2016.859,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "If",
+  "s": 2048.9,
+  "e": 2048.97,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "a",
+  "s": 2048.98,
+  "e": 2049.02,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "boy",
+  "s": 2049.03,
+  "e": 2049.3,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "and",
+  "s": 2049.4,
+  "e": 2049.48,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "a",
+  "s": 2049.52,
+  "e": 2049.54,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "girl",
+  "s": 2049.6,
+  "e": 2049.82,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "of",
+  "s": 2049.901,
+  "e": 2049.941,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "the",
+  "s": 2049.981,
+  "e": 2050.061,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "same",
+  "s": 2050.101,
+  "e": 2050.301,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "age",
+  "s": 2050.381,
+  "e": 2050.501,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "go",
+  "s": 2050.621,
+  "e": 2050.701,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "out",
+  "s": 2050.801,
+  "e": 2050.901,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "together,",
+  "s": 2050.961,
+  "e": 2051.261,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "the",
+  "s": 2051.301,
+  "e": 2051.381,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "girl",
+  "s": 2051.421,
+  "e": 2051.561,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "can",
+  "s": 2051.641,
+  "e": 2051.741,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "go",
+  "s": 2051.821,
+  "e": 2051.861,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "in",
+  "s": 2051.901,
+  "e": 2051.961,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "and",
+  "s": 2052.021,
+  "e": 2052.081,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "buy",
+  "s": 2052.141,
+  "e": 2052.301,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "it,",
+  "s": 2052.402,
+  "e": 2052.442,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "they",
+  "s": 2052.582,
+  "e": 2052.702,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "can",
+  "s": 2052.742,
+  "e": 2052.842,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "drink",
+  "s": 2052.882,
+  "e": 2053.042,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "it",
+  "s": 2053.102,
+  "e": 2053.142,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "together?",
+  "s": 2053.182,
+  "e": 2053.522,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "Yes.",
+  "s": 2054.222,
+  "e": 2054.402,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "But",
+  "s": 2055.543,
+  "e": 2055.643,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "the",
+  "s": 2055.703,
+  "e": 2055.763,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "legislature",
+  "s": 2055.803,
+  "e": 2056.303,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "just",
+  "s": 2056.323,
+  "e": 2056.423,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "didn't",
+  "s": 2056.443,
+  "e": 2056.623,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "think",
+  "s": 2056.663,
+  "e": 2056.783,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "of",
+  "s": 2056.863,
+  "e": 2056.903,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "that",
+  "s": 2056.943,
+  "e": 2057.043,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "eventuality?",
+  "s": 2057.083,
+  "e": 2057.684,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "Is",
+  "s": 2057.744,
+  "e": 2057.804,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "that",
+  "s": 2057.824,
+  "e": 2057.924,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "your",
+  "s": 2057.984,
+  "e": 2058.084,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "assumption?",
+  "s": 2058.124,
+  "e": 2058.524,
+  "speaker": "JUSTICE ONE"
+ },
+ {
+  "w": "No,",
+  "s": 2059.204,
+  "e": 2059.284,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "sir,",
+  "s": 2059.384,
+  "e": 2059.504,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "I'm",
+  "s": 2059.645,
+  "e": 2060.545,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "not",
+  "s": 2060.605,
+  "e": 2060.725,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "saying",
+  "s": 2060.765,
+  "e": 2060.945,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "they",
+  "s": 2060.965,
+  "e": 2061.045,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "didn't",
+  "s": 2061.065,
+  "e": 2061.225,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "think",
+  "s": 2061.245,
+  "e": 2061.405,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "of",
+  "s": 2061.485,
+  "e": 2061.525,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "it.",
+  "s": 2061.565,
+  "e": 2061.605,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "I'm",
+  "s": 2061.645,
+  "e": 2061.745,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "saying",
+  "s": 2061.825,
+  "e": 2062.086,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "that",
+  "s": 2062.126,
+  "e": 2062.226,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "the",
+  "s": 2063.606,
+  "e": 2063.706,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "statute,",
+  "s": 2063.746,
+  "e": 2064.246,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "and",
+  "s": 2065.327,
+  "e": 2065.407,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "I",
+  "s": 2065.447,
+  "e": 2065.467,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "would",
+  "s": 2065.527,
+  "e": 2065.647,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "have",
+  "s": 2065.847,
+  "e": 2065.967,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "to",
+  "s": 2066.007,
+  "e": 2066.047,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "be",
+  "s": 2066.087,
+  "e": 2066.147,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "candid",
+  "s": 2066.207,
+  "e": 2066.487,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "to",
+  "s": 2066.507,
+  "e": 2066.547,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "say",
+  "s": 2066.567,
+  "e": 2066.667,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "it's",
+  "s": 2066.707,
+  "e": 2066.787,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "not",
+  "s": 2066.827,
+  "e": 2066.948,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "perfect.",
+  "s": 2067.028,
+  "e": 2067.348,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "It",
+  "s": 2067.408,
+  "e": 2067.448,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "sure",
+  "s": 2067.508,
+  "e": 2067.628,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "doesn't",
+  "s": 2067.648,
+  "e": 2067.888,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "solve",
+  "s": 2067.968,
+  "e": 2068.308,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "all",
+  "s": 2068.528,
+  "e": 2068.628,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "the",
+  "s": 2068.688,
+  "e": 2068.748,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "problems,",
+  "s": 2068.808,
+  "e": 2069.148,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "even",
+  "s": 2069.228,
+  "e": 2069.369,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "if",
+  "s": 2069.449,
+  "e": 2069.489,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "our",
+  "s": 2069.649,
+  "e": 2069.729,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "offered",
+  "s": 2070.509,
+  "e": 2070.789,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "reasons",
+  "s": 2071.049,
+  "e": 2071.449,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "are",
+  "s": 2071.729,
+  "e": 2071.85,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "true.",
+  "s": 2072.71,
+  "e": 2072.93,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "What",
+  "s": 2073.21,
+  "e": 2073.33,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "problem",
+  "s": 2073.39,
+  "e": 2073.75,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "did",
+  "s": 2073.79,
+  "e": 2073.95,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "it",
+  "s": 2073.99,
+  "e": 2074.05,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "solve?",
+  "s": 2074.09,
+  "e": 2074.331,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "I",
+  "s": 2074.851,
+  "e": 2074.871,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "think",
+  "s": 2074.991,
+  "e": 2075.151,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "it",
+  "s": 2075.251,
+  "e": 2075.291,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "does",
+  "s": 2075.371,
+  "e": 2075.611,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "reduce",
+  "s": 2075.751,
+  "e": 2076.311,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "the",
+  "s": 2078.972,
+  "e": 2079.053,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "amount",
+  "s": 2079.113,
+  "e": 2079.413,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "of",
+  "s": 2079.553,
+  "e": 2079.593,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "traffic-involved",
+  "s": 2079.713,
+  "e": 2081.453,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "accidents",
+  "s": 2082.174,
+  "e": 2082.594,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "in",
+  "s": 2083.794,
+  "e": 2083.834,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "this",
+  "s": 2083.935,
+  "e": 2084.075,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "age",
+  "s": 2084.215,
+  "e": 2084.355,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "group.",
+  "s": 2084.435,
+  "e": 2084.595,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "which",
+  "s": 2084.835,
+  "e": 2084.975,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "will",
+  "s": 2085.035,
+  "e": 2085.175,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "affect",
+  "s": 2085.215,
+  "e": 2085.455,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "the",
+  "s": 2085.515,
+  "e": 2085.575,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "general",
+  "s": 2085.615,
+  "e": 2085.875,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "public.",
+  "s": 2085.935,
+  "e": 2086.115,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "Did",
+  "s": 2086.155,
+  "e": 2086.255,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "the",
+  "s": 2086.275,
+  "e": 2086.336,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "figures",
+  "s": 2086.396,
+  "e": 2086.736,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "show",
+  "s": 2086.776,
+  "e": 2086.916,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "that?",
+  "s": 2086.98,
+  "e": 2087.2,
+  "speaker": "JUSTICE MARSHALL"
+ },
+ {
+  "w": "A",
+  "s": 2088.52,
+  "e": 2088.6,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "reduction?",
+  "s": 2088.64,
+  "e": 2089.24,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "No,",
+  "s": 2089.5,
+  "e": 2089.62,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "sir.",
+  "s": 2089.64,
+  "e": 2089.88,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "The",
+  "s": 2090.24,
+  "e": 2090.4,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "figures",
+  "s": 2091.177,
+  "e": 2091.438,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "we've",
+  "s": 2091.498,
+  "e": 2091.698,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "submitted",
+  "s": 2091.718,
+  "e": 2091.938,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "to",
+  "s": 2091.978,
+  "e": 2092.018,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "the",
+  "s": 2092.058,
+  "e": 2092.118,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "court",
+  "s": 2092.178,
+  "e": 2092.358,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "did",
+  "s": 2092.398,
+  "e": 2092.518,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "not",
+  "s": 2092.558,
+  "e": 2092.678,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "show",
+  "s": 2092.758,
+  "e": 2092.898,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "reductions,",
+  "s": 2093.038,
+  "e": 2093.779,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "but",
+  "s": 2094.659,
+  "e": 2094.779,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "showed",
+  "s": 2094.859,
+  "e": 2095.099,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "percentages",
+  "s": 2095.199,
+  "e": 2095.719,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "of",
+  "s": 2095.799,
+  "e": 2095.839,
+  "speaker": "MR. GRAY"
+ },
+ {
+  "w": "involvement.",
+  "s": 2095.939,
+  "e": 2096.78,
+  "speaker": "MR. GRAY"
+ }
+]

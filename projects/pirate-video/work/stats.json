@@ -1,0 +1,76 @@
+{
+ "pdf_url_arg": null,
+ "mp3_url_arg": null,
+ "terms": [],
+ "mentions": null,
+ "laugh_rows": [
+  {
+   "t": 1740.438,
+   "next": 1740.978,
+   "speaker": "JUSTICE BREYER",
+   "before": "wonderful money-raising thing. What the state decides to do with its own website, charging $5 or something, is to run Rocky, Marvel, whatever, Spider-Man, and perhaps Groundhog Day, all right?",
+   "pause": 0.54,
+   "loud_s": 0.4,
+   "mean_over": 17.2,
+   "peak_over": 19.3,
+   "size": "medium"
+  },
+  {
+   "t": 2480.318,
+   "next": 2481.258,
+   "speaker": "JUSTICE BREYER",
+   "before": "knowledge, this Court hasn't really gone into. And it sounds like a pretty good mare's nest. Now the other view would be -- you'd lose, which you don't want to do --",
+   "pause": 0.94,
+   "loud_s": 0.0,
+   "mean_over": 2.6,
+   "peak_over": 8.8,
+   "size": "small"
+  }
+ ],
+ "long_qs": null,
+ "long_n": 0,
+ "quote_rows": null,
+ "quotes": [],
+ "silence_db": -48.9,
+ "opening_start": null,
+ "opening": [],
+ "opinion": null,
+ "case": "18-877",
+ "year": "2019",
+ "page_url": "https://www.supremecourt.gov/oral_arguments/audio/2019/18-877",
+ "mp3_url": "https://www.supremecourt.gov/media/audio/mp3files/18-877.mp3",
+ "pdf_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2019/18-877_6jfm.pdf",
+ "model": "medium.en",
+ "duration": 3653.52,
+ "asr_elapsed_s": 1334.0,
+ "asr_words": 5754,
+ "official_words": 5835,
+ "matched": 5607,
+ "shared": 0,
+ "clamped": 0,
+ "trimmed": 12,
+ "rewindowed": 0,
+ "match_rate": 96.09254498714652,
+ "turns": 86,
+ "laugh_markers": 2,
+ "mp3_bytes": 29228397,
+ "pauses": 178,
+ "checks": {
+  "time_order": {
+   "ok": true,
+   "detail": "0 words start before the previous word; 0 words end before they start"
+  },
+  "max_duration": {
+   "ok": true,
+   "detail": "0 words longer than 3 s outside laugh positions",
+   "examples": [],
+   "numbers": []
+  },
+  "short_words": 144,
+  "match_rate": {
+   "ok": true,
+   "detail": "96.09% (threshold 85%)"
+  }
+ },
+ "generated": "2026-12-23"
+}

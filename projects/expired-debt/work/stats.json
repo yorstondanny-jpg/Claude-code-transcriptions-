@@ -1,0 +1,436 @@
+{
+ "pdf_url_arg": null,
+ "mp3_url_arg": null,
+ "terms": [],
+ "mentions": null,
+ "laugh_rows": [],
+ "long_qs": null,
+ "long_n": 0,
+ "quote_rows": null,
+ "quotes": [],
+ "silence_db": -51.6,
+ "opening_start": null,
+ "opening": [],
+ "opinion": {
+  "case_url": "https://api.oyez.org/cases/2016/16-348",
+  "page_url": "https://www.oyez.org/cases/2016/16-348",
+  "found": true,
+  "count": 1,
+  "title": "Opinion Announcement - May 15, 2017",
+  "media_url": "https://api.oyez.org/case_media/opinion_announcement_audio/24372",
+  "mp3_url": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/2016/16-348/16-348_20170515-opinion.delivery.mp3",
+  "duration": 316.421256,
+  "mp3_bytes": 1295381,
+  "asr_elapsed_s": 162.1,
+  "trimmed": 0,
+  "rewindowed": 0,
+  "gaps_filled": [],
+  "speaker_turns": 1,
+  "speakers_inferred": 0,
+  "oyez_agree": [
+   684,
+   717,
+   725
+  ],
+  "diffs": [
+   [
+    12.6,
+    "Aliada",
+    "Aleida"
+   ],
+   [
+    31.9,
+    "been",
+    ""
+   ],
+   [
+    32.32,
+    "10",
+    "ten"
+   ],
+   [
+    42.24,
+    "He said",
+    "that"
+   ],
+   [
+    42.92,
+    "couldn't",
+    "could not"
+   ],
+   [
+    46.06,
+    "you're",
+    "\u201cYou are"
+   ],
+   [
+    46.82,
+    "it's",
+    "It is"
+   ],
+   [
+    51.22,
+    "John",
+    "Johnson"
+   ],
+   [
+    64.12,
+    "",
+    "at least"
+   ],
+   [
+    64.76,
+    "it's",
+    "it is"
+   ],
+   [
+    92.52,
+    "doesn't",
+    "does not"
+   ],
+   [
+    111.7,
+    "it's",
+    "it is"
+   ],
+   [
+    116.28,
+    "statute",
+    "stature"
+   ],
+   [
+    132.98,
+    "what",
+    ""
+   ],
+   [
+    133.58,
+    "wanted, doesn't",
+    "does not"
+   ],
+   [
+    138.44,
+    "didn't",
+    "did not"
+   ],
+   [
+    152.78,
+    "whether,",
+    ""
+   ],
+   [
+    175.74,
+    "a",
+    "the"
+   ],
+   [
+    176.4,
+    "a",
+    "the"
+   ],
+   [
+    208.98,
+    "they're",
+    "they are"
+   ],
+   [
+    212.2,
+    "That's",
+    "That is"
+   ],
+   [
+    219.54,
+    "",
+    "more --"
+   ],
+   [
+    232.76,
+    "it's",
+    "it is"
+   ],
+   [
+    263.56,
+    "don't",
+    "\u201cDo not"
+   ],
+   [
+    308.2,
+    "Ginsburg",
+    "Ginsberg"
+   ]
+  ],
+  "dropped": [],
+  "redone": [
+   [
+    165.54,
+    "John Thoreau's claim was that the defendant had to raise it, and that Davidson",
+    "Johnson"
+   ],
+   [
+    302.46,
+    "oath of the court in the 11th",
+    "Eleventh"
+   ]
+  ],
+  "words": 717,
+  "opening": [
+   [
+    0.0,
+    "JUSTICE BREYER",
+    "Now, the second case is called Midland Funding v. Johnson. Midland Funding filed a claim as a creditor in a bankruptcy, a personal bankruptcy of Aliada Johnson. The proof of claim that it filed said that Johnson owed Midland Funding a credit card debt of about $1,900. It was a problem for Midland. That collection effort it was making was on a credit card where the last charge had been made 10 years earlier, and the statute of limitations is just six years. Johnson's lawyer objected. He said Midland couldn't get that money. And the bankruptcy court said, you're absolutely right, it's out of date. They disallowed it. Then later, John brought a lawsuit against Midland seeking damages, special damages, under the Fair Debt Collection Practices Act. Now, that act, as far as it's relevant here, says a debt collector, and we count Midland as a debt collector, cannot make a, quote, false, deceptive, or misleading representation or engage in any unfair or unconscionable means to collect a debt. Do any of those terms apply to what Midland did? The district court thought none of them applied. All it did was assert an untimely claim that might not be such a great thing, but it doesn't fall within those terms. The Eleventh Circuit, however, reversed. On the contrary, we are asked to decide who is right, and we end up agreeing with the district court. We think that the act, the Fair Debt Collection Act, does not apply those five terms. We think it's fairly clear that Midland's proof of claim, though it was filed after the statute of limitations period had run, was not false, deceptive, or misleading. Ordinarily in the law, untimeliness is an affirmative defense to be raised by the plaintiff, by the defendant, rather. The plaintiff, which is in effect what Midland wanted, doesn't have to assert it. He can assert the claim, and then the defendant has to raise it, and so he didn't do anything misleading or deceptive. We show all that by going through the Bankruptcy Code, the words there, fairly technical. Now, whether, whether filing an untimely claim is unfair or unconscionable is a much closer question, but ultimately we conclude it was not. Johnson points out that several lower courts have indicated in the context of an ordinary civil action to collect a debt, that a debt collector's assertion of a time, of a claim known to be time-barred is unfair."
+   ]
+  ],
+  "full_text": [
+   [
+    0.0,
+    "JUSTICE BREYER",
+    "Now, the second case is called Midland Funding v. Johnson. Midland Funding filed a claim as a creditor in a bankruptcy, a personal bankruptcy of Aliada Johnson. The proof of claim that it filed said that Johnson owed Midland Funding a credit card debt of about $1,900. It was a problem for Midland. That collection effort it was making was on a credit card where the last charge had been made 10 years earlier, and the statute of limitations is just six years. Johnson's lawyer objected. He said Midland couldn't get that money. And the bankruptcy court said, you're absolutely right, it's out of date. They disallowed it. Then later, John brought a lawsuit against Midland seeking damages, special damages, under the Fair Debt Collection Practices Act. Now, that act, as far as it's relevant here, says a debt collector, and we count Midland as a debt collector, cannot make a, quote, false, deceptive, or misleading representation or engage in any unfair or unconscionable means to collect a debt. Do any of those terms apply to what Midland did? The district court thought none of them applied. All it did was assert an untimely claim that might not be such a great thing, but it doesn't fall within those terms. The Eleventh Circuit, however, reversed. On the contrary, we are asked to decide who is right, and we end up agreeing with the district court. We think that the act, the Fair Debt Collection Act, does not apply those five terms. We think it's fairly clear that Midland's proof of claim, though it was filed after the statute of limitations period had run, was not false, deceptive, or misleading. Ordinarily in the law, untimeliness is an affirmative defense to be raised by the plaintiff, by the defendant, rather. The plaintiff, which is in effect what Midland wanted, doesn't have to assert it. He can assert the claim, and then the defendant has to raise it, and so he didn't do anything misleading or deceptive. We show all that by going through the Bankruptcy Code, the words there, fairly technical. Now, whether, whether filing an untimely claim is unfair or unconscionable is a much closer question, but ultimately we conclude it was not. Johnson points out that several lower courts have indicated in the context of an ordinary civil action to collect a debt, that a debt collector's assertion of a time, of a claim known to be time-barred is unfair. But the lower courts rested their conclusions primarily on their concern that a consumer might unwittingly repay a time-barred debt, and here in this bankruptcy context, that concern has less force. A personal bankruptcy involves a trustee who has to examine the proofs of claim and who will, as here, pose objections where appropriate, including objections based on untimeliness, which, when they're valid, will lead to disallowance of the claim. That's what happened. Moreover, the debtor initiates the bankruptcy proceeding. Procedural bankruptcy rules are more directly guide the evaluation of claims, and the claims resolution process is more streamlined. All that is to say that the consumer or the debtor is less likely to be taken unawares when it's a personal bankruptcy through the filing of an untimely claim. At the same time, bankruptcy proceedings are special in that the bankruptcy code, as this Court has said, reflects a delicate balance of a debtor's protections and obligations. Perhaps for that reason, the Advisory Committee on the Bankruptcy Rules considered that it rejected a proposal that would have changed the nature of the affirmative untimeliness defense. So they said, don't do it. We do not believe, in a different context, we do not believe that Congress, in the Fair Debt Collection Practices Act, intended to change that bankruptcy code balance. For these and other reasons set forth in our opinion, we conclude that a creditor's filing of an untimely claim is not, just by itself, a false, deceptive, misleading, unfair, or unconscionable debt collection practice, as those terms are used in the Fair Debt Collection Practices Act. So we reverse the contrary determination of the Eleventh Circuit. Justice Sotomayor has filed a dissenting opinion in which Justices Ginsburg and Kagan have joined. Justice Gorsuch took no part in the consideration or decision of this case."
+   ]
+  ],
+  "sentences": [
+   [
+    0.0,
+    "JUSTICE BREYER",
+    "Now, the second case is called Midland Funding v. Johnson."
+   ],
+   [
+    5.58,
+    "JUSTICE BREYER",
+    "Midland Funding filed a claim as a creditor in a bankruptcy, a personal bankruptcy of Aliada Johnson."
+   ],
+   [
+    15.02,
+    "JUSTICE BREYER",
+    "The proof of claim that it filed said that Johnson owed Midland Funding a credit card debt of about $1,900."
+   ],
+   [
+    23.8,
+    "JUSTICE BREYER",
+    "It was a problem for Midland."
+   ],
+   [
+    25.66,
+    "JUSTICE BREYER",
+    "That collection effort it was making was on a credit card where the last charge had been made 10 years earlier, and the statute of limitations is just six years."
+   ],
+   [
+    39.94,
+    "JUSTICE BREYER",
+    "Johnson's lawyer objected."
+   ],
+   [
+    42.24,
+    "JUSTICE BREYER",
+    "He said Midland couldn't get that money."
+   ],
+   [
+    44.48,
+    "JUSTICE BREYER",
+    "And the bankruptcy court said, you're absolutely right, it's out of date."
+   ],
+   [
+    47.98,
+    "JUSTICE BREYER",
+    "They disallowed it."
+   ],
+   [
+    50.0,
+    "JUSTICE BREYER",
+    "Then later, John brought a lawsuit against Midland seeking damages, special damages, under the Fair Debt Collection Practices Act."
+   ],
+   [
+    62.2,
+    "JUSTICE BREYER",
+    "Now, that act, as far as it's relevant here, says a debt collector, and we count Midland as a debt collector, cannot make a, quote, false, deceptive, or misleading representation or engage in any unfair or unconscionable means to collect a debt."
+   ],
+   [
+    81.02,
+    "JUSTICE BREYER",
+    "Do any of those terms apply to what Midland did?"
+   ],
+   [
+    84.68,
+    "JUSTICE BREYER",
+    "The district court thought none of them applied."
+   ],
+   [
+    87.68,
+    "JUSTICE BREYER",
+    "All it did was assert an untimely claim that might not be such a great thing, but it doesn't fall within those terms."
+   ],
+   [
+    95.34,
+    "JUSTICE BREYER",
+    "The Eleventh Circuit, however, reversed."
+   ],
+   [
+    98.42,
+    "JUSTICE BREYER",
+    "On the contrary, we are asked to decide who is right, and we end up agreeing with the district court."
+   ],
+   [
+    104.64,
+    "JUSTICE BREYER",
+    "We think that the act, the Fair Debt Collection Act, does not apply those five terms."
+   ],
+   [
+    110.9,
+    "JUSTICE BREYER",
+    "We think it's fairly clear that Midland's proof of claim, though it was filed after the statute of limitations period had run, was not false, deceptive, or misleading."
+   ],
+   [
+    122.66,
+    "JUSTICE BREYER",
+    "Ordinarily in the law, untimeliness is an affirmative defense to be raised by the plaintiff, by the defendant, rather."
+   ],
+   [
+    131.54,
+    "JUSTICE BREYER",
+    "The plaintiff, which is in effect what Midland wanted, doesn't have to assert it."
+   ],
+   [
+    135.02,
+    "JUSTICE BREYER",
+    "He can assert the claim, and then the defendant has to raise it, and so he didn't do anything misleading or deceptive."
+   ],
+   [
+    141.96,
+    "JUSTICE BREYER",
+    "We show all that by going through the Bankruptcy Code, the words there, fairly technical."
+   ],
+   [
+    152.1,
+    "JUSTICE BREYER",
+    "Now, whether, whether filing an untimely claim is unfair or unconscionable is a much closer question, but ultimately we conclude it was not."
+   ],
+   [
+    165.6,
+    "JUSTICE BREYER",
+    "Johnson points out that several lower courts have indicated in the context of an ordinary civil action to collect a debt, that a debt collector's assertion of a time, of a claim known to be time-barred is unfair."
+   ],
+   [
+    180.08,
+    "JUSTICE BREYER",
+    "But the lower courts rested their conclusions primarily on their concern that a consumer might unwittingly repay a time-barred debt, and here in this bankruptcy context, that concern has less force."
+   ],
+   [
+    196.4,
+    "JUSTICE BREYER",
+    "A personal bankruptcy involves a trustee who has to examine the proofs of claim and who will, as here, pose objections where appropriate, including objections based on untimeliness, which, when they're valid, will lead to disallowance of the claim."
+   ],
+   [
+    212.2,
+    "JUSTICE BREYER",
+    "That's what happened."
+   ],
+   [
+    214.58,
+    "JUSTICE BREYER",
+    "Moreover, the debtor initiates the bankruptcy proceeding."
+   ],
+   [
+    218.1,
+    "JUSTICE BREYER",
+    "Procedural bankruptcy rules are more directly guide the evaluation of claims, and the claims resolution process is more streamlined."
+   ],
+   [
+    225.42,
+    "JUSTICE BREYER",
+    "All that is to say that the consumer or the debtor is less likely to be taken unawares when it's a personal bankruptcy through the filing of an untimely claim."
+   ],
+   [
+    237.38,
+    "JUSTICE BREYER",
+    "At the same time, bankruptcy proceedings are special in that the bankruptcy code, as this Court has said, reflects a delicate balance of a debtor's protections and obligations."
+   ],
+   [
+    250.58,
+    "JUSTICE BREYER",
+    "Perhaps for that reason, the Advisory Committee on the Bankruptcy Rules considered that it rejected a proposal that would have changed the nature of the affirmative untimeliness defense."
+   ],
+   [
+    262.9,
+    "JUSTICE BREYER",
+    "So they said, don't do it."
+   ],
+   [
+    264.98,
+    "JUSTICE BREYER",
+    "We do not believe, in a different context, we do not believe that Congress, in the Fair Debt Collection Practices Act, intended to change that bankruptcy code balance."
+   ],
+   [
+    276.92,
+    "JUSTICE BREYER",
+    "For these and other reasons set forth in our opinion, we conclude that a creditor's filing of an untimely claim is not, just by itself, a false, deceptive, misleading, unfair, or unconscionable debt collection practice, as those terms are used in the Fair Debt Collection Practices Act."
+   ],
+   [
+    298.94,
+    "JUSTICE BREYER",
+    "So we reverse the contrary determination of the Eleventh Circuit."
+   ],
+   [
+    303.96,
+    "JUSTICE BREYER",
+    "Justice Sotomayor has filed a dissenting opinion in which Justices Ginsburg and Kagan have joined."
+   ],
+   [
+    310.94,
+    "JUSTICE BREYER",
+    "Justice Gorsuch took no part in the consideration or decision of this case."
+   ]
+  ],
+  "lines": [
+   [
+    "JUSTICE BREYER",
+    0.0,
+    315.66,
+    714
+   ]
+  ],
+  "checks": {
+   "order_bad": 0,
+   "long_bad": []
+  },
+  "show_full": false,
+  "mention_terms": [],
+  "mentions": null
+ },
+ "case": "16-348",
+ "year": "2016",
+ "page_url": "https://www.supremecourt.gov/oral_arguments/audio/2016/16-348",
+ "mp3_url": "https://www.supremecourt.gov/media/audio/mp3files/16-348.mp3",
+ "pdf_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2016/16-348_2cp3.pdf",
+ "model": "medium.en",
+ "duration": 3662.112,
+ "asr_elapsed_s": 278.2,
+ "asr_words": 1426,
+ "official_words": 1424,
+ "matched": 1351,
+ "shared": 1,
+ "clamped": 0,
+ "trimmed": 0,
+ "rewindowed": 0,
+ "match_rate": 94.87359550561797,
+ "turns": 45,
+ "laugh_markers": 0,
+ "mp3_bytes": 29297133,
+ "pauses": 41,
+ "checks": {
+  "time_order": {
+   "ok": true,
+   "detail": "0 words start before the previous word; 0 words end before they start"
+  },
+  "max_duration": {
+   "ok": true,
+   "detail": "0 words longer than 3 s outside laugh positions",
+   "examples": [],
+   "numbers": []
+  },
+  "short_words": 45,
+  "match_rate": {
+   "ok": true,
+   "detail": "94.87% (threshold 85%)"
+  }
+ },
+ "generated": "2026-12-23"
+}
