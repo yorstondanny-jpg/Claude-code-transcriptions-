@@ -1,0 +1,4070 @@
+[
+ {
+  "w": "that",
+  "s": 129.34,
+  "e": 129.52,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "we",
+  "s": 129.52,
+  "e": 129.64,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "have",
+  "s": 129.64,
+  "e": 129.82,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "an",
+  "s": 129.82,
+  "e": 129.94,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "extremely",
+  "s": 129.94,
+  "e": 130.3,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "sympathetic",
+  "s": 130.3,
+  "e": 130.82,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "opponent",
+  "s": 130.82,
+  "e": 132.46,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "for",
+  "s": 132.46,
+  "e": 132.92,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "you.",
+  "s": 132.92,
+  "e": 133.12,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "We",
+  "s": 134.02,
+  "e": 134.12,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "have",
+  "s": 134.12,
+  "e": 134.28,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "a",
+  "s": 134.28,
+  "e": 134.54,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "monastery",
+  "s": 134.54,
+  "e": 135.02,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "making",
+  "s": 135.02,
+  "e": 135.56,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "what",
+  "s": 135.56,
+  "e": 135.88,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "sounds",
+  "s": 135.88,
+  "e": 136.18,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "like",
+  "s": 136.18,
+  "e": 136.46,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "wonderful",
+  "s": 136.46,
+  "e": 136.86,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "caskets,",
+  "s": 136.86,
+  "e": 137.68,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "no",
+  "s": 137.68,
+  "e": 137.9,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "question",
+  "s": 137.9,
+  "e": 138.28,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "about",
+  "s": 138.28,
+  "e": 138.62,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "that.",
+  "s": 138.62,
+  "e": 138.96,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "But",
+  "s": 139.12,
+  "e": 139.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "this",
+  "s": 139.48,
+  "e": 139.64,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "law",
+  "s": 139.64,
+  "e": 139.9,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "applies",
+  "s": 139.9,
+  "e": 140.26,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "equally",
+  "s": 140.26,
+  "e": 140.86,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "to,",
+  "s": 140.86,
+  "e": 141.82,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "you",
+  "s": 142.0,
+  "e": 142.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "know,",
+  "s": 142.48,
+  "e": 142.64,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "if",
+  "s": 142.66,
+  "e": 142.84,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "I",
+  "s": 142.84,
+  "e": 142.96,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "decided",
+  "s": 142.96,
+  "e": 143.38,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "in",
+  "s": 143.38,
+  "e": 143.52,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "my",
+  "s": 143.52,
+  "e": 143.56,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "garage",
+  "s": 143.56,
+  "e": 143.96,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "to",
+  "s": 143.96,
+  "e": 144.16,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "just",
+  "s": 144.16,
+  "e": 144.32,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "start",
+  "s": 144.32,
+  "e": 144.56,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "hammering",
+  "s": 144.56,
+  "e": 145.24,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "nails",
+  "s": 145.24,
+  "e": 145.44,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "and,",
+  "s": 145.44,
+  "e": 145.82,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "you",
+  "s": 145.84,
+  "e": 146.76,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "know,",
+  "s": 146.76,
+  "e": 146.94,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "wood",
+  "s": 146.96,
+  "e": 147.26,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "and",
+  "s": 147.26,
+  "e": 147.54,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "just",
+  "s": 147.54,
+  "e": 147.74,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "taking",
+  "s": 147.74,
+  "e": 148.64,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "advantage",
+  "s": 148.64,
+  "e": 149.1,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "of",
+  "s": 149.1,
+  "e": 149.44,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "bereaved",
+  "s": 149.44,
+  "e": 149.82,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "people",
+  "s": 149.82,
+  "e": 150.08,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "on",
+  "s": 150.08,
+  "e": 150.4,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "my",
+  "s": 150.4,
+  "e": 150.54,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "block",
+  "s": 150.54,
+  "e": 150.84,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "and",
+  "s": 150.84,
+  "e": 151.12,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "saying,",
+  "s": 151.12,
+  "e": 151.34,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "here's",
+  "s": 151.38,
+  "e": 151.68,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "a",
+  "s": 151.68,
+  "e": 151.68,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "casket,",
+  "s": 151.68,
+  "e": 152.16,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "it's",
+  "s": 152.18,
+  "e": 152.32,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "a",
+  "s": 152.32,
+  "e": 152.36,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "lot",
+  "s": 152.36,
+  "e": 152.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "cheaper",
+  "s": 152.48,
+  "e": 152.72,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "than",
+  "s": 152.72,
+  "e": 153.04,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "Joe's",
+  "s": 153.04,
+  "e": 153.92,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "funeral",
+  "s": 153.92,
+  "e": 154.18,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "home.",
+  "s": 154.18,
+  "e": 154.54,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "In",
+  "s": 154.72,
+  "e": 155.1,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "other",
+  "s": 155.1,
+  "e": 155.28,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "words,",
+  "s": 155.28,
+  "e": 155.56,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "the",
+  "s": 155.6,
+  "e": 155.72,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "fact",
+  "s": 155.72,
+  "e": 156.44,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "of",
+  "s": 156.44,
+  "e": 156.7,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "who",
+  "s": 156.7,
+  "e": 156.9,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "our",
+  "s": 156.9,
+  "e": 157.24,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "litigants",
+  "s": 157.24,
+  "e": 158.58,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "They",
+  "s": 371.0,
+  "e": 371.26,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "get",
+  "s": 371.26,
+  "e": 371.42,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "an",
+  "s": 371.42,
+  "e": 371.54,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "exclusive.",
+  "s": 371.54,
+  "e": 371.78,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "Right.",
+  "s": 372.24,
+  "e": 372.6,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "I",
+  "s": 372.68,
+  "e": 372.88,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "like",
+  "s": 372.88,
+  "e": 373.16,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "the",
+  "s": 373.16,
+  "e": 373.3,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "word,",
+  "s": 373.3,
+  "e": 373.52,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "but",
+  "s": 373.56,
+  "e": 373.72,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "isn't",
+  "s": 373.72,
+  "e": 374.02,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "that",
+  "s": 374.02,
+  "e": 374.08,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "what",
+  "s": 374.08,
+  "e": 374.36,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "they",
+  "s": 374.36,
+  "e": 374.52,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "did?",
+  "s": 374.52,
+  "e": 374.7,
+  "speaker": "JUDGE HIGGINBOTHAM"
+ },
+ {
+  "w": "That's",
+  "s": 375.42,
+  "e": 375.78,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "true.",
+  "s": 375.78,
+  "e": 375.92,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "I'm",
+  "s": 376.0,
+  "e": 376.14,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "not",
+  "s": 376.14,
+  "e": 376.26,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "denying",
+  "s": 376.26,
+  "e": 376.64,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "it.",
+  "s": 376.64,
+  "e": 376.78,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "I'm",
+  "s": 376.82,
+  "e": 376.9,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "agreeing",
+  "s": 376.9,
+  "e": 377.08,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "with",
+  "s": 377.08,
+  "e": 377.32,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "you.",
+  "s": 377.32,
+  "e": 377.44,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "If",
+  "s": 922.92,
+  "e": 923.0,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "you",
+  "s": 923.04,
+  "e": 923.08,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "want",
+  "s": 923.08,
+  "e": 923.28,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "to",
+  "s": 923.28,
+  "e": 923.36,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "give",
+  "s": 923.36,
+  "e": 923.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "us",
+  "s": 923.48,
+  "e": 923.66,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "in",
+  "s": 923.66,
+  "e": 923.76,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "one",
+  "s": 923.76,
+  "e": 923.98,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "sentence",
+  "s": 923.98,
+  "e": 924.34,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "what",
+  "s": 924.34,
+  "e": 924.5,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "you",
+  "s": 924.5,
+  "e": 924.62,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "think",
+  "s": 924.62,
+  "e": 924.8,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "your",
+  "s": 924.8,
+  "e": 924.94,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "best",
+  "s": 924.94,
+  "e": 925.18,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "rationale",
+  "s": 925.18,
+  "e": 925.66,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "for",
+  "s": 925.66,
+  "e": 926.02,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "this",
+  "s": 926.02,
+  "e": 926.28,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "statute",
+  "s": 926.28,
+  "e": 927.06,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "is,",
+  "s": 927.06,
+  "e": 927.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "give",
+  "s": 927.56,
+  "e": 927.84,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "it",
+  "s": 927.84,
+  "e": 928.02,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "to",
+  "s": 928.02,
+  "e": 928.12,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "us.",
+  "s": 928.12,
+  "e": 928.32,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "and",
+  "s": 928.34,
+  "e": 928.42,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "then",
+  "s": 928.42,
+  "e": 928.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "Judge",
+  "s": 928.48,
+  "e": 928.68,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "Higginson",
+  "s": 928.68,
+  "e": 928.98,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "has",
+  "s": 928.98,
+  "e": 929.2,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "a",
+  "s": 929.2,
+  "e": 929.34,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "quick",
+  "s": 929.34,
+  "e": 929.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "question",
+  "s": 929.48,
+  "e": 929.86,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "and",
+  "s": 929.86,
+  "e": 929.98,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "we'll",
+  "s": 929.98,
+  "e": 930.06,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "let",
+  "s": 930.06,
+  "e": 930.16,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "you",
+  "s": 930.16,
+  "e": 930.26,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "go.",
+  "s": 930.26,
+  "e": 930.4,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "The",
+  "s": 930.52,
+  "e": 930.7,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "best",
+  "s": 930.7,
+  "e": 930.82,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "rationale",
+  "s": 930.82,
+  "e": 931.12,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "for",
+  "s": 931.12,
+  "e": 931.34,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "the",
+  "s": 931.34,
+  "e": 931.4,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "statute,",
+  "s": 931.4,
+  "e": 931.7,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "both",
+  "s": 931.82,
+  "e": 931.98,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "for",
+  "s": 931.98,
+  "e": 932.08,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "eco",
+  "s": 932.08,
+  "e": 932.26,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "-protection",
+  "s": 932.26,
+  "e": 932.62,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "and",
+  "s": 932.62,
+  "e": 932.94,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "for",
+  "s": 932.94,
+  "e": 933.08,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "due",
+  "s": 933.08,
+  "e": 933.2,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "process,",
+  "s": 933.2,
+  "e": 933.58,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "is",
+  "s": 933.68,
+  "e": 933.96,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "that",
+  "s": 933.96,
+  "e": 934.08,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "there",
+  "s": 934.08,
+  "e": 934.2,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "is",
+  "s": 934.2,
+  "e": 934.34,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "a",
+  "s": 934.34,
+  "e": 934.46,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "rational",
+  "s": 934.46,
+  "e": 934.7,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "connection",
+  "s": 934.7,
+  "e": 935.08,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "between",
+  "s": 935.08,
+  "e": 935.42,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "both",
+  "s": 935.42,
+  "e": 936.24,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "the",
+  "s": 936.24,
+  "e": 936.36,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "classification",
+  "s": 936.36,
+  "e": 936.72,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "of",
+  "s": 936.72,
+  "e": 937.9,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "sellers",
+  "s": 937.9,
+  "e": 938.4,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "in",
+  "s": 938.4,
+  "e": 938.94,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "the",
+  "s": 938.94,
+  "e": 939.06,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "statute",
+  "s": 939.06,
+  "e": 939.4,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "and",
+  "s": 939.4,
+  "e": 940.1,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "for",
+  "s": 940.1,
+  "e": 941.08,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "the",
+  "s": 941.08,
+  "e": 941.4,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "connection",
+  "s": 941.4,
+  "e": 943.64,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "between",
+  "s": 943.64,
+  "e": 944.06,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "the",
+  "s": 944.06,
+  "e": 944.28,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "restriction",
+  "s": 944.28,
+  "e": 944.58,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "of",
+  "s": 944.58,
+  "e": 945.3,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "sales",
+  "s": 945.3,
+  "e": 945.58,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "to",
+  "s": 945.58,
+  "e": 945.82,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "funeral",
+  "s": 945.82,
+  "e": 946.04,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "directors",
+  "s": 946.04,
+  "e": 946.42,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "for",
+  "s": 946.42,
+  "e": 946.92,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "due",
+  "s": 946.92,
+  "e": 947.08,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "process.",
+  "s": 947.08,
+  "e": 947.56,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "That",
+  "s": 947.62,
+  "e": 948.0,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "is,",
+  "s": 948.0,
+  "e": 948.22,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "that.",
+  "s": 948.26,
+  "e": 948.62,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "it",
+  "s": 948.64,
+  "e": 948.72,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "protects",
+  "s": 948.74,
+  "e": 949.02,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "against",
+  "s": 949.02,
+  "e": 949.32,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "the",
+  "s": 949.32,
+  "e": 949.5,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "trauma",
+  "s": 949.5,
+  "e": 949.8,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "of",
+  "s": 949.8,
+  "e": 950.52,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "the",
+  "s": 950.52,
+  "e": 950.74,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "wrong",
+  "s": 950.74,
+  "e": 951.0,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "size",
+  "s": 951.0,
+  "e": 951.22,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "coffin",
+  "s": 951.22,
+  "e": 951.6,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "arriving.",
+  "s": 951.6,
+  "e": 951.82,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "That's",
+  "s": 952.12,
+  "e": 952.32,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "basically",
+  "s": 952.32,
+  "e": 952.84,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "it.",
+  "s": 952.84,
+  "e": 953.08,
+  "speaker": "MR. GRUNING"
+ },
+ {
+  "w": "Have",
+  "s": 1096.88,
+  "e": 1097.1,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "you",
+  "s": 1097.1,
+  "e": 1097.3,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "ever",
+  "s": 1097.3,
+  "e": 1097.96,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "fined",
+  "s": 1097.96,
+  "e": 1099.6,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "or",
+  "s": 1099.6,
+  "e": 1099.98,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "put",
+  "s": 1099.98,
+  "e": 1100.28,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "someone",
+  "s": 1100.28,
+  "e": 1100.56,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "in",
+  "s": 1100.56,
+  "e": 1100.76,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "jail",
+  "s": 1100.76,
+  "e": 1101.02,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "or",
+  "s": 1101.02,
+  "e": 1101.74,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "even",
+  "s": 1101.74,
+  "e": 1102.06,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "ceased",
+  "s": 1102.06,
+  "e": 1102.7,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "and",
+  "s": 1102.7,
+  "e": 1102.92,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "desist",
+  "s": 1102.92,
+  "e": 1103.3,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "the",
+  "s": 1103.3,
+  "e": 1103.96,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "seller",
+  "s": 1103.96,
+  "e": 1104.36,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "of",
+  "s": 1104.36,
+  "e": 1104.74,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "a",
+  "s": 1104.74,
+  "e": 1104.84,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "casket",
+  "s": 1104.84,
+  "e": 1105.26,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "because",
+  "s": 1105.26,
+  "e": 1105.92,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "of",
+  "s": 1105.92,
+  "e": 1106.16,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "any",
+  "s": 1106.16,
+  "e": 1106.3,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "of",
+  "s": 1106.3,
+  "e": 1106.42,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "those",
+  "s": 1106.42,
+  "e": 1106.56,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "bad",
+  "s": 1106.56,
+  "e": 1106.74,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "things?",
+  "s": 1106.74,
+  "e": 1106.96,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "I",
+  "s": 1107.22,
+  "e": 1107.42,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "don't",
+  "s": 1107.42,
+  "e": 1107.52,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "represent",
+  "s": 1107.52,
+  "e": 1107.72,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "the",
+  "s": 1107.72,
+  "e": 1108.02,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "board,",
+  "s": 1108.02,
+  "e": 1108.24,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "Your",
+  "s": 1108.34,
+  "e": 1108.42,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "Honor,",
+  "s": 1108.42,
+  "e": 1108.58,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "Has",
+  "s": 1123.44,
+  "e": 1123.8,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "the",
+  "s": 1123.8,
+  "e": 1124.02,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "Board",
+  "s": 1124.02,
+  "e": 1124.26,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "ever",
+  "s": 1124.26,
+  "e": 1124.58,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "had",
+  "s": 1124.58,
+  "e": 1124.96,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "to",
+  "s": 1124.96,
+  "e": 1125.14,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "enforce",
+  "s": 1125.14,
+  "e": 1125.44,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "this",
+  "s": 1125.44,
+  "e": 1126.38,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "against",
+  "s": 1126.38,
+  "e": 1126.98,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "a",
+  "s": 1126.98,
+  "e": 1127.3,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "retail",
+  "s": 1127.3,
+  "e": 1127.6,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "seller",
+  "s": 1127.6,
+  "e": 1128.0,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "ever",
+  "s": 1128.0,
+  "e": 1128.42,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "if",
+  "s": 1128.42,
+  "e": 1128.6,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "there's",
+  "s": 1128.6,
+  "e": 1128.74,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "so",
+  "s": 1128.74,
+  "e": 1128.9,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "many",
+  "s": 1128.9,
+  "e": 1129.16,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "dangers",
+  "s": 1129.16,
+  "e": 1129.56,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "to",
+  "s": 1129.56,
+  "e": 1129.82,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "consumers?",
+  "s": 1129.82,
+  "e": 1130.12,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "I",
+  "s": 1130.42,
+  "e": 1130.6,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "think",
+  "s": 1130.6,
+  "e": 1130.98,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "there",
+  "s": 1130.98,
+  "e": 1131.12,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "was",
+  "s": 1131.12,
+  "e": 1131.24,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "a",
+  "s": 1131.24,
+  "e": 1131.32,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "previous",
+  "s": 1131.32,
+  "e": 1131.56,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "action",
+  "s": 1131.56,
+  "e": 1132.58,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "by",
+  "s": 1132.58,
+  "e": 1132.76,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "the",
+  "s": 1132.76,
+  "e": 1132.92,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "Board",
+  "s": 1132.92,
+  "e": 1133.14,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "prior",
+  "s": 1133.14,
+  "e": 1133.48,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "to",
+  "s": 1133.48,
+  "e": 1133.72,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "this",
+  "s": 1133.72,
+  "e": 1133.92,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "where.",
+  "s": 1133.92,
+  "e": 1134.1,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "they",
+  "s": 1134.1,
+  "e": 1134.24,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "did",
+  "s": 1134.24,
+  "e": 1134.38,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "bring",
+  "s": 1134.38,
+  "e": 1134.54,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "an",
+  "s": 1134.54,
+  "e": 1134.66,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "action",
+  "s": 1134.66,
+  "e": 1134.9,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "against",
+  "s": 1134.9,
+  "e": 1135.22,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "another",
+  "s": 1135.22,
+  "e": 1135.86,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "company",
+  "s": 1135.86,
+  "e": 1136.32,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "that",
+  "s": 1136.32,
+  "e": 1137.02,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "didn't",
+  "s": 1137.02,
+  "e": 1137.8,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "go",
+  "s": 1137.8,
+  "e": 1137.96,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "forward",
+  "s": 1137.96,
+  "e": 1138.36,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "because",
+  "s": 1138.36,
+  "e": 1138.6,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "they",
+  "s": 1138.6,
+  "e": 1138.78,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "went",
+  "s": 1138.78,
+  "e": 1138.9,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "out",
+  "s": 1138.9,
+  "e": 1139.02,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "of",
+  "s": 1139.02,
+  "e": 1139.1,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "business.",
+  "s": 1139.1,
+  "e": 1139.32,
+  "speaker": "MR. RANSON"
+ },
+ {
+  "w": "So",
+  "s": 1139.66,
+  "e": 1140.0,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "never.",
+  "s": 1140.0,
+  "e": 1140.2,
+  "speaker": "JUDGE HIGGINSON"
+ },
+ {
+  "w": "Well,",
+  "s": 1140.5,
+  "e": 1141.0,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "I",
+  "s": 1141.06,
+  "e": 1141.12,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "mean,",
+  "s": 1141.12,
+  "e": 1141.32,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "in",
+  "s": 1141.34,
+  "e": 1141.54,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "Texas,",
+  "s": 1141.54,
+  "e": 1141.96,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "Boards",
+  "s": 1142.2,
+  "e": 1142.6,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "don't",
+  "s": 1142.6,
+  "e": 1142.9,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "have",
+  "s": 1142.9,
+  "e": 1143.0,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "jurisdiction",
+  "s": 1143.0,
+  "e": 1143.34,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "over",
+  "s": 1143.34,
+  "e": 1143.82,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "people",
+  "s": 1143.82,
+  "e": 1144.3,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "they",
+  "s": 1144.3,
+  "e": 1144.56,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "don't",
+  "s": 1144.56,
+  "e": 1144.88,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "regulate.",
+  "s": 1144.88,
+  "e": 1145.18,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "So",
+  "s": 1145.48,
+  "e": 1145.66,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "if",
+  "s": 1145.66,
+  "e": 1145.78,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "you",
+  "s": 1145.78,
+  "e": 1145.88,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "don't",
+  "s": 1145.88,
+  "e": 1146.1,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "have",
+  "s": 1146.1,
+  "e": 1146.2,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "a",
+  "s": 1146.2,
+  "e": 1146.32,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "license,",
+  "s": 1146.32,
+  "e": 1146.62,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "the",
+  "s": 1147.02,
+  "e": 1147.38,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "State",
+  "s": 1147.38,
+  "e": 1147.6,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "Bar",
+  "s": 1147.6,
+  "e": 1148.04,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "of",
+  "s": 1148.04,
+  "e": 1148.18,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "Texas",
+  "s": 1148.18,
+  "e": 1148.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "doesn't",
+  "s": 1148.48,
+  "e": 1148.86,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "typically",
+  "s": 1148.86,
+  "e": 1149.18,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "have",
+  "s": 1149.18,
+  "e": 1149.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "jurisdiction.",
+  "s": 1149.48,
+  "e": 1149.82,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "They",
+  "s": 1149.96,
+  "e": 1150.3,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "may",
+  "s": 1150.3,
+  "e": 1150.54,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "have",
+  "s": 1150.54,
+  "e": 1150.72,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "jurisdiction",
+  "s": 1150.72,
+  "e": 1151.0,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "over",
+  "s": 1151.0,
+  "e": 1151.32,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "the",
+  "s": 1151.32,
+  "e": 1151.44,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "unlawful",
+  "s": 1151.44,
+  "e": 1151.86,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "practice.",
+  "s": 1151.86,
+  "e": 1152.16,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "It",
+  "s": 1152.16,
+  "e": 1152.56,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "depends",
+  "s": 1152.56,
+  "e": 1153.08,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "on",
+  "s": 1153.08,
+  "e": 1153.36,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "the",
+  "s": 1153.36,
+  "e": 1153.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "particular",
+  "s": 1153.48,
+  "e": 1153.72,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "board.",
+  "s": 1153.72,
+  "e": 1154.16,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "So",
+  "s": 1154.36,
+  "e": 1154.5,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "The",
+  "s": 1369.92,
+  "e": 1370.02,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "State",
+  "s": 1370.02,
+  "e": 1370.44,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Board",
+  "s": 1370.44,
+  "e": 1370.68,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "and",
+  "s": 1370.68,
+  "e": 1370.92,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 1370.92,
+  "e": 1370.96,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "funeral",
+  "s": 1370.96,
+  "e": 1371.2,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "directors",
+  "s": 1371.2,
+  "e": 1371.6,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "don't",
+  "s": 1371.6,
+  "e": 1372.0,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "like",
+  "s": 1372.0,
+  "e": 1372.2,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "to",
+  "s": 1372.2,
+  "e": 1372.38,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "hear",
+  "s": 1372.38,
+  "e": 1372.6,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "it,",
+  "s": 1372.6,
+  "e": 1372.84,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "but",
+  "s": 1372.86,
+  "e": 1373.12,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "a",
+  "s": 1373.12,
+  "e": 1373.22,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "casket",
+  "s": 1373.22,
+  "e": 1373.66,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "really",
+  "s": 1373.66,
+  "e": 1374.06,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "is",
+  "s": 1374.06,
+  "e": 1374.52,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "just",
+  "s": 1374.52,
+  "e": 1374.84,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "a",
+  "s": 1374.84,
+  "e": 1375.04,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "box.",
+  "s": 1375.04,
+  "e": 1375.34,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "And",
+  "s": 1375.62,
+  "e": 1376.08,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "in",
+  "s": 1376.08,
+  "e": 1376.26,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 1376.26,
+  "e": 1376.36,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "state",
+  "s": 1376.36,
+  "e": 1376.56,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "of",
+  "s": 1376.56,
+  "e": 1376.72,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Louisiana,",
+  "s": 1376.72,
+  "e": 1377.22,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "you",
+  "s": 1377.7,
+  "e": 1378.2,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "would --.",
+  "s": 1378.2,
+  "e": 1378.6,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 1378.78,
+  "e": 1378.9,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Abbey",
+  "s": 1378.9,
+  "e": 1379.18,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "would",
+  "s": 1379.18,
+  "e": 1379.38,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "have",
+  "s": 1379.38,
+  "e": 1379.64,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "to",
+  "s": 1379.64,
+  "e": 1379.96,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "transform",
+  "s": 1379.96,
+  "e": 1380.5,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "its",
+  "s": 1380.5,
+  "e": 1381.12,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Abbey",
+  "s": 1381.12,
+  "e": 1381.58,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "into",
+  "s": 1381.58,
+  "e": 1382.04,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "a",
+  "s": 1382.04,
+  "e": 1382.28,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "licensed",
+  "s": 1382.28,
+  "e": 1383.14,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "funeral",
+  "s": 1383.14,
+  "e": 1383.52,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "establishment",
+  "s": 1383.52,
+  "e": 1384.08,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "in",
+  "s": 1384.08,
+  "e": 1384.52,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "order",
+  "s": 1384.52,
+  "e": 1384.72,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "to",
+  "s": 1384.72,
+  "e": 1384.9,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "sell",
+  "s": 1384.9,
+  "e": 1385.16,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "these",
+  "s": 1385.16,
+  "e": 1385.58,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "boxes",
+  "s": 1385.58,
+  "e": 1385.98,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "to",
+  "s": 1385.98,
+  "e": 1386.38,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 1386.38,
+  "e": 1386.52,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "public,",
+  "s": 1386.52,
+  "e": 1386.88,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "including",
+  "s": 1386.88,
+  "e": 1387.44,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 1387.44,
+  "e": 1387.88,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "installation",
+  "s": 1387.88,
+  "e": 1388.24,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "of",
+  "s": 1388.24,
+  "e": 1388.66,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "an",
+  "s": 1388.66,
+  "e": 1388.78,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "arrangement",
+  "s": 1388.78,
+  "e": 1389.1,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "room,",
+  "s": 1389.1,
+  "e": 1389.6,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "a",
+  "s": 1389.8,
+  "e": 1390.06,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "viewing",
+  "s": 1390.06,
+  "e": 1390.44,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "parlor",
+  "s": 1390.44,
+  "e": 1390.96,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "for",
+  "s": 1390.96,
+  "e": 1391.12,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "30",
+  "s": 1391.12,
+  "e": 1391.36,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "people,",
+  "s": 1391.36,
+  "e": 1391.78,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "and",
+  "s": 1391.9,
+  "e": 1392.32,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 1392.32,
+  "e": 1392.52,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "installation",
+  "s": 1392.52,
+  "e": 1393.04,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "of",
+  "s": 1393.04,
+  "e": 1393.7,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "an",
+  "s": 1393.7,
+  "e": 1393.94,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "embalming",
+  "s": 1393.94,
+  "e": 1394.48,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "facility.",
+  "s": 1394.48,
+  "e": 1394.86,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Is",
+  "s": 1395.42,
+  "e": 1395.94,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "the",
+  "s": 1395.94,
+  "e": 1396.34,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "Abbey,",
+  "s": 1396.34,
+  "e": 1396.8,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "in",
+  "s": 1396.8,
+  "e": 1397.0,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "fact,",
+  "s": 1397.0,
+  "e": 1397.3,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "being",
+  "s": 1397.3,
+  "e": 1397.74,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "harmed",
+  "s": 1397.74,
+  "e": 1398.28,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "by",
+  "s": 1398.28,
+  "e": 1398.68,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "this?",
+  "s": 1398.68,
+  "e": 1399.02,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "Your",
+  "s": 1536.6,
+  "e": 1536.7,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Honor,",
+  "s": 1536.7,
+  "e": 1536.86,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "but",
+  "s": 1536.94,
+  "e": 1537.04,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "I",
+  "s": 1537.04,
+  "e": 1537.16,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "think",
+  "s": 1537.16,
+  "e": 1537.3,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "it's",
+  "s": 1537.3,
+  "e": 1537.44,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "important,",
+  "s": 1537.44,
+  "e": 1537.74,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "again,",
+  "s": 1537.86,
+  "e": 1538.08,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "to",
+  "s": 1538.14,
+  "e": 1538.32,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "look",
+  "s": 1538.32,
+  "e": 1538.5,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "at",
+  "s": 1538.5,
+  "e": 1538.7,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 1538.7,
+  "e": 1538.86,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "fact",
+  "s": 1538.86,
+  "e": 1539.1,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "that.",
+  "s": 1539.1,
+  "e": 1539.32,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "in",
+  "s": 1539.32,
+  "e": 1539.42,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Louisiana",
+  "s": 1539.42,
+  "e": 1539.86,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "there",
+  "s": 1539.86,
+  "e": 1540.4,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "is",
+  "s": 1540.4,
+  "e": 1540.54,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "no",
+  "s": 1540.54,
+  "e": 1540.78,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "standards",
+  "s": 1540.78,
+  "e": 1541.48,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "whatsoever",
+  "s": 1541.48,
+  "e": 1541.98,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "on",
+  "s": 1541.98,
+  "e": 1542.44,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 1542.44,
+  "e": 1542.54,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "construction",
+  "s": 1542.54,
+  "e": 1542.96,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "of",
+  "s": 1542.96,
+  "e": 1543.54,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "caskets.",
+  "s": 1543.54,
+  "e": 1544.12,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "There's",
+  "s": 1544.5,
+  "e": 1545.02,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "no",
+  "s": 1545.02,
+  "e": 1545.16,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "even",
+  "s": 1545.16,
+  "e": 1545.54,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "requirement",
+  "s": 1545.54,
+  "e": 1546.02,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "that",
+  "s": 1546.02,
+  "e": 1546.34,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "people",
+  "s": 1546.34,
+  "e": 1546.58,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "be",
+  "s": 1546.58,
+  "e": 1546.84,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "buried",
+  "s": 1546.84,
+  "e": 1547.26,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "in",
+  "s": 1547.26,
+  "e": 1547.52,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "a",
+  "s": 1547.52,
+  "e": 1547.64,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "casket",
+  "s": 1547.64,
+  "e": 1548.12,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "at",
+  "s": 1548.12,
+  "e": 1548.36,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "all.",
+  "s": 1548.36,
+  "e": 1548.7,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "There's",
+  "s": 1548.78,
+  "e": 1549.18,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "no",
+  "s": 1549.18,
+  "e": 1549.36,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "legal",
+  "s": 1549.36,
+  "e": 1549.74,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "requirement",
+  "s": 1549.74,
+  "e": 1550.3,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "for",
+  "s": 1550.3,
+  "e": 1550.98,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "doing",
+  "s": 1550.98,
+  "e": 1551.24,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "so.",
+  "s": 1551.24,
+  "e": 1551.56,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "And",
+  "s": 1551.72,
+  "e": 1552.16,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "clearly",
+  "s": 1552.16,
+  "e": 1552.56,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 1552.56,
+  "e": 1553.04,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "imposition",
+  "s": 1553.04,
+  "e": 1553.68,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "of",
+  "s": 1553.68,
+  "e": 1553.96,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "this",
+  "s": 1553.96,
+  "e": 1554.26,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "licensing",
+  "s": 1554.26,
+  "e": 1554.72,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "regime",
+  "s": 1554.72,
+  "e": 1555.14,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "upon",
+  "s": 1555.14,
+  "e": 1555.9,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 1555.9,
+  "e": 1556.56,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Abbey",
+  "s": 1556.56,
+  "e": 1556.98,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "and",
+  "s": 1556.98,
+  "e": 1557.18,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 1557.18,
+  "e": 1557.28,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "monks",
+  "s": 1557.28,
+  "e": 1557.58,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "is",
+  "s": 1557.58,
+  "e": 1557.98,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "irrationally",
+  "s": 1557.98,
+  "e": 1559.34,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "burdensome.",
+  "s": 1559.34,
+  "e": 1559.9,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Well,",
+  "s": 2451.3,
+  "e": 2451.52,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "it",
+  "s": 2451.56,
+  "e": 2451.58,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "may",
+  "s": 2451.58,
+  "e": 2451.7,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "be",
+  "s": 2451.7,
+  "e": 2451.84,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "irrational",
+  "s": 2451.84,
+  "e": 2452.14,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "to",
+  "s": 2452.14,
+  "e": 2452.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "go",
+  "s": 2452.48,
+  "e": 2452.58,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "to",
+  "s": 2452.58,
+  "e": 2452.68,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "law",
+  "s": 2452.68,
+  "e": 2452.82,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "school,",
+  "s": 2452.82,
+  "e": 2453.14,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "but",
+  "s": 2453.28,
+  "e": 2453.54,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "we",
+  "s": 2453.54,
+  "e": 2453.82,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "require",
+  "s": 2453.82,
+  "e": 2454.1,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "that.",
+  "s": 2454.1,
+  "e": 2454.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "It",
+  "s": 2454.56,
+  "e": 2454.7,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "may",
+  "s": 2454.7,
+  "e": 2454.8,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "be",
+  "s": 2454.8,
+  "e": 2455.02,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "irrational",
+  "s": 2455.02,
+  "e": 2455.4,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "to",
+  "s": 2455.4,
+  "e": 2455.8,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "go,",
+  "s": 2455.8,
+  "e": 2456.0,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "I",
+  "s": 2456.18,
+  "e": 2456.58,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "mean,",
+  "s": 2456.58,
+  "e": 2456.9,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "why",
+  "s": 2456.9,
+  "e": 2457.06,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "can't",
+  "s": 2457.06,
+  "e": 2457.44,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "I",
+  "s": 2457.44,
+  "e": 2457.78,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "just",
+  "s": 2457.78,
+  "e": 2458.0,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "go",
+  "s": 2458.0,
+  "e": 2458.14,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "around",
+  "s": 2458.14,
+  "e": 2458.5,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "cutting",
+  "s": 2458.5,
+  "e": 2458.66,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "people's",
+  "s": 2458.66,
+  "e": 2459.2,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "hair?",
+  "s": 2459.2,
+  "e": 2459.38,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "I",
+  "s": 2459.64,
+  "e": 2459.76,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "mean,",
+  "s": 2459.76,
+  "e": 2459.92,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "that's",
+  "s": 2459.92,
+  "e": 2460.12,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "just",
+  "s": 2460.12,
+  "e": 2460.28,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "a",
+  "s": 2460.28,
+  "e": 2460.42,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "thing",
+  "s": 2460.42,
+  "e": 2460.58,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "of",
+  "s": 2460.58,
+  "e": 2460.68,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "vanity.",
+  "s": 2460.68,
+  "e": 2461.08,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "Your",
+  "s": 2461.24,
+  "e": 2461.32,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "hair",
+  "s": 2461.32,
+  "e": 2461.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "isn't",
+  "s": 2461.48,
+  "e": 2461.72,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "even",
+  "s": 2461.72,
+  "e": 2461.84,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "really",
+  "s": 2461.84,
+  "e": 2462.08,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "alive.",
+  "s": 2462.08,
+  "e": 2462.38,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "And",
+  "s": 2462.88,
+  "e": 2463.28,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "so",
+  "s": 2463.28,
+  "e": 2463.5,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "that's",
+  "s": 2463.5,
+  "e": 2464.3,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "not",
+  "s": 2464.3,
+  "e": 2464.44,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "doing",
+  "s": 2464.44,
+  "e": 2464.76,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "heart",
+  "s": 2464.76,
+  "e": 2465.02,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "surgery,",
+  "s": 2465.02,
+  "e": 2465.42,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "so",
+  "s": 2465.54,
+  "e": 2465.66,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "why",
+  "s": 2465.66,
+  "e": 2465.82,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "should",
+  "s": 2465.82,
+  "e": 2466.0,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "we",
+  "s": 2466.0,
+  "e": 2466.14,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "be",
+  "s": 2466.14,
+  "e": 2466.24,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "regulating",
+  "s": 2466.24,
+  "e": 2466.56,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "that?",
+  "s": 2466.56,
+  "e": 2466.94,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "Why",
+  "s": 2467.1,
+  "e": 2467.28,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "should",
+  "s": 2467.28,
+  "e": 2467.48,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "the",
+  "s": 2467.48,
+  "e": 2467.6,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "guy",
+  "s": 2467.6,
+  "e": 2467.76,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "who",
+  "s": 2467.76,
+  "e": 2467.88,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "comes",
+  "s": 2467.88,
+  "e": 2468.06,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "and",
+  "s": 2468.06,
+  "e": 2468.2,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "fixes",
+  "s": 2468.2,
+  "e": 2468.46,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "my",
+  "s": 2468.46,
+  "e": 2468.64,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "toilet",
+  "s": 2468.64,
+  "e": 2469.02,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "be",
+  "s": 2469.02,
+  "e": 2469.22,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "regulated?",
+  "s": 2469.22,
+  "e": 2469.62,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "Why",
+  "s": 2469.92,
+  "e": 2470.04,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "should",
+  "s": 2470.04,
+  "e": 2470.26,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "everybody",
+  "s": 2470.26,
+  "e": 2470.6,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "who",
+  "s": 2470.6,
+  "e": 2470.98,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "does",
+  "s": 2470.98,
+  "e": 2471.56,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "pretty",
+  "s": 2471.56,
+  "e": 2471.84,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "much",
+  "s": 2471.84,
+  "e": 2472.06,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "everything,",
+  "s": 2472.06,
+  "e": 2472.5,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "why",
+  "s": 2472.8,
+  "e": 2472.92,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "do",
+  "s": 2472.92,
+  "e": 2473.0,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "we",
+  "s": 2473.0,
+  "e": 2473.1,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "have",
+  "s": 2473.1,
+  "e": 2473.16,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "driver's",
+  "s": 2473.16,
+  "e": 2473.6,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "licenses?",
+  "s": 2473.6,
+  "e": 2473.94,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "I",
+  "s": 2473.94,
+  "e": 2474.12,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "and",
+  "s": 2507.3,
+  "e": 2507.62,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "this",
+  "s": 2507.62,
+  "e": 2507.92,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "really",
+  "s": 2507.92,
+  "e": 2508.24,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "would",
+  "s": 2508.24,
+  "e": 2508.56,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "be",
+  "s": 2508.56,
+  "e": 2508.8,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "tantamount",
+  "s": 2508.8,
+  "e": 2509.5,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "to",
+  "s": 2509.5,
+  "e": 2509.64,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "saying",
+  "s": 2509.64,
+  "e": 2509.88,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "something",
+  "s": 2509.88,
+  "e": 2510.2,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "like.",
+  "s": 2510.2,
+  "e": 2510.66,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "if",
+  "s": 2510.72,
+  "e": 2511.16,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "you",
+  "s": 2511.16,
+  "e": 2511.38,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "want",
+  "s": 2511.38,
+  "e": 2511.72,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "to",
+  "s": 2511.72,
+  "e": 2511.92,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "sell",
+  "s": 2511.92,
+  "e": 2512.24,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "shoes,",
+  "s": 2512.24,
+  "e": 2512.7,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "you",
+  "s": 2512.8,
+  "e": 2513.22,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "have",
+  "s": 2513.22,
+  "e": 2513.44,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "to",
+  "s": 2513.44,
+  "e": 2513.62,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "become",
+  "s": 2513.62,
+  "e": 2514.0,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "a",
+  "s": 2514.0,
+  "e": 2514.58,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "fully",
+  "s": 2514.58,
+  "e": 2514.88,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "licensed",
+  "s": 2514.88,
+  "e": 2515.28,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "podiatrist",
+  "s": 2515.28,
+  "e": 2516.24,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "in",
+  "s": 2516.24,
+  "e": 2516.36,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "order",
+  "s": 2516.36,
+  "e": 2516.6,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "to",
+  "s": 2516.6,
+  "e": 2517.06,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "do",
+  "s": 2517.06,
+  "e": 2517.28,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "so.",
+  "s": 2517.28,
+  "e": 2517.42,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "is",
+  "s": 2802.12,
+  "e": 2802.38,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "that.",
+  "s": 2802.36,
+  "e": 2802.54,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "folks",
+  "s": 2802.66,
+  "e": 2802.9,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "throughout",
+  "s": 2802.88,
+  "e": 2803.28,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Louisiana",
+  "s": 2803.28,
+  "e": 2803.88,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "can",
+  "s": 2803.88,
+  "e": 2804.8,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "purchase",
+  "s": 2804.8,
+  "e": 2805.32,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "a",
+  "s": 2805.32,
+  "e": 2805.66,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "casket",
+  "s": 2805.66,
+  "e": 2806.14,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "from",
+  "s": 2806.14,
+  "e": 2806.32,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "out",
+  "s": 2806.32,
+  "e": 2806.58,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "of",
+  "s": 2806.58,
+  "e": 2806.72,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "state,",
+  "s": 2806.72,
+  "e": 2806.94,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "whether",
+  "s": 2807.12,
+  "e": 2807.62,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "it's",
+  "s": 2807.62,
+  "e": 2808.08,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Walmart",
+  "s": 2808.08,
+  "e": 2808.52,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "or",
+  "s": 2808.52,
+  "e": 2809.02,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "from",
+  "s": 2809.02,
+  "e": 2809.28,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Amazon.",
+  "s": 2809.28,
+  "e": 2809.68,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "or",
+  "s": 2809.68,
+  "e": 2809.98,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "from",
+  "s": 2809.98,
+  "e": 2810.12,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 2810.12,
+  "e": 2810.34,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "monastery.",
+  "s": 2810.34,
+  "e": 2810.52,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "No,",
+  "s": 2813.58,
+  "e": 2813.68,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Your",
+  "s": 2813.76,
+  "e": 2813.76,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "Honor,",
+  "s": 2813.76,
+  "e": 2813.96,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "I'm",
+  "s": 2814.04,
+  "e": 2814.28,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "not",
+  "s": 2814.28,
+  "e": 2814.4,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "making",
+  "s": 2814.4,
+  "e": 2814.64,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "it",
+  "s": 2814.64,
+  "e": 2814.82,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "to",
+  "s": 2814.82,
+  "e": 2814.82,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "make",
+  "s": 2814.82,
+  "e": 2815.02,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 2815.02,
+  "e": 2815.2,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "interstate",
+  "s": 2815.2,
+  "e": 2815.46,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "commerce",
+  "s": 2815.46,
+  "e": 2815.76,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "point.",
+  "s": 2815.76,
+  "e": 2815.98,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "I'm",
+  "s": 2816.08,
+  "e": 2816.16,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "making",
+  "s": 2816.16,
+  "e": 2816.3,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 2816.3,
+  "e": 2816.56,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "point",
+  "s": 2816.56,
+  "e": 2817.28,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "that",
+  "s": 2817.28,
+  "e": 2817.66,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "that",
+  "s": 2817.66,
+  "e": 2817.92,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "is",
+  "s": 2817.92,
+  "e": 2818.16,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "their",
+  "s": 2818.16,
+  "e": 2818.34,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "federal",
+  "s": 2818.34,
+  "e": 2818.8,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "right",
+  "s": 2818.8,
+  "e": 2819.18,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "to",
+  "s": 2819.18,
+  "e": 2819.52,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "do",
+  "s": 2819.52,
+  "e": 2819.82,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "that.",
+  "s": 2819.82,
+  "e": 2820.02,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "The",
+  "s": 2820.09,
+  "e": 2820.27,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "only",
+  "s": 2820.52,
+  "e": 2820.74,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "people",
+  "s": 2820.74,
+  "e": 2821.18,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "that",
+  "s": 2821.18,
+  "e": 2821.34,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "they",
+  "s": 2821.34,
+  "e": 2821.48,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "can't",
+  "s": 2821.48,
+  "e": 2821.92,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "buy",
+  "s": 2821.92,
+  "e": 2822.08,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "it",
+  "s": 2822.08,
+  "e": 2822.22,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "from",
+  "s": 2822.22,
+  "e": 2822.44,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "now",
+  "s": 2822.44,
+  "e": 2822.76,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "are",
+  "s": 2822.76,
+  "e": 2823.2,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 2823.2,
+  "e": 2823.36,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "folks",
+  "s": 2823.36,
+  "e": 2823.74,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "in",
+  "s": 2823.74,
+  "e": 2824.08,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "their",
+  "s": 2824.08,
+  "e": 2824.48,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "own",
+  "s": 2824.48,
+  "e": 2824.76,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "state.",
+  "s": 2824.76,
+  "e": 2825.18,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "And",
+  "s": 2825.32,
+  "e": 2825.6,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "that",
+  "s": 2825.6,
+  "e": 2825.74,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "really",
+  "s": 2825.74,
+  "e": 2826.02,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "highlights",
+  "s": 2826.02,
+  "e": 2826.54,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "the",
+  "s": 2826.54,
+  "e": 2826.84,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "irrationality",
+  "s": 2826.84,
+  "e": 2827.94,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "of",
+  "s": 2827.94,
+  "e": 2828.44,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "this",
+  "s": 2828.44,
+  "e": 2828.98,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "law.",
+  "s": 2828.98,
+  "e": 2829.4,
+  "speaker": "MR. BULLOCK"
+ },
+ {
+  "w": "We",
+  "s": 2853.6,
+  "e": 2853.86,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "don't",
+  "s": 2853.86,
+  "e": 2854.06,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "want",
+  "s": 2854.06,
+  "e": 2854.18,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "to",
+  "s": 2854.18,
+  "e": 2854.26,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "encourage",
+  "s": 2854.26,
+  "e": 2854.62,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "monks",
+  "s": 2854.62,
+  "e": 2855.26,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "to",
+  "s": 2855.26,
+  "e": 2855.52,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "violate",
+  "s": 2855.52,
+  "e": 2855.78,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "the",
+  "s": 2855.78,
+  "e": 2856.0,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "law.",
+  "s": 2856.0,
+  "e": 2856.26,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "I",
+  "s": 2856.46,
+  "e": 2856.5,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "appreciate",
+  "s": 2856.46,
+  "e": 2856.76,
+  "speaker": "JUDGE HAYNES"
+ },
+ {
+  "w": "that.",
+  "s": 2856.76,
+  "e": 2857.1,
+  "speaker": "JUDGE HAYNES"
+ }
+]
